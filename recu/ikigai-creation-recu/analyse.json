@@ -1,0 +1,7787 @@
+{
+  "dossier": "/Users/paul/Downloads/ikigai-creation-recu",
+  "date": "2026-12-01T15:45:20.676Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg",
+    "planche-4.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "logo-sombre.png",
+      "nom": "logo-sombre",
+      "drapeau": "logo",
+      "largeur": 2000,
+      "hauteur": 1530,
+      "ratio": "4:3",
+      "ratio_valeur": 1.307,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 86330,
+      "transparence": true,
+      "sujet": {
+        "x": 14.3,
+        "y": 50.5,
+        "l": 71.3,
+        "h": 33.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        61
+      ],
+      "cadrage_css": "47% 61%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "gauche",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 38.9,
+        "bruit": 0.03,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "IKIGAI · CRÉATION",
+        "blocs": 2,
+        "surface": 19.6,
+        "details": [
+          {
+            "texte": "IKIGAI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CRÉATION",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0059592b2b3b1b04",
+      "drapeaux": [
+        "logo",
+        "texte du logo",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "drapeau": "logo",
+      "largeur": 2000,
+      "hauteur": 1530,
+      "ratio": "4:3",
+      "ratio_valeur": 1.307,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 22806,
+      "transparence": true,
+      "sujet": {
+        "x": 16.2,
+        "y": 33.8,
+        "l": 72.1,
+        "h": 22.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        45
+      ],
+      "cadrage_css": "51% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.95,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 0,
+        "bruit": 0,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0000000000000000",
+      "drapeaux": [
+        "logo",
+        "calme bas/haut/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "logo-charte-graphique-visuel.jpg",
+      "nom": "logo-charte-graphique-visuel",
+      "drapeau": "plat",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 187181,
+      "transparence": false,
+      "sujet": {
+        "x": 14.5,
+        "y": 0,
+        "l": 70.8,
+        "h": 99.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        54
+      ],
+      "cadrage_css": "50% 54%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 31.8,
+        "bruit": 0.41,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "tario velab is quiar exclace atuns wum out re restint incetom ver · it omrissum. · Ga. Ca molasta ectnie esed masmus, sitar ful ar velek, gainseque imostires eu",
+        "blocs": 13,
+        "surface": 30.4,
+        "details": [
+          {
+            "texte": "tario velab is quiar exclace atuns wum out re restint incetom ver",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "it omrissum.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ga. Ca molasta ectnie esed masmus, sitar ful ar velek, gainseque imostires eur repestam",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "perdare quis solists ee qua nome excest, araçto ces tengeratum a cuptaba madas aboran est",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vitiam ec elust excla non rem rectur atipis dolore eclustate unt lurt harum liberam consequam. ne",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BEGE 100AL: AVEN. VALVO 30M 138 1100 FOREST",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "+02.218 48 67",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "INFORAS-SERVICES-TITRES-SERVICES.DE/ WWWAS-SERVICES-TITRES-GERVICES.DE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BIÉGE SOCIAL: AVENUE VAN VOLXEM 153 1190 FOREST",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SERVICE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TITRES - SERVICES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MARZENA DEPIERCE.",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "362cada4d1f3652b",
+      "drapeaux": [
+        "plat",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "grand-reve-ambition-vertigineuse.jpg",
+      "nom": "grand-reve-ambition-vertigineuse",
+      "drapeau": "plat",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 45274,
+      "transparence": false,
+      "sujet": {
+        "x": 23.5,
+        "y": 17.6,
+        "l": 47.1,
+        "h": 51.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        42
+      ],
+      "cadrage_css": "46% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "haut",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "gauche",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 1.6,
+        "bruit": 0.03,
+        "compression": 4.46,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "b55d7a3ababb9393",
+      "drapeaux": [
+        "plat",
+        "floue",
+        "compression visible",
+        "calme bas/droite/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "formation.jpg",
+      "nom": "formation",
+      "drapeau": "plat",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 353836,
+      "transparence": false,
+      "sujet": {
+        "x": 13.2,
+        "y": 22.8,
+        "l": 20,
+        "h": 41.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        26,
+        41
+      ],
+      "cadrage_css": "26% 41%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.61,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 38.7,
+        "bruit": 0.82,
+        "compression": 1.33,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "a6ac3c3039181c6e",
+      "drapeaux": [
+        "plat",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "ikigai-comprend-decele-gouts.jpg",
+      "nom": "ikigai-comprend-decele-gouts",
+      "drapeau": "plat",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 231565,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 44.1,
+        "l": 41.2,
+        "h": 25,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        57
+      ],
+      "cadrage_css": "46% 57%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.73,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "bas",
+          "score": 0.64,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.5,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 25.4,
+        "bruit": 0.57,
+        "compression": 1.51,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "INDEX · SPOE-A · SRIMS · CCAN · ORGS · SHI · 0.43 · 628 · .017 · 76.5 · 57.4 · A1.6 · 14.2 · 200 · 589 · 012 · 36.1 · 45.8 · 24.1 · 018 · .033 · 85.562 · 009 · ",
+        "blocs": 62,
+        "surface": 30,
+        "details": [
+          {
+            "texte": "INDEX",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SPOE-A",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SRIMS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CCAN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ORGS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SHI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "0.43",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "628",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": ".017",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "76.5",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "57.4",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A1.6",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "9393c3cfc9edcdc5",
+      "drapeaux": [
+        "plat",
+        "compression visible",
+        "document lisible",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "grand-reve-ambition-vertigineuse-2.jpg",
+      "nom": "grand-reve-ambition-vertigineuse-2",
+      "drapeau": "plat",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 201326,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 26.5,
+        "l": 36.8,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        40
+      ],
+      "cadrage_css": "46% 40%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "bas",
+          "score": 0.63,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 4.6,
+        "bruit": 0.26,
+        "compression": 2.56,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e6b0ccacf0f8f0f6",
+      "drapeaux": [
+        "plat",
+        "floue",
+        "compression visible",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "publicite-agence-marketin-lola.jpg",
+      "nom": "publicite-agence-marketin-lola",
+      "drapeau": "plat",
+      "largeur": 1181,
+      "hauteur": 626,
+      "ratio": "1.89",
+      "ratio_valeur": 1.887,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 416125,
+      "transparence": false,
+      "sujet": {
+        "x": 22.3,
+        "y": 5.8,
+        "l": 68,
+        "h": 73.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        38
+      ],
+      "cadrage_css": "46% 38%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "haut",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 61.1,
+        "bruit": 0.81,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "1181 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Lagosplire · BIENVENUE · AU CENTRE PLURIDISCIPLINAIRE · LOGOSpHERE · A MOMIR · Depuis 1000 · CARAPEN - RIELIER · IKIGAI · CRÉATION",
+        "blocs": 9,
+        "surface": 10,
+        "details": [
+          {
+            "texte": "Lagosplire",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BIENVENUE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AU CENTRE PLURIDISCIPLINAIRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LOGOSpHERE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A MOMIR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Depuis 1000",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CARAPEN - RIELIER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "IKIGAI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CRÉATION",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "f4fdec8d99dd4de4",
+      "drapeaux": [
+        "plat",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "logo-charte-graphique-visuel-2.gif",
+      "nom": "logo-charte-graphique-visuel-2",
+      "drapeau": "plat",
+      "largeur": 1366,
+      "hauteur": 161,
+      "ratio": "8.48",
+      "ratio_valeur": 8.484,
+      "orientation": "paysage",
+      "format": "gif",
+      "poids": 232319,
+      "transparence": true,
+      "sujet": {
+        "x": 39.7,
+        "y": 27.9,
+        "l": 20.6,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        43
+      ],
+      "cadrage_css": "50% 43%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.97,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.97,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 0,
+        "bruit": 0,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "8080808080808000",
+      "drapeaux": [
+        "plat",
+        "floue",
+        "calme droite/bas/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "ensuite-y-aura-plus.gif",
+      "nom": "ensuite-y-aura-plus",
+      "drapeau": "plat",
+      "largeur": 1366,
+      "hauteur": 161,
+      "ratio": "8.48",
+      "ratio_valeur": 8.484,
+      "orientation": "paysage",
+      "format": "gif",
+      "poids": 177932,
+      "transparence": true,
+      "sujet": {
+        "x": 20.9,
+        "y": 32.6,
+        "l": 25,
+        "h": 28.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        29,
+        45
+      ],
+      "cadrage_css": "29% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 49.5,
+        "bruit": 0,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Contactez nous",
+        "blocs": 1,
+        "surface": 14.1,
+        "details": [
+          {
+            "texte": "Contactez nous",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1000f07858109000",
+      "drapeaux": [
+        "plat",
+        "texte décoratif",
+        "calme droite/bas/haut"
+      ]
+    },
+    {
+      "fichier": "ensuite-y-aura-plus-2.gif",
+      "nom": "ensuite-y-aura-plus-2",
+      "drapeau": "plat",
+      "largeur": 1366,
+      "hauteur": 161,
+      "ratio": "8.48",
+      "ratio_valeur": 8.484,
+      "orientation": "paysage",
+      "format": "gif",
+      "poids": 145616,
+      "transparence": true,
+      "sujet": {
+        "x": 5.9,
+        "y": 30.9,
+        "l": 30.9,
+        "h": 26.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        21,
+        44
+      ],
+      "cadrage_css": "21% 44%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.98,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 45.2,
+        "bruit": 0,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Suivez nous",
+        "blocs": 1,
+        "surface": 11.6,
+        "details": [
+          {
+            "texte": "Suivez nous",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4000f03434704000",
+      "drapeaux": [
+        "plat",
+        "texte décoratif",
+        "calme droite/bas/haut"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle.jpg",
+      "nom": "ikigai-creation-communication-visuelle",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 104016,
+      "transparence": false,
+      "sujet": {
+        "x": 19.8,
+        "y": 11.5,
+        "l": 52.5,
+        "h": 80.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        52
+      ],
+      "cadrage_css": "50% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.55,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "moyen",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "haut",
+          "score": 0.51,
+          "ton": "moyen",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 6.7,
+        "bruit": 0.23,
+        "compression": 1.64,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "9d999b8da3d3dccc",
+      "drapeaux": [
+        "autre",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "communication-offline.jpg",
+      "nom": "communication-offline",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 202924,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 32.7,
+        "l": 61.7,
+        "h": 43.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        46
+      ],
+      "cadrage_css": "38% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "gauche",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.44
+        }
+      ],
+      "qualite": {
+        "nettete": 12.9,
+        "bruit": 0.34,
+        "compression": 1.42,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f2a6b5cdff73e7f8",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "communication-offline-2.jpg",
+      "nom": "communication-offline-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1212,
+      "ratio": "1.65",
+      "ratio_valeur": 1.65,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 143553,
+      "transparence": false,
+      "sujet": {
+        "x": 30.9,
+        "y": 11.4,
+        "l": 62.6,
+        "h": 62.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        40
+      ],
+      "cadrage_css": "58% 40%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        }
+      ],
+      "qualite": {
+        "nettete": 12.8,
+        "bruit": 0.3,
+        "compression": 1.4,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "6e6f9b5bcf4b5bd3",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "communication-offline-3.jpg",
+      "nom": "communication-offline-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 994,
+      "ratio": "2:1",
+      "ratio_valeur": 2.012,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 145743,
+      "transparence": false,
+      "sujet": {
+        "x": 0.3,
+        "y": 33.9,
+        "l": 64.9,
+        "h": 66,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        36,
+        62
+      ],
+      "cadrage_css": "36% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 20.5,
+        "bruit": 0.26,
+        "compression": 1.37,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "faf2c76763735ad8",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "identite-visuelle-flyers-promo.jpg",
+      "nom": "identite-visuelle-flyers-promo",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1334,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 269063,
+      "transparence": false,
+      "sujet": {
+        "x": 11.5,
+        "y": 0.4,
+        "l": 61.3,
+        "h": 99.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        42
+      ],
+      "cadrage_css": "41% 42%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.71
+        }
+      ],
+      "qualite": {
+        "nettete": 73.3,
+        "bruit": 0.74,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "BENOIT TOUSSAINT · PLOMBERIE & CHAUF FAGE · Record Bank: · IBAN BE3O 8528 4372 B01 / BIC MBKABEZZ · Communication: · BENOIT TOUSSAINT · PLOMBERIE & CHAUFFAGE · ",
+        "blocs": 14,
+        "surface": 6.4,
+        "details": [
+          {
+            "texte": "BENOIT TOUSSAINT",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PLOMBERIE & CHAUF FAGE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Record Bank:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "IBAN BE3O 8528 4372 B01 / BIC MBKABEZZ",
+            "niveau": "document"
+          },
+          {
+            "texte": "Communication:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BENOIT TOUSSAINT",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PLOMBERIE & CHAUFFAGE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "BNFORMATIONS CUENT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BENOIT TOUSSAINT",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PLOMBERIE & CHAUFFAGE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "BENOIT TOUSSAINT",
+            "niveau": "marque"
+          },
+          {
+            "texte": "BENOIT TOUSSAINT",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "e7c7b2add45973b7",
+      "drapeaux": [
+        "autre",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "communication-offline-4.jpg",
+      "nom": "communication-offline-4",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1640,
+      "ratio": "5:4",
+      "ratio_valeur": 1.22,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 286784,
+      "transparence": false,
+      "sujet": {
+        "x": 11.8,
+        "y": 10.1,
+        "l": 62.7,
+        "h": 89.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        46
+      ],
+      "cadrage_css": "42% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.34,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.62
+        }
+      ],
+      "qualite": {
+        "nettete": 24.9,
+        "bruit": 0.69,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "bc352f6f2f36a94f",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "communication-offline-5.jpg",
+      "nom": "communication-offline-5",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1974,
+      "ratio": "1:1",
+      "ratio_valeur": 1.013,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 279225,
+      "transparence": false,
+      "sujet": {
+        "x": 31.4,
+        "y": 27.5,
+        "l": 68.6,
+        "h": 48.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        65,
+        51
+      ],
+      "cadrage_css": "65% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 18.1,
+        "bruit": 0.39,
+        "compression": 1.47,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "80c18084c44d0f1e",
+      "drapeaux": [
+        "autre",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "communication-offline-6.jpg",
+      "nom": "communication-offline-6",
+      "drapeau": "autre",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 570857,
+      "transparence": false,
+      "sujet": {
+        "x": 24.5,
+        "y": 7.5,
+        "l": 54.9,
+        "h": 85.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        }
+      ],
+      "qualite": {
+        "nettete": 37.5,
+        "bruit": 0.62,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "SERVICE DE · REPASSAGE · en 48h 1 · AVENUE VAN VOLXEM 133 - 1190 FOREST · SERVICE · TITRES-SERVICES · SERVICES · TITRES-SERVICES · AIDE-MÉNAGERE · BRUXELLES | G",
+        "blocs": 22,
+        "surface": 6,
+        "details": [
+          {
+            "texte": "SERVICE DE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "REPASSAGE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "en 48h 1",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AVENUE VAN VOLXEM 133 - 1190 FOREST",
+            "niveau": "marque"
+          },
+          {
+            "texte": "SERVICE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TITRES-SERVICES",
+            "niveau": "marque"
+          },
+          {
+            "texte": "SERVICES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TITRES-SERVICES",
+            "niveau": "marque"
+          },
+          {
+            "texte": "AIDE-MÉNAGERE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BRUXELLES | GRAND BRABANT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Nettoyage de votre habitation",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Nettoyage des vitres",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e969a696939b9fdc",
+      "drapeaux": [
+        "autre",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "communication-offline-7.jpg",
+      "nom": "communication-offline-7",
+      "drapeau": "autre",
+      "largeur": 1181,
+      "hauteur": 1181,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 455537,
+      "transparence": false,
+      "sujet": {
+        "x": 35.3,
+        "y": 16.2,
+        "l": 29.4,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        30
+      ],
+      "cadrage_css": "50% 30%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 19.6,
+        "bruit": 0.38,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "1181 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "PATTON · P42C,",
+        "blocs": 2,
+        "surface": 1.2,
+        "details": [
+          {
+            "texte": "PATTON",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "P42C,",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "9cfec9b8c4c8939f",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "communication-offline-8.jpg",
+      "nom": "communication-offline-8",
+      "drapeau": "autre",
+      "largeur": 1100,
+      "hauteur": 1232,
+      "ratio": "0.89",
+      "ratio_valeur": 0.893,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 251402,
+      "transparence": false,
+      "sujet": {
+        "x": 16.2,
+        "y": 25,
+        "l": 57.4,
+        "h": 44.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        46
+      ],
+      "cadrage_css": "46% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 39,
+        "bruit": 0.74,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "1100 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "TO DO · Create li · Vial · (mail · dislikes · Revort · Download · Padress · for trading · Coa ding · Undate · Download · Site · Upgrade to · newest · version · ",
+        "blocs": 71,
+        "surface": 21.3,
+        "details": [
+          {
+            "texte": "TO DO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Create li",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Vial",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "(mail",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "dislikes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Revort",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Download",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Padress",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "for trading",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Coa ding",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Undate",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Download",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "c88e9f96bc3a7874",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "adobestock-258482434-edited-edited.jpg",
+      "nom": "adobestock-258482434-edited-edited",
+      "drapeau": "autre",
+      "largeur": 1056,
+      "hauteur": 739,
+      "ratio": "1.43",
+      "ratio_valeur": 1.429,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 121839,
+      "transparence": false,
+      "sujet": {
+        "x": 45.6,
+        "y": 11.8,
+        "l": 22.1,
+        "h": 22.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        23
+      ],
+      "cadrage_css": "57% 23%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 21,
+        "bruit": 0.54,
+        "compression": 1.34,
+        "faible": true,
+        "raisons": [
+          "1056 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f0bcd8b1988c6d39",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "communication-offline-9.jpg",
+      "nom": "communication-offline-9",
+      "drapeau": "autre",
+      "largeur": 1200,
+      "hauteur": 250,
+      "ratio": "4.8",
+      "ratio_valeur": 4.8,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 78014,
+      "transparence": false,
+      "sujet": {
+        "x": 30.9,
+        "y": 19.1,
+        "l": 41.2,
+        "h": 39.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        39
+      ],
+      "cadrage_css": "52% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "droite",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "haut",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 18,
+        "bruit": 1.17,
+        "compression": 1.79,
+        "faible": true,
+        "raisons": [
+          "1200 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "67370f0208c48203",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "compression visible",
+        "calme bas/gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl.webp",
+      "nom": "ikigai-creation-srl",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 6282,
+      "transparence": false,
+      "sujet": {
+        "x": 11.8,
+        "y": 39.7,
+        "l": 48.5,
+        "h": 52.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        74
+      ],
+      "cadrage_css": "41% 74%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "bas",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        }
+      ],
+      "qualite": {
+        "nettete": 8.5,
+        "bruit": 0.11,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "NOSSEGEM",
+        "blocs": 1,
+        "surface": 0.8,
+        "details": [
+          {
+            "texte": "NOSSEGEM",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "020284040420a616",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut/droite/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-2.webp",
+      "nom": "ikigai-creation-srl-2",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 17522,
+      "transparence": false,
+      "sujet": {
+        "x": 44.1,
+        "y": 4.4,
+        "l": 30.9,
+        "h": 55.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        61,
+        31
+      ],
+      "cadrage_css": "61% 31%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "haut",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        }
+      ],
+      "qualite": {
+        "nettete": 46.4,
+        "bruit": 0.4,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Evere · N22 · V. Jules burdet · DRU · REGION FLAM, · R21 · E40 · ISKY · N22",
+        "blocs": 9,
+        "surface": 22.5,
+        "details": [
+          {
+            "texte": "Evere",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "N22",
+            "niveau": "marque"
+          },
+          {
+            "texte": "V. Jules burdet",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DRU",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "REGION FLAM,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "R21",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "E40",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ISKY",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "N22",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "25a376605bcf1cfa",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme bas/gauche"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-3.webp",
+      "nom": "ikigai-creation-srl-3",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 21414,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 1.5,
+        "l": 67.6,
+        "h": 76.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        39
+      ],
+      "cadrage_css": "60% 39%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "bas",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        }
+      ],
+      "qualite": {
+        "nettete": 60.1,
+        "bruit": 0.45,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Woluwe-Saint-Lambert · R22 · R21 · Woluwe-Saint-Pi · VOGELZANG",
+        "blocs": 5,
+        "surface": 6.7,
+        "details": [
+          {
+            "texte": "Woluwe-Saint-Lambert",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "R22",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "R21",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Woluwe-Saint-Pi",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VOGELZANG",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "ab202ca221f9cd15",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/bas"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-4.webp",
+      "nom": "ikigai-creation-srl-4",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 24280,
+      "transparence": false,
+      "sujet": {
+        "x": 50.9,
+        "y": 41.6,
+        "l": 34.4,
+        "h": 36.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        51
+      ],
+      "cadrage_css": "60% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 52,
+        "bruit": 0.47,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "R22 · WOLUWE-SAINT-ÉTIENNE · Kraainem · R22 · Av. Reine Astrid · KRAAINEM · WEZ",
+        "blocs": 7,
+        "surface": 8.1,
+        "details": [
+          {
+            "texte": "R22",
+            "niveau": "marque"
+          },
+          {
+            "texte": "WOLUWE-SAINT-ÉTIENNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Kraainem",
+            "niveau": "marque"
+          },
+          {
+            "texte": "R22",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Av. Reine Astrid",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "KRAAINEM",
+            "niveau": "marque"
+          },
+          {
+            "texte": "WEZ",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1612331a1c65422a",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme gauche/haut/bas/droite"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-5.webp",
+      "nom": "ikigai-creation-srl-5",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 14296,
+      "transparence": false,
+      "sujet": {
+        "x": 27.7,
+        "y": 19.3,
+        "l": 37.2,
+        "h": 31,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        38
+      ],
+      "cadrage_css": "42% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "haut",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 35.6,
+        "bruit": 0.31,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rue au Bois · erre · PLACE DUMON · Av. Orban",
+        "blocs": 4,
+        "surface": 9.1,
+        "details": [
+          {
+            "texte": "Rue au Bois",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "erre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PLACE DUMON",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Orban",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "94860accb26a4061",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/gauche/droite/haut"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-6.webp",
+      "nom": "ikigai-creation-srl-6",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 22804,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 16.2,
+        "l": 29.4,
+        "h": 51.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        42
+      ],
+      "cadrage_css": "43% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 58.2,
+        "bruit": 0.42,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "R20 · Elegembeek · BERCHEM-SAINTE-AGATHE · POTAARDE · Molen · KATTEBROEK · N290 · E19",
+        "blocs": 8,
+        "surface": 6.9,
+        "details": [
+          {
+            "texte": "R20",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Elegembeek",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BERCHEM-SAINTE-AGATHE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POTAARDE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Molen",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "KATTEBROEK",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "N290",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "E19",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4c4a594d5c3c2db5",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/droite/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-7.webp",
+      "nom": "ikigai-creation-srl-7",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 20452,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 10.3,
+        "l": 41.2,
+        "h": 50,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        31
+      ],
+      "cadrage_css": "58% 31%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 46.7,
+        "bruit": 0.51,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "N3a · N23 · QUARTIER · EUROPÉEN · JOURDAN · Etterbeel · N24 · Ixelles · R21 · ann",
+        "blocs": 10,
+        "surface": 6.6,
+        "details": [
+          {
+            "texte": "N3a",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "N23",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "QUARTIER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "EUROPÉEN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "JOURDAN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Etterbeel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "N24",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ixelles",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "R21",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ann",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "75858edb44288ad9",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/bas"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-8.webp",
+      "nom": "ikigai-creation-srl-8",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 10832,
+      "transparence": false,
+      "sujet": {
+        "x": 12.7,
+        "y": 26.5,
+        "l": 31,
+        "h": 37.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        36,
+        53
+      ],
+      "cadrage_css": "36% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.85,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 32,
+        "bruit": 0.21,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Av. Astrid · Tervuren · Drisburgsestec",
+        "blocs": 3,
+        "surface": 8.3,
+        "details": [
+          {
+            "texte": "Av. Astrid",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Tervuren",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Drisburgsestec",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "80a0b090890a0511",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut/droite/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-9.webp",
+      "nom": "ikigai-creation-srl-9",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 22252,
+      "transparence": false,
+      "sujet": {
+        "x": 29.4,
+        "y": 29.4,
+        "l": 25,
+        "h": 22.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        40
+      ],
+      "cadrage_css": "42% 40%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "bas",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.68,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 43.3,
+        "bruit": 0.43,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "BON AIR · E19 · PETERBOS · N290 · Anderl",
+        "blocs": 5,
+        "surface": 4.1,
+        "details": [
+          {
+            "texte": "BON AIR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "E19",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PETERBOS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "N290",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Anderl",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "99cb0b1a9911191a",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/bas/haut/droite"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-10.webp",
+      "nom": "ikigai-creation-srl-10",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 13150,
+      "transparence": false,
+      "sujet": {
+        "x": 33.8,
+        "y": 25,
+        "l": 41.2,
+        "h": 32.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        42
+      ],
+      "cadrage_css": "55% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        }
+      ],
+      "qualite": {
+        "nettete": 35.6,
+        "bruit": 0.23,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "VOSKA · E40) · E40 · Tramlaan STERREBEEK · EMBEEK-OPPEM",
+        "blocs": 5,
+        "surface": 4.3,
+        "details": [
+          {
+            "texte": "VOSKA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "E40)",
+            "niveau": "marque"
+          },
+          {
+            "texte": "E40",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Tramlaan STERREBEEK",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "EMBEEK-OPPEM",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "a0868321a64264a4",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme bas/gauche/haut/droite"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-11.webp",
+      "nom": "ikigai-creation-srl-11",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 17700,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 29.4,
+        "l": 52.9,
+        "h": 57.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        52
+      ],
+      "cadrage_css": "54% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "bas",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "droite",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 48.7,
+        "bruit": 0.36,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "ORENBERG · RIE LINDEN · A201 · E40 · WITTE CITE · ZAVENTEM · Zaventem · R22",
+        "blocs": 8,
+        "surface": 6,
+        "details": [
+          {
+            "texte": "ORENBERG",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RIE LINDEN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A201",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "E40",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "WITTE CITE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ZAVENTEM",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Zaventem",
+            "niveau": "marque"
+          },
+          {
+            "texte": "R22",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "90e4f3132b6b490d",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-12.webp",
+      "nom": "ikigai-creation-srl-12",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 20596,
+      "transparence": false,
+      "sujet": {
+        "x": 17.6,
+        "y": 5.9,
+        "l": 51.5,
+        "h": 75,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        45
+      ],
+      "cadrage_css": "43% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "droite",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "gauche",
+          "score": 0.61,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "bas",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 45.6,
+        "bruit": 0.37,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "RELEGHEM · NEERZELLIK · ZELLIK · RIVIERE · MOLENBEEK",
+        "blocs": 5,
+        "surface": 4.3,
+        "details": [
+          {
+            "texte": "RELEGHEM",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "NEERZELLIK",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ZELLIK",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RIVIERE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MOLENBEEK",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0a1c1838132d8333",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut/droite"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-13.webp",
+      "nom": "ikigai-creation-srl-13",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 21642,
+      "transparence": false,
+      "sujet": {
+        "x": 23.5,
+        "y": 30.9,
+        "l": 27.9,
+        "h": 45.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        55
+      ],
+      "cadrage_css": "37% 55%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 48.2,
+        "bruit": 0.43,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "MUTSAARD · NEDER-OVER-HEEM · R21| · BRUXELLES",
+        "blocs": 4,
+        "surface": 4.5,
+        "details": [
+          {
+            "texte": "MUTSAARD",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "NEDER-OVER-HEEM",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "R21|",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BRUXELLES",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "3224d23cd11726a8",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/haut/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-14.webp",
+      "nom": "ikigai-creation-srl-14",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 22592,
+      "transparence": false,
+      "sujet": {
+        "x": 14.7,
+        "y": 27.9,
+        "l": 73.5,
+        "h": 50,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        52
+      ],
+      "cadrage_css": "52% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "bas",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 45,
+        "bruit": 0.51,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "echt · R20 · Rue Bara · MAROLLE · La Senne · Av. du Roi · Saint-Gilles · Forest",
+        "blocs": 8,
+        "surface": 12,
+        "details": [
+          {
+            "texte": "echt",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "R20",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Bara",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MAROLLE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Senne",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Av. du Roi",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Saint-Gilles",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Forest",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0a0311256cd0c01c",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-15.webp",
+      "nom": "ikigai-creation-srl-15",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 19506,
+      "transparence": false,
+      "sujet": {
+        "x": 29.4,
+        "y": 25,
+        "l": 57.4,
+        "h": 41.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        42
+      ],
+      "cadrage_css": "54% 42%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "bas",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 41.8,
+        "bruit": 0.42,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "NORD · R21 · Schaerbeek · Av. Rogier · R20 · Av. Chazal · PLA",
+        "blocs": 7,
+        "surface": 9.5,
+        "details": [
+          {
+            "texte": "NORD",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "R21",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Schaerbeek",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Rogier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "R20",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Chazal",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PLA",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "26619797a0745130",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut/bas/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-16.webp",
+      "nom": "ikigai-creation-srl-16",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 21492,
+      "transparence": false,
+      "sujet": {
+        "x": 4.4,
+        "y": 7.4,
+        "l": 82.4,
+        "h": 75,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        48
+      ],
+      "cadrage_css": "46% 48%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "bas",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.67
+        }
+      ],
+      "qualite": {
+        "nettete": 54.5,
+        "bruit": 0.45,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Ganshoren · Koekelberg · R20 · beek-Saint-Jean · OSSEGHEM · canal · Bruxelles",
+        "blocs": 7,
+        "surface": 7,
+        "details": [
+          {
+            "texte": "Ganshoren",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Koekelberg",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "R20",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "beek-Saint-Jean",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "OSSEGHEM",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "canal",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bruxelles",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "24f10c0ef231234a",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-17.webp",
+      "nom": "ikigai-creation-srl-17",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 19310,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 8.8,
+        "l": 51.5,
+        "h": 44.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        61,
+        33
+      ],
+      "cadrage_css": "61% 33%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 43.3,
+        "bruit": 0.37,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "DIEGEI · HAREN · HAREN-SUD · N21 · XELLES",
+        "blocs": 5,
+        "surface": 6.2,
+        "details": [
+          {
+            "texte": "DIEGEI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HAREN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HAREN-SUD",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "N21",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "XELLES",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "3068eccfde241a12",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/bas"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-srl-18.webp",
+      "nom": "ikigai-creation-srl-18",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 24166,
+      "transparence": false,
+      "sujet": {
+        "x": 20.1,
+        "y": 9,
+        "l": 39,
+        "h": 59.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        39
+      ],
+      "cadrage_css": "38% 39%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 59.2,
+        "bruit": 0.44,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "REGION FLAMANDE · BRUXELLES · Av. Houba de Strooper · A12 · N290 · Jette · LAEKE",
+        "blocs": 7,
+        "surface": 38.3,
+        "details": [
+          {
+            "texte": "REGION FLAMANDE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BRUXELLES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. Houba de Strooper",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A12",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "N290",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Jette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LAEKE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8c3a75672b3543a6",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-2.jpg",
+      "nom": "ikigai-creation-communication-visuelle-2",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 83521,
+      "transparence": false,
+      "sujet": {
+        "x": 8.9,
+        "y": 34.9,
+        "l": 61.7,
+        "h": 46.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        53
+      ],
+      "cadrage_css": "39% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.85,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.74,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        }
+      ],
+      "qualite": {
+        "nettete": 2.2,
+        "bruit": 0.16,
+        "compression": 3.43,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Signature · Date",
+        "blocs": 2,
+        "surface": 1.1,
+        "details": [
+          {
+            "texte": "Signature",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Date",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "f4ecf870e0d0e8f0",
+      "drapeaux": [
+        "autre",
+        "floue",
+        "compression visible",
+        "texte décoratif",
+        "calme haut/droite/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "comment-ameliorer-communication.jpg",
+      "nom": "comment-ameliorer-communication",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 116777,
+      "transparence": false,
+      "sujet": {
+        "x": 35.3,
+        "y": 11.8,
+        "l": 36.8,
+        "h": 70.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        49
+      ],
+      "cadrage_css": "53% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "haut",
+          "score": 0.75,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 65.3,
+        "bruit": 0.17,
+        "compression": 1.07,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Méthode IKIGAI · Ce que l'on aime faire · / VALEURS · Nos talents · + PRODUITS · IKI GAI · Le monde en a besoin · II ATTENTE DES CLIENTS · On peut en être rémun",
+        "blocs": 12,
+        "surface": 6.1,
+        "details": [
+          {
+            "texte": "Méthode IKIGAI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ce que l'on aime faire",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "/ VALEURS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Nos talents",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "+ PRODUITS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "IKI GAI",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Le monde en a besoin",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "II ATTENTE DES CLIENTS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "On peut en être rémunéré",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "// CORRESPONDRE À L'IMAGE ATTENDUE PAR LA CIBLE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "IKIGAI",
+            "niveau": "marque"
+          },
+          {
+            "texte": "CRÉATION",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4c0e3249492a0f0c",
+      "drapeaux": [
+        "lieu",
+        "document lisible",
+        "calme gauche/droite/bas/haut"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-3.jpg",
+      "nom": "ikigai-creation-communication-visuelle-3",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 59090,
+      "transparence": false,
+      "sujet": {
+        "x": 42.7,
+        "y": 18,
+        "l": 16.2,
+        "h": 37.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        37
+      ],
+      "cadrage_css": "50% 37%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.71,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 19.9,
+        "bruit": 0.12,
+        "compression": 1.22,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "08303232926dd2cc",
+      "drapeaux": [
+        "lieu",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-4.jpg",
+      "nom": "ikigai-creation-communication-visuelle-4",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1192,
+      "ratio": "1.68",
+      "ratio_valeur": 1.678,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 369181,
+      "transparence": false,
+      "sujet": {
+        "x": 17.9,
+        "y": 1.2,
+        "l": 36.4,
+        "h": 88.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        35,
+        37
+      ],
+      "cadrage_css": "35% 37%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.49
+        }
+      ],
+      "qualite": {
+        "nettete": 46.1,
+        "bruit": 0.75,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "I: Apolications Ecosia @ PLANNING 4 DRIVE Hotman · • 1G E E-mail-Carté © WhatsApp f Facebook @ Pinterest · ACCUSI · NOS SPECIFICITES · NOTRE EQUIPE · CONTACT · ",
+        "blocs": 16,
+        "surface": 4.8,
+        "details": [
+          {
+            "texte": "I: Apolications Ecosia @ PLANNING 4 DRIVE Hotman",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• 1G E E-mail-Carté © WhatsApp f Facebook @ Pinterest",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ACCUSI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "NOS SPECIFICITES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "NOTRE EQUIPE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CONTACT",
+            "niveau": "marque"
+          },
+          {
+            "texte": "POUR LES PROFESSIONNELS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BIENVENUE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AU CENTRE PLURIDISCIPLINAIRE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LOGOSPHERE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Logopódio K",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Nouropsychologio X",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "f9c9e9c838988858",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "twitch-est-il-nouveau.jpg",
+      "nom": "twitch-est-il-nouveau",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 668,
+      "ratio": "3:1",
+      "ratio_valeur": 2.994,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 54988,
+      "transparence": false,
+      "sujet": {
+        "x": 3.6,
+        "y": 0.6,
+        "l": 56.7,
+        "h": 90.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        43
+      ],
+      "cadrage_css": "40% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "droite",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "gauche",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.82
+        }
+      ],
+      "qualite": {
+        "nettete": 20.1,
+        "bruit": 0.17,
+        "compression": 1.12,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Twitch est-il le · nouveau média · de l'information ?",
+        "blocs": 3,
+        "surface": 16.1,
+        "details": [
+          {
+            "texte": "Twitch est-il le",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "nouveau média",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de l'information ?",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "606d6e6b6b676342",
+      "drapeaux": [
+        "lieu",
+        "texte décoratif",
+        "calme bas/droite"
+      ]
+    },
+    {
+      "fichier": "demystifions-termes-digitalisation.jpg",
+      "nom": "demystifions-termes-digitalisation",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 668,
+      "ratio": "3:1",
+      "ratio_valeur": 2.994,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 125359,
+      "transparence": false,
+      "sujet": {
+        "x": 62.3,
+        "y": 13.9,
+        "l": 37.7,
+        "h": 68.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        75,
+        45
+      ],
+      "cadrage_css": "75% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.85,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "moyen",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 29.6,
+        "bruit": 0.27,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "DÉMYSTIFICATION · DE L'INTELLIGENCE · ARTIFICIELLE ET · DE LA DIGITALISATION",
+        "blocs": 4,
+        "surface": 14.1,
+        "details": [
+          {
+            "texte": "DÉMYSTIFICATION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE L'INTELLIGENCE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ARTIFICIELLE ET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE LA DIGITALISATION",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "9fdfdfdfdf9ebfbf",
+      "drapeaux": [
+        "lieu",
+        "texte décoratif",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-5.jpg",
+      "nom": "ikigai-creation-communication-visuelle-5",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 83021,
+      "transparence": false,
+      "sujet": {
+        "x": 28.7,
+        "y": 19.9,
+        "l": 44.5,
+        "h": 68,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        47
+      ],
+      "cadrage_css": "52% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.65,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "droite",
+          "score": 0.62,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "bas",
+          "score": 0.62,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 22.9,
+        "bruit": 0.25,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Living in harmony. · Entreprise responsable qui développe · des projets immobiliers innovants",
+        "blocs": 3,
+        "surface": 1.2,
+        "details": [
+          {
+            "texte": "Living in harmony.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Entreprise responsable qui développe",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "des projets immobiliers innovants",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "20461610b00e8c00",
+      "drapeaux": [
+        "lieu",
+        "texte décoratif",
+        "calme gauche/haut"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-6.jpg",
+      "nom": "ikigai-creation-communication-visuelle-6",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1140,
+      "ratio": "16:9",
+      "ratio_valeur": 1.754,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 113636,
+      "transparence": false,
+      "sujet": {
+        "x": 19.3,
+        "y": 21.2,
+        "l": 59.6,
+        "h": 70.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        54
+      ],
+      "cadrage_css": "50% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "sombre",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.45
+        }
+      ],
+      "qualite": {
+        "nettete": 32.8,
+        "bruit": 0.29,
+        "compression": 1.17,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "• FINAL.mp4 · travers des cafés gourmets provenant de · terroirs différents. · Ramener à votre palais des saveurs · exceptionnelles et vous faire voyager sans ·",
+        "blocs": 20,
+        "surface": 3.1,
+        "details": [
+          {
+            "texte": "• FINAL.mp4",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "travers des cafés gourmets provenant de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "terroirs différents.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ramener à votre palais des saveurs",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "exceptionnelles et vous faire voyager sans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vous déplacer et vous permettre de faire une",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "pause pour vous retrouver avec vous-même",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ou en famille et entre amis et vous",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ressourcer.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Découvrir notre histoire",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Notre passion du café",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "est guidée par 3 valeurs essentielles.",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "34dad9c9e529ea28",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-7.jpg",
+      "nom": "ikigai-creation-communication-visuelle-7",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1140,
+      "ratio": "16:9",
+      "ratio_valeur": 1.754,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 110453,
+      "transparence": false,
+      "sujet": {
+        "x": 18.6,
+        "y": 20.3,
+        "l": 63.3,
+        "h": 73.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        55
+      ],
+      "cadrage_css": "50% 55%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        }
+      ],
+      "qualite": {
+        "nettete": 32.2,
+        "bruit": 0.27,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "• FINAL.mp4 · me son is denvered to sonour every day · distributed directly to your child(ren). · The meals are each day composed of a dish + dessert with · a h",
+        "blocs": 11,
+        "surface": 5.7,
+        "details": [
+          {
+            "texte": "• FINAL.mp4",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "me son is denvered to sonour every day",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "distributed directly to your child(ren).",
+            "niveau": "marque"
+          },
+          {
+            "texte": "The meals are each day composed of a dish + dessert with",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "a hot soup option for the months of January to March",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Meals are pork and nut free",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "EN SAVOIR PLUS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Our differents meals options",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A monthly subscription",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "The box is delivered to school every day and will be",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "distributed directly to your child(ren).",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "6526347470692923",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-8.png",
+      "nom": "ikigai-creation-communication-visuelle-8",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1119,
+      "ratio": "16:9",
+      "ratio_valeur": 1.787,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 4822682,
+      "transparence": true,
+      "sujet": {
+        "x": 39.5,
+        "y": 3.1,
+        "l": 51.7,
+        "h": 75.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        33
+      ],
+      "cadrage_css": "62% 33%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 34.2,
+        "bruit": 0.57,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Le garant de · votre bien-être · à domicile · SENIOR COCOON · Accueil | Qui sommes-nous | Notre mission | Nos services · Entre cadeaux et · préparatifs de Noël,",
+        "blocs": 10,
+        "surface": 18,
+        "details": [
+          {
+            "texte": "Le garant de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "votre bien-être",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "à domicile",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SENIOR COCOON",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Accueil | Qui sommes-nous | Notre mission | Nos services",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Entre cadeaux et",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "préparatifs de Noël,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "n'oubliez pas l'essentiel !",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Parmi la gestion des examens de fin d'année, l'achat des cadeaux et la préparation des festivités, difficile",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "d'être parents au mois de décembre ! Néanmoins, n'en délaissez pas moins ceux dans le besoin.",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "115cc6f24d479393",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-9.png",
+      "nom": "ikigai-creation-communication-visuelle-9",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1122,
+      "ratio": "16:9",
+      "ratio_valeur": 1.783,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 2940013,
+      "transparence": true,
+      "sujet": {
+        "x": 22.6,
+        "y": 0.1,
+        "l": 56.1,
+        "h": 99.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        46
+      ],
+      "cadrage_css": "50% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "haut",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 53.4,
+        "bruit": 0.74,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "EVENTIMMO •/ · EVENT'MMO -/ · EVENT IMMO- · ESTIMATION™ · GRATUITE · GRATIS · SCHATTING · ENTES - LUCA · -02/735.18.38 · DiF ESTIMAM · WWW.EVENTIMMO.BE · ansjaa",
+        "blocs": 20,
+        "surface": 11.5,
+        "details": [
+          {
+            "texte": "EVENTIMMO •/",
+            "niveau": "marque"
+          },
+          {
+            "texte": "EVENT'MMO -/",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "EVENT IMMO-",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ESTIMATION™",
+            "niveau": "marque"
+          },
+          {
+            "texte": "GRATUITE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "GRATIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SCHATTING",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ENTES - LUCA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "-02/735.18.38",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DiF ESTIMAM",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "WWW.EVENTIMMO.BE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ansjaa a",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "969e8e969b69f1cd",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-10.jpg",
+      "nom": "ikigai-creation-communication-visuelle-10",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1505,
+      "ratio": "4:3",
+      "ratio_valeur": 1.329,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 143153,
+      "transparence": false,
+      "sujet": {
+        "x": 6.2,
+        "y": 1.4,
+        "l": 89,
+        "h": 89.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        47
+      ],
+      "cadrage_css": "42% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "droite",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 37.3,
+        "bruit": 0.27,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "ACELIS · COMPTABLES EXPERT FISCALISTE · Lorem ipsum dolor sit amet. · consectetuer adipiscing elit, sed · diam nonummy nith euismod · tincidunt ut laoreet dolor",
+        "blocs": 28,
+        "surface": 5.9,
+        "details": [
+          {
+            "texte": "ACELIS",
+            "niveau": "marque"
+          },
+          {
+            "texte": "COMPTABLES EXPERT FISCALISTE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Lorem ipsum dolor sit amet.",
+            "niveau": "marque"
+          },
+          {
+            "texte": "consectetuer adipiscing elit, sed",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "diam nonummy nith euismod",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "tincidunt ut laoreet dolore magna",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "aliquam erat volutpat. Ut wisi",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "enim ad minim veniam quis.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "nes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ACELIS",
+            "niveau": "marque"
+          },
+          {
+            "texte": "COMPTABLES EXPERT FISCALISTE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Lorem ipsum dolor sit amet,",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "88363273337c7d78",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-11.png",
+      "nom": "ikigai-creation-communication-visuelle-11",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1121,
+      "ratio": "16:9",
+      "ratio_valeur": 1.784,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 149365,
+      "transparence": true,
+      "sujet": {
+        "x": 39.3,
+        "y": 22.2,
+        "l": 28.5,
+        "h": 28.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        44
+      ],
+      "cadrage_css": "53% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.98,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 0.93,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.91,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "haut",
+          "score": 0.88,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 22.6,
+        "bruit": 0.06,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "LION CARE · Cabinet médical",
+        "blocs": 2,
+        "surface": 3.6,
+        "details": [
+          {
+            "texte": "LION CARE",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Cabinet médical",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8498b0b092b0b088",
+      "drapeaux": [
+        "lieu",
+        "filigrane ou marque",
+        "calme gauche/bas/droite/haut"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-12.jpg",
+      "nom": "ikigai-creation-communication-visuelle-12",
+      "drapeau": "lieu",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 633528,
+      "transparence": false,
+      "sujet": {
+        "x": 25.2,
+        "y": 4.3,
+        "l": 46.6,
+        "h": 84.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        37
+      ],
+      "cadrage_css": "47% 37%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        }
+      ],
+      "qualite": {
+        "nettete": 57,
+        "bruit": 0.84,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "5 L0 9esuon ce vos voricues, ec x · # bumo.eu · ii: Appicatiera · @ PLANNINO · bumi · ULOUEATICT · EXPERTISES · Pour wur · POURQUOI NOUS? · CONTACT · \" Pimitron",
+        "blocs": 21,
+        "surface": 3.3,
+        "details": [
+          {
+            "texte": "5 L0 9esuon ce vos voricues, ec x",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "# bumo.eu",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ii: Appicatiera",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "@ PLANNINO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "bumi",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ULOUEATICT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "EXPERTISES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pour wur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POURQUOI NOUS?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CONTACT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "\" Pimitron",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "sarachin",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2d339b9b29471f58",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-13.jpg",
+      "nom": "ikigai-creation-communication-visuelle-13",
+      "drapeau": "lieu",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 441892,
+      "transparence": false,
+      "sujet": {
+        "x": 23.4,
+        "y": 2.6,
+        "l": 49.6,
+        "h": 63.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        44
+      ],
+      "cadrage_css": "48% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 50.4,
+        "bruit": 0.92,
+        "compression": 1.03,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Eugène · Pralise Noteeste · Eugène · 7US DE FOMME · BIEN DE CHEZ NOUS · SANS CMIMIE 1 LITRE MOV. 2015",
+        "blocs": 6,
+        "surface": 2.1,
+        "details": [
+          {
+            "texte": "Eugène",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Pralise Noteeste",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Eugène",
+            "niveau": "marque"
+          },
+          {
+            "texte": "7US DE FOMME",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BIEN DE CHEZ NOUS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SANS CMIMIE 1 LITRE MOV. 2015",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2c0ec5a3190b4b5b",
+      "drapeaux": [
+        "lieu",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-14.jpg",
+      "nom": "ikigai-creation-communication-visuelle-14",
+      "drapeau": "lieu",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 112973,
+      "transparence": false,
+      "sujet": {
+        "x": 8.9,
+        "y": 7.2,
+        "l": 84.3,
+        "h": 76.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        35,
+        49
+      ],
+      "cadrage_css": "35% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        }
+      ],
+      "qualite": {
+        "nettete": 42.7,
+        "bruit": 0.49,
+        "compression": 0.93,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "God Save the 90's Party - Fan page · Lola · Home · God Save the · 90's Party - Fan · page · @Godsavethe90s · id Liked + · Following · Message · •• More - · FRID",
+        "blocs": 31,
+        "surface": 18.3,
+        "details": [
+          {
+            "texte": "God Save the 90's Party - Fan page",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Lola",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Home",
+            "niveau": "marque"
+          },
+          {
+            "texte": "God Save the",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "90's Party - Fan",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "page",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "@Godsavethe90s",
+            "niveau": "marque"
+          },
+          {
+            "texte": "id Liked +",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Following",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Message",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "•• More -",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FRIDRS, JANUARY 27TH - CINEY EXPO",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0025975b4d0d7943",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-15.jpg",
+      "nom": "ikigai-creation-communication-visuelle-15",
+      "drapeau": "lieu",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 295825,
+      "transparence": false,
+      "sujet": {
+        "x": 5.4,
+        "y": 23.6,
+        "l": 91.7,
+        "h": 68.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        52
+      ],
+      "cadrage_css": "51% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 41.9,
+        "bruit": 0.74,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Depuis 1960 · CABARET - ATELIER · PROGRAMME · SEPTEMBRE 2014 - JUIN 2015",
+        "blocs": 4,
+        "surface": 5.1,
+        "details": [
+          {
+            "texte": "Depuis 1960",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CABARET - ATELIER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PROGRAMME",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SEPTEMBRE 2014 - JUIN 2015",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "80980c16321bcde6",
+      "drapeaux": [
+        "lieu",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-16.jpg",
+      "nom": "ikigai-creation-communication-visuelle-16",
+      "drapeau": "lieu",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 663150,
+      "transparence": false,
+      "sujet": {
+        "x": 26,
+        "y": 26.4,
+        "l": 41.6,
+        "h": 62.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        42
+      ],
+      "cadrage_css": "47% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 56.8,
+        "bruit": 0.9,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "• Elodio Leclerca | cosch do vie · a elodioteclorca.com · iii Applicatione · 6 Ecosis · VLANNING · 4 DRIVE · ACCUEIL · QUI SUIS-JE? · Elodie Lecleseg · MÉTHODES",
+        "blocs": 18,
+        "surface": 1.7,
+        "details": [
+          {
+            "texte": "• Elodio Leclerca | cosch do vie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "a elodioteclorca.com",
+            "niveau": "marque"
+          },
+          {
+            "texte": "iii Applicatione",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "6 Ecosis",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VLANNING",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "4 DRIVE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ACCUEIL",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "QUI SUIS-JE?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Elodie Lecleseg",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MÉTHODES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CONTACT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MON ESPACE VE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2d23072929471f58",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-17.jpg",
+      "nom": "ikigai-creation-communication-visuelle-17",
+      "drapeau": "lieu",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 434000,
+      "transparence": false,
+      "sujet": {
+        "x": 17.5,
+        "y": 6.6,
+        "l": 65.8,
+        "h": 82.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        50
+      ],
+      "cadrage_css": "50% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "sombre",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "sombre",
+          "recouvre_sujet": 0.45
+        }
+      ],
+      "qualite": {
+        "nettete": 47.8,
+        "bruit": 0.95,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Samuel Bernard · 132 475 71 55 97 · samuel@osamoelle. be · Réservations · +32 487 22 50 22 · Aurélie De Coster · 32 488 80 79 72 · n@osamoelle.be · A MOELLE · D",
+        "blocs": 13,
+        "surface": 8.4,
+        "details": [
+          {
+            "texte": "Samuel Bernard",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "132 475 71 55 97",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "samuel@osamoelle. be",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Réservations",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "+32 487 22 50 22",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Aurélie De Coster",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "32 488 80 79 72",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "n@osamoelle.be",
+            "niveau": "document"
+          },
+          {
+            "texte": "A MOELLE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Depuis 1960",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CABARET - ATELIER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "http://www.osamoelle.be",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "f0f4e4b8f1d0c2cc",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-18.jpg",
+      "nom": "ikigai-creation-communication-visuelle-18",
+      "drapeau": "lieu",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 392649,
+      "transparence": false,
+      "sujet": {
+        "x": 14.5,
+        "y": 33.1,
+        "l": 28.1,
+        "h": 24.2,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        29,
+        44
+      ],
+      "cadrage_css": "29% 44%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.52,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 99.7,
+        "bruit": 1.08,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "A MOFLLE · Depuis 1960 · CARARET - ATELIER · Le jeudi 16 octobre · Martin rejoint Jérôme de · Warzee · dans · sa chro- · nique un Cactus dans le · Waterzooi pou",
+        "blocs": 111,
+        "surface": 46.7,
+        "details": [
+          {
+            "texte": "A MOFLLE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Depuis 1960",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CARARET - ATELIER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Le jeudi 16 octobre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Martin rejoint Jérôme de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Warzee",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "dans",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "sa chro-",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "nique un Cactus dans le",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Waterzooi pour y jouer te",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "KIKI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "rãto d'un supporter de-",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "f8b89c16323c3cc0",
+      "drapeaux": [
+        "lieu",
+        "2 visages",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-19.jpg",
+      "nom": "ikigai-creation-communication-visuelle-19",
+      "drapeau": "lieu",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 437368,
+      "transparence": false,
+      "sujet": {
+        "x": 8.5,
+        "y": 9.7,
+        "l": 84.9,
+        "h": 76.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        44
+      ],
+      "cadrage_css": "55% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "haut",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 105.9,
+        "bruit": 1.24,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "une programmation de · JALL4 YOY · www.jz · L'US A. MOY · Cabaret - · Avenu · 1039 · SA MOELIE · Dopuis 1960 · CABARET - ATELER · JA 22 · PROGRAMMATION · NOVEMB",
+        "blocs": 99,
+        "surface": 72.8,
+        "details": [
+          {
+            "texte": "une programmation de",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "JALL4 YOY",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "www.jz",
+            "niveau": "marque"
+          },
+          {
+            "texte": "L'US A. MOY",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Cabaret -",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Avenu",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1039",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SA MOELIE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Dopuis 1960",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CABARET - ATELER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "JA 22",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PROGRAMMATION",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e4a62639b43238f0",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-20.jpg",
+      "nom": "ikigai-creation-communication-visuelle-20",
+      "drapeau": "lieu",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 368210,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 1.2,
+        "l": 49.1,
+        "h": 86.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        40
+      ],
+      "cadrage_css": "48% 40%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "haut",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 66.1,
+        "bruit": 1.19,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "TEAM QUT · UNE EXPÉRIENCE ORIGINALE, · A LA FOIS FUNET INTELLIGENTE · DES PASSIONNÉS · EN ACTION · Them Ort vous arcome de decourte · pour taotter los change of",
+        "blocs": 18,
+        "surface": 2,
+        "details": [
+          {
+            "texte": "TEAM QUT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "UNE EXPÉRIENCE ORIGINALE,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A LA FOIS FUNET INTELLIGENTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DES PASSIONNÉS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "EN ACTION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Them Ort vous arcome de decourte",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "pour taotter los change of loo",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "interactons au ten du groupe. Durant",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Tocived, les équpos sort amenden a",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "émiques et tairo face aux irpróv.s.",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Passionnes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "petiquore deçus plus do 25 ara, nous",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "3d27336929471f58",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-21.jpg",
+      "nom": "ikigai-creation-communication-visuelle-21",
+      "drapeau": "lieu",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 1504365,
+      "transparence": false,
+      "sujet": {
+        "x": 0.4,
+        "y": 33.4,
+        "l": 91.4,
+        "h": 43.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        45
+      ],
+      "cadrage_css": "51% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 89.2,
+        "bruit": 1.23,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "DES PRODUITS · le qualiti · Avec La Brasserie @Home, c'nut · Tutsuranco do dégustar dos plata · trais et préparés - maison - · dont les produita ot ingredients.",
+        "blocs": 82,
+        "surface": 41.4,
+        "details": [
+          {
+            "texte": "DES PRODUITS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "le qualiti",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Avec La Brasserie @Home, c'nut",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Tutsuranco do dégustar dos plata",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "trais et préparés - maison -",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "dont les produita ot ingredients.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "livrés quotidiennement, ont dio",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "soigneusement stiectionnes",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "dana lea marchéa ot/ou par noo",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "fourniaceurs artisans.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "La Brasserie",
+            "niveau": "marque"
+          },
+          {
+            "texte": "PHOME]",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "807052f2c4ce89e1",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-22.jpg",
+      "nom": "ikigai-creation-communication-visuelle-22",
+      "drapeau": "lieu",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 298644,
+      "transparence": false,
+      "sujet": {
+        "x": 21.4,
+        "y": 0.1,
+        "l": 56.6,
+        "h": 99.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        51
+      ],
+      "cadrage_css": "49% 51%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 43.6,
+        "bruit": 0.83,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Benjamin Loutre · D 02.318.45.60 · info@b-jardin.be · www.b-jardin.be · Benjamin Loutre · Aménagement jardin · 02.318.45.60 · info@b-jardin.be · www.b-jardin.be",
+        "blocs": 12,
+        "surface": 15.6,
+        "details": [
+          {
+            "texte": "Benjamin Loutre",
+            "niveau": "marque"
+          },
+          {
+            "texte": "D 02.318.45.60",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "info@b-jardin.be",
+            "niveau": "document"
+          },
+          {
+            "texte": "www.b-jardin.be",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Benjamin Loutre",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Aménagement jardin",
+            "niveau": "marque"
+          },
+          {
+            "texte": "02.318.45.60",
+            "niveau": "marque"
+          },
+          {
+            "texte": "info@b-jardin.be",
+            "niveau": "document"
+          },
+          {
+            "texte": "www.b-jardin.be",
+            "niveau": "marque"
+          },
+          {
+            "texte": "B-JARD Ñ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Aménagement jardin",
+            "niveau": "marque"
+          },
+          {
+            "texte": "B-JARI",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "393031b7af37e3e3",
+      "drapeaux": [
+        "lieu",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-23.png",
+      "nom": "ikigai-creation-communication-visuelle-23",
+      "drapeau": "lieu",
+      "largeur": 1772,
+      "hauteur": 1181,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 1348508,
+      "transparence": false,
+      "sujet": {
+        "x": 9.8,
+        "y": 0.3,
+        "l": 85.6,
+        "h": 89,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        45
+      ],
+      "cadrage_css": "50% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "haut",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.85
+        }
+      ],
+      "qualite": {
+        "nettete": 63.9,
+        "bruit": 3.09,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Salon Ambroisine · Told simulemment! · Salon Ambroisine · Salon Ambroisine · Toid simplement ! · Salon Ambroisine · Told simplement!",
+        "blocs": 7,
+        "surface": 5.2,
+        "details": [
+          {
+            "texte": "Salon Ambroisine",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Told simulemment!",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Salon Ambroisine",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Salon Ambroisine",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Toid simplement !",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Salon Ambroisine",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Told simplement!",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "428f0d59590a0e38",
+      "drapeaux": [
+        "lieu",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-24.png",
+      "nom": "ikigai-creation-communication-visuelle-24",
+      "drapeau": "lieu",
+      "largeur": 1576,
+      "hauteur": 1233,
+      "ratio": "5:4",
+      "ratio_valeur": 1.278,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 39351,
+      "transparence": true,
+      "sujet": {
+        "x": 14.1,
+        "y": 35.6,
+        "l": 71.8,
+        "h": 30.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        49
+      ],
+      "cadrage_css": "47% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 42.9,
+        "bruit": 0.03,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "NGEUS · EXPER · SECOVPTAB · EEFSCA)",
+        "blocs": 4,
+        "surface": 15.1,
+        "details": [
+          {
+            "texte": "NGEUS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "EXPER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SECOVPTAB",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "EEFSCA)",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1201332b27230200",
+      "drapeaux": [
+        "lieu",
+        "texte décoratif",
+        "calme haut/bas"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-25.jpg",
+      "nom": "ikigai-creation-communication-visuelle-25",
+      "drapeau": "lieu",
+      "largeur": 1181,
+      "hauteur": 1181,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 172713,
+      "transparence": false,
+      "sujet": {
+        "x": 22.8,
+        "y": 0,
+        "l": 51.9,
+        "h": 99.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        47
+      ],
+      "cadrage_css": "48% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "bas",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        }
+      ],
+      "qualite": {
+        "nettete": 38.3,
+        "bruit": 0.48,
+        "compression": 1.06,
+        "faible": true,
+        "raisons": [
+          "1181 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Eugène · Caramel Citron Gingembre · Karamel Citroen-Gember · Praliné Noisette · Hazelnoot",
+        "blocs": 5,
+        "surface": 2.9,
+        "details": [
+          {
+            "texte": "Eugène",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Caramel Citron Gingembre",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Karamel Citroen-Gember",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Praliné Noisette",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Hazelnoot",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "86b2b28686b2b2b6",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-26.jpg",
+      "nom": "ikigai-creation-communication-visuelle-26",
+      "drapeau": "lieu",
+      "largeur": 1181,
+      "hauteur": 1181,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 418995,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 14.7,
+        "l": 39.7,
+        "h": 54.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        40
+      ],
+      "cadrage_css": "43% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 61.6,
+        "bruit": 1.54,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "1181 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Chocolatier · Beuxelles - Brussel · Un petit pot de bonheur · Een potje geluk",
+        "blocs": 4,
+        "surface": 17.7,
+        "details": [
+          {
+            "texte": "Chocolatier",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Beuxelles - Brussel",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Un petit pot de bonheur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Een potje geluk",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e49299c872b6180c",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-communication-visuelle-27.jpg",
+      "nom": "ikigai-creation-communication-visuelle-27",
+      "drapeau": "lieu",
+      "largeur": 1600,
+      "hauteur": 761,
+      "ratio": "2.1",
+      "ratio_valeur": 2.102,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 175855,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 32.4,
+        "l": 36.8,
+        "h": 25,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        45
+      ],
+      "cadrage_css": "55% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 46,
+        "bruit": 0.54,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "ins cher ailleurs · vous REMBOURs · la différence ! · BONNLA DE SI LIEN · MEDI-MARKET · PARAPHARMACIE · PRIX BAS · CHOIX · CONSEILS",
+        "blocs": 9,
+        "surface": 6.6,
+        "details": [
+          {
+            "texte": "ins cher ailleurs",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "vous REMBOURs",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "la différence !",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BONNLA DE SI LIEN",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MEDI-MARKET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PARAPHARMACIE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PRIX BAS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CHOIX",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CONSEILS",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2024d143459db999",
+      "drapeaux": [
+        "lieu",
+        "document lisible",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "selon-donnees-vous-auriez.jpg",
+      "nom": "selon-donnees-vous-auriez",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 172578,
+      "transparence": false,
+      "sujet": {
+        "x": 62.2,
+        "y": 37.3,
+        "l": 21.3,
+        "h": 49.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        73,
+        59
+      ],
+      "cadrage_css": "73% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 20.8,
+        "bruit": 0.27,
+        "compression": 1.67,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "fdfffdf373737373",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "ikigai-creation-est-prestataire.jpg",
+      "nom": "ikigai-creation-est-prestataire",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 192298,
+      "transparence": false,
+      "sujet": {
+        "x": 62.4,
+        "y": 37.7,
+        "l": 20.7,
+        "h": 48.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        73,
+        59
+      ],
+      "cadrage_css": "73% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        }
+      ],
+      "qualite": {
+        "nettete": 21.4,
+        "bruit": 0.3,
+        "compression": 1.48,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "fdfffdf3b393b373",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "outil-vous-plait-n.jpg",
+      "nom": "outil-vous-plait-n",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 118624,
+      "transparence": false,
+      "sujet": {
+        "x": 5.9,
+        "y": 47.1,
+        "l": 23.5,
+        "h": 30.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        17,
+        62
+      ],
+      "cadrage_css": "17% 62%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.95,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 25.4,
+        "bruit": 0.09,
+        "compression": 2.64,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "fbfff0c4c8e8e8e0",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme droite/haut"
+      ]
+    },
+    {
+      "fichier": "importance-etre-present-reseaux.png",
+      "nom": "importance-etre-present-reseaux",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 563,
+      "ratio": "3.55",
+      "ratio_valeur": 3.552,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 184608,
+      "transparence": true,
+      "sujet": {
+        "x": 15.7,
+        "y": 38.7,
+        "l": 28.5,
+        "h": 28.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        49
+      ],
+      "cadrage_css": "37% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        }
+      ],
+      "qualite": {
+        "nettete": 31.6,
+        "bruit": 0.12,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "7292c8cbc556c48c",
+      "drapeaux": [
+        "produit"
+      ]
+    },
+    {
+      "fichier": "visibilite-entreprise-referencement-est.jpg",
+      "nom": "visibilite-entreprise-referencement-est",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 668,
+      "ratio": "3:1",
+      "ratio_valeur": 2.994,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 84235,
+      "transparence": false,
+      "sujet": {
+        "x": 13.9,
+        "y": 3.3,
+        "l": 52.6,
+        "h": 82.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        45
+      ],
+      "cadrage_css": "43% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "gauche",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 35.4,
+        "bruit": 0.16,
+        "compression": 0.76,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "SEO · SEA · SEM · ISMO",
+        "blocs": 4,
+        "surface": 9.5,
+        "details": [
+          {
+            "texte": "SEO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SEA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SEM",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ISMO",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e3cdcdce1e8d0c2c",
+      "drapeaux": [
+        "produit",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "couleur-pantone-2021.png",
+      "nom": "couleur-pantone-2021",
+      "drapeau": "autre",
+      "largeur": 1982,
+      "hauteur": 1100,
+      "ratio": "16:9",
+      "ratio_valeur": 1.802,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 1874700,
+      "transparence": true,
+      "sujet": {
+        "x": 34.4,
+        "y": 5,
+        "l": 59.1,
+        "h": 94.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        54
+      ],
+      "cadrage_css": "57% 54%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "haut",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        }
+      ],
+      "qualite": {
+        "nettete": 10.9,
+        "bruit": 0.19,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Illuminating · 13-0647 · Color of · the Year · 2021 · PANTONE® · Ultimate · Gray · 17-5104 · TIMI",
+        "blocs": 10,
+        "surface": 3.1,
+        "details": [
+          {
+            "texte": "Illuminating",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "13-0647",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Color of",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "the Year",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "2021",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PANTONE®",
+            "niveau": "marque"
+          },
+          {
+            "texte": "Ultimate",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Gray",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "17-5104",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "TIMI",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "932765256d232323",
+      "drapeaux": [
+        "autre",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "comment-ameliorer-communication-2.jpg",
+      "nom": "comment-ameliorer-communication-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 75975,
+      "transparence": false,
+      "sujet": {
+        "x": 7.4,
+        "y": 2.9,
+        "l": 51.5,
+        "h": 50,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        36,
+        31
+      ],
+      "cadrage_css": "36% 31%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "gauche",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        }
+      ],
+      "qualite": {
+        "nettete": 68.4,
+        "bruit": 0.06,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Méthode QQOQCP · Combien ? · Combien ça coûte ? · Combien ça rapporte ? · Comment ? · Quels moyens ? · Quelles méthodes ? · Quels supports N · Lieux ? · QQOQCP ",
+        "blocs": 21,
+        "surface": 5.2,
+        "details": [
+          {
+            "texte": "Méthode QQOQCP",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Combien ?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Combien ça coûte ?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Combien ça rapporte ?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Comment ?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Quels moyens ?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Quelles méthodes ?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Quels supports N",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Lieux ?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "QQOQCP",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Pourquoi ?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Quels objectifs ?",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "68024b494b930900",
+      "drapeaux": [
+        "autre",
+        "document lisible",
+        "calme bas/droite/haut"
+      ]
+    },
+    {
+      "fichier": "comment-ameliorer-communication-3.jpg",
+      "nom": "comment-ameliorer-communication-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1414,
+      "ratio": "1.41",
+      "ratio_valeur": 1.414,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 75160,
+      "transparence": false,
+      "sujet": {
+        "x": 4.4,
+        "y": 0,
+        "l": 25,
+        "h": 19.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        17,
+        9
+      ],
+      "cadrage_css": "17% 9%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "haut",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        }
+      ],
+      "qualite": {
+        "nettete": 61.4,
+        "bruit": 0.04,
+        "compression": 2.47,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Business Model Canvas · Partenaires Clés · Activités Clés · Ressources Clés · Structure de Coûts · Proposition de Valeur · Relation Client · Canaux · Flux de re",
+        "blocs": 12,
+        "surface": 3.3,
+        "details": [
+          {
+            "texte": "Business Model Canvas",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Partenaires Clés",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Activités Clés",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ressources Clés",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Structure de Coûts",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Proposition de Valeur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Relation Client",
+            "niveau": "document"
+          },
+          {
+            "texte": "Canaux",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Flux de revenus",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Segments Clients",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "IKIGAI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CRÉATION",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "612592363645cc08",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "document lisible",
+        "calme droite/bas/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "demystifions-termes-digitalisation-2.jpg",
+      "nom": "demystifions-termes-digitalisation-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1485,
+      "ratio": "4:3",
+      "ratio_valeur": 1.347,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 211787,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 13.2,
+        "l": 50,
+        "h": 67.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        42
+      ],
+      "cadrage_css": "62% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.62,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "haut",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 42.2,
+        "bruit": 0.3,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "ENTREPRISE · Le consommateur · exprime ses besoins. · Éléments digitaux mis en · place pour satisfaire · les besoins et envies · du consommateur. · CONSOMMATEUR",
+        "blocs": 8,
+        "surface": 4,
+        "details": [
+          {
+            "texte": "ENTREPRISE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Le consommateur",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "exprime ses besoins.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Éléments digitaux mis en",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "place pour satisfaire",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "les besoins et envies",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "du consommateur.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CONSOMMATEUR",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8cce2269692baacc",
+      "drapeaux": [
+        "autre",
+        "document lisible",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "visibilite-entreprise-referencement-est-2.jpg",
+      "nom": "visibilite-entreprise-referencement-est-2",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1485,
+      "ratio": "4:3",
+      "ratio_valeur": 1.347,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 122968,
+      "transparence": false,
+      "sujet": {
+        "x": 8.8,
+        "y": 26.5,
+        "l": 83.8,
+        "h": 33.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        43
+      ],
+      "cadrage_css": "53% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "haut",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 32.2,
+        "bruit": 0.1,
+        "compression": 1.04,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "SEO · O TECHNIQUE · CONSTRUCTION · O CONTENU · simplicité, · fidélité · attractivité, · originalité, · viralité, · • popularité. · • Google MyBusiness · • Blog ",
+        "blocs": 19,
+        "surface": 10,
+        "details": [
+          {
+            "texte": "SEO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "O TECHNIQUE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CONSTRUCTION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "O CONTENU",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "simplicité,",
+            "niveau": "marque"
+          },
+          {
+            "texte": "fidélité",
+            "niveau": "marque"
+          },
+          {
+            "texte": "attractivité,",
+            "niveau": "marque"
+          },
+          {
+            "texte": "originalité,",
+            "niveau": "marque"
+          },
+          {
+            "texte": "viralité,",
+            "niveau": "marque"
+          },
+          {
+            "texte": "• popularité.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Google MyBusiness",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• Blog",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4ccd316d4dc07060",
+      "drapeaux": [
+        "produit",
+        "document lisible",
+        "calme bas/gauche/droite"
+      ]
+    }
+  ]
+}

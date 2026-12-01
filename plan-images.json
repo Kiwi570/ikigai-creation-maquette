@@ -1,0 +1,505 @@
+[
+ {
+  "source": "recu/ikigai-creation-recu/logo-sombre.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Ikigai Création",
+  "marque": "principale"
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-13.jpg",
+  "nom": "realisations/eugene-emballages",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Pots, étiquettes et bouteille aux couleurs d'Eugène, chocolatier, posés sur une table en bois",
+  "beaute": 5
+ },
+ {
+  "source": "recu/ikigai-creation-recu/logo-charte-graphique-visuel.jpg",
+  "nom": "realisations/as-services-papeterie",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Papeterie d'AS Services : papier à en-tête, enveloppes et cartes de visite",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/identite-visuelle-flyers-promo.jpg",
+  "nom": "realisations/benoit-toussaint-papeterie",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Papeterie de Benoît Toussaint, plomberie et chauffage : en-tête, devis, enveloppes et cartes",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/communication-offline-6.jpg",
+  "nom": "realisations/as-services-depliants",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Dépliants d'AS Services, repassage et aide-ménagère, dans un présentoir",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-10.jpg",
+  "nom": "realisations/acelis-papeterie",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Papeterie d'Acelis, expertise comptable et fiscale : enveloppe, lettre et écran de téléphone",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-24.png",
+  "nom": "realisations/acelis-logo",
+  "role": "galerie",
+  "ratio": "5:4",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Logo d'Acelis, expertise comptable et fiscale",
+  "beaute": 3
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-11.png",
+  "nom": "realisations/lion-care-logo",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Logo de Lion Care, cabinet médical, rouge sur fond marine",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-3.jpg",
+  "nom": "realisations/mc-logo",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Logo MC sur un paysage de dunes illustré, violet et orange",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-9.png",
+  "nom": "realisations/eventimmo-affiche",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Affiche des 20 ans de l'agence immobilière Eventimmo",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-15.jpg",
+  "nom": "realisations/os-a-moelle-programme",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Programme de saison du cabaret L'Os à moelle, couverture à triangles",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-18.jpg",
+  "nom": "realisations/os-a-moelle-humour",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Dépliants de la programmation humour de L'Os à moelle",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-19.jpg",
+  "nom": "realisations/os-a-moelle-jazz",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Dépliants de la programmation jazz de L'Os à moelle",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-21.jpg",
+  "nom": "realisations/brasserie-depliant",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Dépliant de La Brasserie @Home, traiteur",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-22.jpg",
+  "nom": "realisations/b-jardin-cartes",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Cartes de visite de B-Jardin, aménagement de jardin",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-23.png",
+  "nom": "realisations/salon-ambroisine-cd",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Pochette et disque du CD Salon Ambroisine",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-25.jpg",
+  "nom": "realisations/eugene-pots",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Deux pots de pâte à tartiner Eugène, étiquettes dessinées",
+  "beaute": 3
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-4.jpg",
+  "nom": "realisations/logosphere-site",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Site web du centre pluridisciplinaire Logosphère sur un ordinateur portable",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-6.jpg",
+  "nom": "realisations/cafe-site",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Site web d'une marque de café, violet et sable, sur un ordinateur portable",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-5.jpg",
+  "nom": "realisations/immobilier-site",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Site web d'un développeur de projets immobiliers, « Living in harmony »",
+  "beaute": 3
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-7.jpg",
+  "nom": "realisations/repas-site",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Site web d'un service de repas livrés à l'école",
+  "beaute": 3
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-8.png",
+  "nom": "realisations/domicile-site",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Site web de services à domicile sur un ordinateur portable",
+  "beaute": 3
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-12.jpg",
+  "nom": "realisations/gestion-flotte-site",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Site web d'un outil de gestion de véhicules sur un écran de bureau",
+  "beaute": 3
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-16.jpg",
+  "nom": "realisations/danse-site",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Site web d'une danseuse sur un écran de bureau",
+  "beaute": 3
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-20.jpg",
+  "nom": "realisations/team-out-site",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Site web de Team Out sur un écran de bureau",
+  "beaute": 3
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-14.jpg",
+  "nom": "realisations/god-save-the-90s",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Page Facebook de la soirée God Save the 90's",
+  "beaute": 3
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-27.jpg",
+  "nom": "realisations/medi-market-3d",
+  "role": "galerie",
+  "ratio": "2:1",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Aménagement 3D d'une parapharmacie Medi-Market : comptoirs, rayons et signalétique",
+  "beaute": 4
+ },
+ {
+  "source": "recu/ikigai-creation-recu/communication-offline-7.jpg",
+  "nom": "realisations/montre-3d",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Rendu 3D d'une montre en acier sur fond noir",
+  "beaute": 3
+ },
+ {
+  "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-13.jpg",
+  "nom": "eugene-plein",
+  "role": "section-fond",
+  "alt": "Pots, étiquettes et bouteille aux couleurs d'Eugène, chocolatier",
+  "mobile": true,
+  "beaute": 5,
+  "zone_texte": "bas"
+ },
+ {
+  "source": "recu/recadrees/lola-portrait.jpg",
+  "nom": "lola",
+  "role": "portrait",
+  "ratio": "1:1",
+  "largeurs": [
+   480,
+   800
+  ],
+  "alt": "Portrait de Lola Goossens, d'Ikigai Création",
+  "beaute": 3,
+  "cadrage": [
+   50,
+   42
+  ]
+ },
+ {
+  "source": "recu/grok/appel-esquisse.jpg",
+  "nom": "grok/appel-esquisse",
+  "role": "section-fond",
+  "alt": "Esquisse au crayon de quatre cercles qui se croisent, surligneur jaune et nuancier marine et jaune",
+  "page": "accueil",
+  "emplacement": "Appel final de l'accueil (fond plein écran, texte à gauche)",
+  "priorite": "Indispensable",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "consigne_scene": "A top-down view of thick cream cotton paper with a light pencil sketch of four overlapping circles drawn with a compass, a bright yellow highlighter pen and a graphite pencil lying beside it, a few eraser crumbs, two blank colour swatch cards in deep navy and sunny yellow, all objects grouped on the right third of the frame.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/services-ouverture.jpg",
+  "nom": "grok/services-ouverture",
+  "role": "ouverture",
+  "alt": "Table de graphiste vue de dessus : papiers, nuancier, règle, crayons et épreuve imprimée de cercles",
+  "page": "services",
+  "emplacement": "Ouverture de la page Services (plein cadre, texte dans une carte à gauche)",
+  "priorite": "Indispensable",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "consigne_scene": "An overhead flat lay on a large pale oak table of graphic design tools: stacks of blank paper stock in cream, white and navy, a fanned colour swatch book with no printing, a green self-healing cutting mat, a steel ruler, a craft knife, sharpened pencils, a pile of blank business cards and a small printed proof showing only abstract circles in navy and yellow, all objects arranged on the right half.",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/atelier.jpg",
+  "nom": "grok/atelier",
+  "role": "section-fond",
+  "alt": "Coin d'atelier de graphiste baigné de lumière : bureau en chêne, épreuves imprimées, plantes et chaise jaune",
+  "page": "agence",
+  "emplacement": "Bandeau de la page L'agence, entre la méthode et les valeurs",
+  "priorite": "Indispensable",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "consigne_scene": "A bright graphic design studio corner in an old townhouse with a tall window and high ceiling: a wide pale oak desk, a large monitor seen from behind so the screen is not visible, neat stacks of printed proofs with abstract shapes only, a pinboard with blank colour swatches, green plants, a mustard yellow chair, nobody in the room.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/service-video.jpg",
+  "nom": "grok/service-video",
+  "role": "carte-service",
+  "alt": "Petit plateau de tournage : caméra sur stabilisateur, panneau LED et boîte à lumière",
+  "page": "services",
+  "emplacement": "Fiche Vidéo de la page Services",
+  "priorite": "Conseillée",
+  "consigne_scene": "A small video production set in a white studio: a cinema camera mounted on a gimbal standing on a table, an LED panel light and a softbox, a coiled cable on the floor, nobody, the camera pointing at an empty paper backdrop.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/service-organisation.jpg",
+  "nom": "grok/service-organisation",
+  "role": "carte-service",
+  "alt": "Mur de planification : cartes blanches et notes jaunes reliées par des fils marine",
+  "page": "services",
+  "emplacement": "Fiche Organisation de la page Services",
+  "priorite": "Conseillée",
+  "consigne_scene": "A project planning wall made of blank white paper cards and yellow sticky notes with absolutely no writing, arranged in neat columns, thin navy string lines connecting some cards, a pencil resting on a small shelf below.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/service-photo.jpg",
+  "nom": "grok/service-photo",
+  "role": "carte-service",
+  "alt": "Prise de vue d'un pot en verre sur fond papier, appareil sur trépied et boîtes à lumière",
+  "page": "services",
+  "emplacement": "Fiche Photo et montage de la page Services",
+  "priorite": "Conseillée",
+  "consigne_scene": "A product photography setup in a small studio: a camera on a tripod facing a plain unlabeled glass jar standing on a seamless cream paper backdrop, two softboxes on stands, nobody.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/service-illustration.jpg",
+  "nom": "grok/service-illustration",
+  "role": "carte-service",
+  "alt": "Bureau d'illustratrice : dessins à l'encre de feuilles et de maisons, feutres pinceaux et godet jaune",
+  "page": "services",
+  "emplacement": "Fiche Illustration de la page Services",
+  "priorite": "Conseillée",
+  "consigne_scene": "An illustrator's desk seen from above: loose ink drawings of leaves, circles and small houses on cream paper with no lettering, black brush pens, a glass of water, a small yellow watercolour pan.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/service-formation.jpg",
+  "nom": "grok/service-formation",
+  "role": "carte-service",
+  "alt": "Table préparée pour une formation : ordinateurs fermés, carnets, cafés et notes jaunes",
+  "page": "services",
+  "emplacement": "Fiche Formations de la page Services",
+  "priorite": "Conseillée",
+  "consigne_scene": "A small workshop table prepared for a small training session: closed laptops, open notebooks with blank pages, pencils, coffee cups, yellow sticky notes with no writing, a whiteboard in the background with only three circles drawn on it, nobody.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/contact-rencontre.jpg",
+  "nom": "grok/contact-rencontre",
+  "role": "section-fond",
+  "alt": "Coin de rendez-vous près d'une fenêtre : table ronde, deux cafés et un carnet de croquis",
+  "page": "contact",
+  "emplacement": "Fond de la section Coordonnées de la page Contact",
+  "priorite": "Conseillée",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "consigne_scene": "A calm meeting corner by a large window looking onto a row of brick townhouses: a small round pale wood table with two chairs, two coffee cups, an open sketchbook with only circles drawn, morning light, nobody.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/erreur-404.jpg",
+  "nom": "grok/erreur-404",
+  "role": "404",
+  "alt": "Un seul disque de papier jaune, perdu sur une grande feuille vide",
+  "page": "404",
+  "emplacement": "Image de la page 404",
+  "priorite": "Indispensable",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "consigne_scene": "A single bright yellow paper disc lying alone on the far right of a very large empty sheet of cream paper, a soft long shadow, a pencil at the very edge of the frame, minimal and a little humorous.",
+  "beaute": 4
+ }
+]

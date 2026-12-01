@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L&#39;agence et la méthode Ikigai · Ikigai Création</title>
+<meta name="description" content="Lola Goossens, graphiste et gestionnaire de projet, et la méthode Ikigai : trouver ce qui relie vos valeurs, vos talents, vos clients et votre image.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ikigai-creation-maquette.vercel.app/agence">
+<style>:root{--fond:#F6F3EC;--texte:#1C1C3A;--voile-fond:#1C1C3A;--ouverture-fond:#1C1C3A;--menu-fond:#F6F3EC}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F6F3EC">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ikigai Création">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="L&#39;agence et la méthode Ikigai · Ikigai Création">
+<meta property="og:description" content="Lola Goossens, graphiste et gestionnaire de projet, et la méthode Ikigai : trouver ce qui relie vos valeurs, vos talents, vos clients et votre image.">
+<meta property="og:url" content="https://ikigai-creation-maquette.vercel.app/agence">
+<meta property="og:image" content="https://ikigai-creation-maquette.vercel.app/assets/partage/agence-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lola Goossens et la méthode Ikigai">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Ikigai Création","legalName":"Ikigai Création SRL","url":"https://ikigai-creation-maquette.vercel.app/","telephone":"+32474236792","email":"hello@ikigaicreation.com","founder":{"@type":"Person","name":"Lola Goossens"},"address":{"@type":"PostalAddress","streetAddress":"Boulevard Général Wahis 14, bte 46","postalCode":"1030","addressLocality":"Schaerbeek","addressRegion":"Bruxelles-Capitale","addressCountry":"BE"},"taxID":"BE 0718.898.672","sameAs":["https://www.instagram.com/ikigaicreationstudio","https://www.facebook.com/ikigaicreationstudio","https://www.linkedin.com/company/73885878"],"description":"Agence de communication visuelle et de stratégie marketing à Bruxelles : identité visuelle, mise en page, vidéo, digital, design 3D, photo, illustration, organisation et formations."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="quatre" aria-hidden="true"><div class="voile-contenu"><span class="voile-cercles" aria-hidden="true"><i></i><i></i><i></i></span><span data-voile-libelle>L&#39;agence</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="intro-logo">
+    <span class="ic ic-contour"></span><span class="ic ic-plein" data-ouverture-objet></span><span class="ic ic-double"><i></i></span>
+    <img class="intro-mot" src="/assets/images/logo-mot-clair-600.png" alt="" width="600" height="212">
+  </div>
+  <p class="ouverture-ligne">Communication visuelle · Bruxelles</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Ikigai Création, accueil">
+      <img src="/assets/images/logo-300.png" alt="" width="300" height="195">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/agence" data-libelle="L&#39;agence" aria-current="page">L&#39;agence</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Parlons de votre projet</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/services" class="menu-lien" data-libelle="Services">Services</a></li><li style="--i:2"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:3"><a href="/agence" class="menu-lien" data-libelle="L&#39;agence" aria-current="page">L&#39;agence</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+32474236792">Appeler +32 474 23 67 92</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv-agence ecran" id="debut">
+  <div class="ouv-texte">
+    <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>L&#39;agence</p>
+    <h1 class="ouv-titre" data-anime="gsap"><span class="l"><span class="li">Une graphiste, une méthode, un seul interlocuteur.</span></span></h1>
+    <p class="ouv-chapo" data-anime="gsap">Ikigai Création, c&#39;est Lola Goossens : graphiste créative et gestionnaire de projet, à Bruxelles. Elle conçoit vos supports et organise tout le reste.</p>
+    <p class="ouv-actions" data-anime="gsap"><a href="/contact#formulaire" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Parlons de votre projet</a></p>
+    <p class="ouv-info" data-info-cle data-anime="gsap"><span class="point-jaune" aria-hidden="true"></span>Schaerbeek, Bruxelles · réponse rapide</p>
+  </div>
+  <div class="agence-portrait">
+    <figure class="media " data-iris-centre="disque" data-fx="zoom" data-fx-force="8" style="--cadrage:50% 42%">
+  <picture>
+    <img src="/assets/images/lola-800.webp" srcset="/assets/images/lola-480.webp 480w, /assets/images/lola-800.webp 800w" sizes="(max-width: 760px) 68vw, 36vw" alt="Portrait de Lola Goossens devant un mur blanc et une plante" width="800" height="800" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+    <span class="trois-cercles " aria-hidden="true"><i class="tc tc-1"></i><i class="tc tc-2"></i><i class="tc tc-3"><b></b></i></span>
+  </div>
+</section>
+<section class="methode-ikigai" id="methode">
+  <div class="conteneur mi-grille">
+    <div class="venn venn--agence" data-fx="trace">
+  <svg class="venn-svg" viewBox="0 0 600 600" aria-hidden="true" focusable="false">
+    <g class="venn-ecart" data-cle="aime"><g class="venn-cercle" data-cle="aime"><g class="venn-flotte" data-cle="aime"><circle class="venn-fond" cx="300" cy="190" r="160"/><circle class="venn-trait" cx="300" cy="190" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="talents"><g class="venn-cercle" data-cle="talents"><g class="venn-flotte" data-cle="talents"><circle class="venn-fond" cx="190" cy="300" r="160"/><circle class="venn-trait" cx="190" cy="300" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="besoin"><g class="venn-cercle" data-cle="besoin"><g class="venn-flotte" data-cle="besoin"><circle class="venn-fond" cx="410" cy="300" r="160"/><circle class="venn-trait" cx="410" cy="300" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="remunere"><g class="venn-cercle" data-cle="remunere"><g class="venn-flotte" data-cle="remunere"><circle class="venn-fond" cx="300" cy="410" r="160"/><circle class="venn-trait" cx="300" cy="410" r="160" pathLength="1"/></g></g></g>
+    <path class="venn-centre" d="M256.1 256.1 A160 160 0 0 1 343.9 256.1 A160 160 0 0 1 343.9 343.9 A160 160 0 0 1 256.1 343.9 A160 160 0 0 1 256.1 256.1 Z"/>
+    <text class="venn-mot" x="300" y="309" text-anchor="middle">IKIGAI</text>
+  </svg>
+  <ul class="venn-libelles">
+    <li class="venn-libelle venn-libelle--aime"><button type="button" class="venn-bouton" data-cle="aime" aria-pressed="false"><strong>Ce que l&#39;on aime faire</strong><span>Vos valeurs</span></button></li><li class="venn-libelle venn-libelle--talents"><button type="button" class="venn-bouton" data-cle="talents" aria-pressed="false"><strong>Nos talents</strong><span>Vos produits</span></button></li><li class="venn-libelle venn-libelle--besoin"><button type="button" class="venn-bouton" data-cle="besoin" aria-pressed="false"><strong>Le monde en a besoin</strong><span>Les attentes de vos clients</span></button></li><li class="venn-libelle venn-libelle--remunere"><button type="button" class="venn-bouton" data-cle="remunere" aria-pressed="false"><strong>On peut en être rémunéré</strong><span>L&#39;image attendue par la cible</span></button></li>
+  </ul>
+</div>
+    <div>
+      <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>La méthode Ikigai</p>
+      <h2 class="titre-section" data-anime="lignes">Votre marque est au centre des quatre cercles.</h2>
+      <p>Ikigai, en japonais, c&#39;est la raison d&#39;être. Appliqué à une marque, il se trouve là où se croisent quatre questions. Touchez un cercle pour le lire.</p>
+      <ul class="mi-liste" data-anime="cascade">
+        <li data-cle="aime"><span><strong>Ce que l&#39;on aime faire.</strong> Ce que vous aimez faire dit vos valeurs : c&#39;est ce qui vous distingue.</span></li><li data-cle="talents"><span><strong>Nos talents.</strong> Vos talents deviennent vos produits et vos services.</span></li><li data-cle="besoin"><span><strong>Le monde en a besoin.</strong> Ce dont le monde a besoin, ce sont les attentes réelles de vos clients.</span></li><li data-cle="remunere"><span><strong>On peut en être rémunéré.</strong> On en est rémunéré quand l&#39;image correspond à celle qu&#39;attend votre cible.</span></li>
+        <li class="mi-centre"><span><strong>Ikigai.</strong> Au centre, l&#39;ikigai : une communication claire, qui vous ressemble et qui vend.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="questions" id="questions">
+  <div class="conteneur">
+    <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>Avant le logo</p>
+    <h2 class="titre-section" data-anime="lignes">Quoi ? Comment ? Pourquoi ?</h2>
+    <p>Avant de refaire un logo, un site ou des réseaux, on se pose trois questions.</p>
+    <div class="questions-grille" data-anime="cascade">
+      <article class="question"><h3>Quoi ?</h3><p>Ce que vous proposez à vos clients.</p></article>
+      <article class="question"><h3>Comment ?</h3><p>La manière dont vous le proposez.</p></article>
+      <article class="question question--pourquoi"><h3><em>Pourquoi ?</em></h3><p>Votre raison d&#39;être : la question la plus importante, et celle à laquelle on répond le moins souvent.</p></article>
+    </div>
+  </div>
+</section>
+<section class="atelier-bande" id="atelier">
+  <figure class="media fin-fond" data-grok data-fx="parallaxe" data-fx-force="10" style="--cadrage:50% 61%;--cadrage-mobile:50% 61%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/atelier-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/atelier-1280.webp" srcset="/assets/images/grok/atelier-640.webp 640w, /assets/images/grok/atelier-1280.webp 1280w, /assets/images/grok/atelier-1920.webp 1920w, /assets/images/grok/atelier-2560.webp 2560w" sizes="100vw" alt="Coin d&#39;atelier de graphiste baigné de lumière : bureau en chêne, épreuves imprimées, plantes et chaise jaune" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur fin-contenu">
+    <div class="fin-carte">
+      <h2 class="titre-section" data-anime="lignes">Créer et organiser, au même endroit.</h2>
+      <p data-anime>Graphisme, mise en page, vidéo et 3D d&#39;un côté ; planification, gestion de projet et formation de l&#39;autre. Les deux au même endroit : moins d&#39;allers-retours.</p>
+    </div>
+  </div>
+</section>
+<section class="valeurs fond-marine" id="valeurs">
+  <div class="conteneur">
+    <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>Ce qui guide chaque projet</p>
+    <h2 class="titre-section" data-anime="lignes">Trois mots, trois cercles.</h2>
+    <ol class="valeurs-grille" data-effet="trois-cercles" data-visuel>
+      <li class="valeur">
+        <span class="etape-cercle ec-1" aria-hidden="true"><i class="ec-plein"></i></span>
+        <h3>Clarté</h3>
+        <p>Un message que l&#39;on comprend tout de suite.</p>
+      </li><li class="valeur">
+        <span class="etape-cercle ec-2" aria-hidden="true"><i class="ec-plein"></i></span>
+        <h3>Cohérence</h3>
+        <p>La même image sur chaque support, du flyer au site.</p>
+      </li><li class="valeur">
+        <span class="etape-cercle ec-3" aria-hidden="true"><i class="ec-plein"></i><i class="ec-anneau"></i></span>
+        <h3>Résultats</h3>
+        <p>Des objectifs fixés au départ, et un planning respecté.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="fin" id="fin">
+  <figure class="media fin-fond" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 54%">
+  <picture>
+    <img src="/assets/images/realisations/as-services-papeterie-1600.webp" srcset="/assets/images/realisations/as-services-papeterie-640.webp 640w, /assets/images/realisations/as-services-papeterie-1024.webp 1024w, /assets/images/realisations/as-services-papeterie-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="conteneur fin-contenu">
+    <div class="fin-carte">
+      <h2 class="titre-section" data-anime="lignes">Trouvons votre ikigai ensemble.</h2>
+      <p data-anime>Un premier échange suffit pour savoir si l&#39;on est faits pour travailler ensemble.</p>
+      <p class="fin-actions" data-anime>
+        <a href="/contact#formulaire" class="bouton" data-libelle="Contact">Parlons de votre projet</a>
+        <a href="/contact" class="bouton bouton--contour" data-libelle="Contact">Faire le test</a>
+      </p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair-300.png" alt="Ikigai Création" width="300" height="195" loading="lazy">
+      <p>Communication visuelle et stratégie marketing, à Bruxelles. Clarté, cohérence et résultats.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p><a href="tel:+32474236792">+32 474 23 67 92</a></p>
+      <p class="pied-email"><span class="selectionnable">hello@ikigaicreation.com</span></p>
+      <p>Boulevard Général Wahis 14, bte 46, 1030 Schaerbeek (Bruxelles)</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/agence" data-libelle="L&#39;agence" aria-current="page">L&#39;agence</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Ikigai</p>
+      <ul><li><a href="https://www.instagram.com/ikigaicreationstudio" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.facebook.com/ikigaicreationstudio" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.linkedin.com/company/73885878" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (nouvel onglet)</span></a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Ikigai Création SRL · BCE 0718.898.672 · Administratrice : Lola Goossens</p>
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter · Conditions générales de vente : à compléter</p>
+    <p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32474236792">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Votre projet</a>
+</div>
+</body>
+</html>

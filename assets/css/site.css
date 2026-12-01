@@ -1,0 +1,537 @@
+/* Ikigai Création · direction « La méthode Ikigai ».
+   Palette : papier #F6F3EC (fond dominant), cartes #FFFFFF, marine #1C1C3A (texte, méthode, appel, pied),
+   jaune #FFD100 (boutons, centre de l'ikigai, surlignage ; jamais en texte sur le papier).
+   Polices : Bodoni Moda (titres, italique pour un mot), Jost (texte, capitales espacées). */
+@font-face { font-family: 'Bodoni Moda'; src: url('/assets/fonts/bodoni-moda-latin-opsz-normal.woff2') format('woff2'); font-weight: 400 900; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Bodoni Moda'; src: url('/assets/fonts/bodoni-moda-latin-opsz-italic.woff2') format('woff2'); font-weight: 400 900; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Jost'; src: url('/assets/fonts/jost-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
+/* Polices de secours ajustées : le texte ne saute pas à l'arrivée des vraies polices. */
+@font-face { font-family: 'Bodoni secours'; src: local('Georgia'), local('Times New Roman'); size-adjust: 94%; ascent-override: 98%; descent-override: 26%; }
+@font-face { font-family: 'Jost secours'; src: local('Arial'), local('Helvetica'); size-adjust: 97%; ascent-override: 103%; descent-override: 33%; }
+
+:root {
+  --papier: #F6F3EC; --carte: #FFFFFF; --marine: #1C1C3A; --jaune: #FFD100; --gris: #5E5D66; --papier-fonce: #ECE6D9;
+  --accent: var(--marine);
+  --police-titres: 'Bodoni Moda', 'Bodoni secours', Georgia, serif;
+  --police-texte: 'Jost', 'Jost secours', system-ui, sans-serif;
+  --texte-doux: #4E4D58;
+  --ligne: color-mix(in srgb, var(--marine) 16%, var(--papier));
+  --rayon: 18px;
+  --largeur: 1280px;
+}
+body { font-weight: 400; letter-spacing: .005em; }
+h1, h2, h3 { font-weight: 500; letter-spacing: -.012em; font-optical-sizing: auto; }
+h3 { font-family: var(--police-texte); font-weight: 600; letter-spacing: 0; line-height: 1.25; }
+em { font-style: italic; }
+.insecable { white-space: nowrap; }
+.selectionnable { user-select: all; -webkit-user-select: all; }
+::selection { background: var(--jaune); color: var(--marine); }
+
+/* Boutons : jaune, texte marine (11,3:1). */
+.bouton { background: var(--jaune); color: var(--marine); font-weight: 600; letter-spacing: .01em; box-shadow: 0 0 0 0 transparent; transition: background-color .25s, box-shadow .25s, color .25s; }
+.bouton:hover { box-shadow: 0 10px 24px -12px color-mix(in srgb, var(--marine) 60%, transparent); }
+.bouton--contour { background: transparent; color: var(--marine); box-shadow: inset 0 0 0 2px currentColor; }
+.fond-marine .bouton--contour, .fin-carte .bouton--contour { color: inherit; }
+.lien-fleche { display: inline-flex; align-items: center; gap: .5em; min-height: 44px; font-weight: 600; text-decoration: none; background: linear-gradient(var(--jaune), var(--jaune)) 0 calc(100% - 10px) / 100% .35em no-repeat; padding-inline: 2px; transition: background-size .3s; }
+.lien-fleche::after { content: '→'; transition: transform .3s var(--courbe); }
+.lien-fleche:hover::after { transform: translateX(4px); }
+.fond-marine .lien-fleche { color: var(--papier); background-image: linear-gradient(var(--jaune), var(--jaune)); background-size: 100% 2px; }
+:focus-visible { outline-color: var(--marine); }
+.fond-marine :focus-visible, .pied :focus-visible { outline-color: var(--jaune); }
+
+.surtitre { display: flex; align-items: center; gap: .7em; margin: 0 0 1em; font-size: .82rem; font-weight: 500; letter-spacing: .26em; text-transform: uppercase; }
+.surtitre-point { flex: none; width: .9em; height: .9em; border-radius: 50%; background: var(--jaune); box-shadow: .55em 0 0 -.05em transparent, inset 0 0 0 0 var(--marine); }
+.titre-section { font-size: clamp(2.1rem, 1.4rem + 2.6vw, 3.9rem); line-height: 1.06; margin-bottom: .45em; padding-top: .16em; }
+.point-jaune { display: inline-block; width: .75em; height: .75em; border-radius: 50%; background: var(--jaune); margin-right: .55em; vertical-align: -.05em; }
+.fond-marine { background: var(--marine); color: var(--papier); --texte: var(--papier); --texte-doux: #D9D6E4; --ligne: color-mix(in srgb, var(--papier) 18%, var(--marine)); }
+
+/* ---------- En-tête ---------- */
+[data-entete] { background: var(--papier); border-bottom-color: transparent; }
+html.entete-defile [data-entete] { border-bottom-color: var(--ligne); }
+.entete-logo img { width: auto; height: 48px; }
+[data-nav] a { font-weight: 500; position: relative; }
+[data-nav] a[aria-current] { text-decoration: none; }
+[data-nav] a::after { content: ''; position: absolute; left: 50%; bottom: 6px; width: 7px; height: 7px; margin-left: -3.5px; border-radius: 50%; background: var(--jaune); transform: scale(0); transition: transform .3s var(--courbe); }
+[data-nav] a[aria-current]::after, [data-nav] a:hover::after { transform: scale(1); }
+[data-menu-bouton], html:not(.js) .menu-sansjs { background: var(--marine); color: var(--papier); }
+[data-menu] .menu-lien[aria-current] { color: var(--marine); background: linear-gradient(var(--jaune), var(--jaune)) 0 85% / 100% .3em no-repeat; width: fit-content; }
+
+/* ---------- Intro (panneau marine, logo du client) ---------- */
+.ouverture-panneau { gap: 28px; color: var(--papier); }
+.intro-logo { position: relative; width: min(440px, 72vw); aspect-ratio: 1404 / 914; }
+.intro-logo .ic { position: absolute; top: 0; width: 8.2%; aspect-ratio: 1; border-radius: 50%; }
+.ic-contour { left: 0; box-shadow: inset 0 0 0 max(2px, .22vw) var(--jaune); }
+.ic-plein { left: 35.2%; background: var(--jaune); }
+.ic-double { left: 89.5%; background: var(--jaune); }
+.ic-double i { position: absolute; inset: 0; left: 28%; width: 100%; border-radius: 50%; box-shadow: inset 0 0 0 max(2px, .22vw) var(--jaune); }
+.intro-mot { position: absolute; left: 0; top: 45.8%; width: 100%; height: auto; }
+.ouverture-ligne { margin: 0; font-size: .82rem; letter-spacing: .3em; text-transform: uppercase; color: #E9E6F2; }
+
+/* ---------- Voile « quatre » : marine, trois cercles du logo, nom de la page ---------- */
+[data-voile] { color: var(--papier); }
+.voile-cercles { display: flex; gap: 14px; }
+.voile-cercles i { width: 18px; height: 18px; border-radius: 50%; background: var(--jaune); }
+.voile-cercles i:first-child { background: transparent; box-shadow: inset 0 0 0 2px var(--jaune); }
+[data-voile-libelle] { font-weight: 500; }
+
+/* ---------- Ouvertures (premier écran de chaque page) ---------- */
+.ouv { position: relative; }
+.ouv-titre { font-size: clamp(2.6rem, min(6.2vw, 10.5vh), 6.4rem); line-height: 1.04; margin: 0 0 .35em; padding-top: .22em; }
+.ouv-titre .l { display: block; clip-path: inset(-.35em -.6em -.18em -.6em); }
+.ouv-titre .li { display: inline-block; will-change: auto; }
+.surligne { font-style: italic; background: linear-gradient(var(--jaune), var(--jaune)) 0 82% / calc(var(--s, 1) * 100%) .36em no-repeat; padding-inline: .04em; }
+.ouv-chapo { max-width: 32em; font-size: clamp(1.05rem, .98rem + .3vw, 1.25rem); color: var(--texte-doux); }
+.ouv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; margin-bottom: 14px; }
+.ouv-info { font-weight: 500; margin: 0; }
+
+/* Accueil : texte à gauche, cercles à droite. */
+.ouv-accueil { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(16px, 3vw, 48px); padding-inline: max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); }
+.ouv-accueil .ouv-texte { padding-block: 12px; }
+.ouv-venn { position: relative; justify-self: center; width: min(100%, 640px, 74svh); }
+.venn { position: relative; width: 100%; aspect-ratio: 1; touch-action: pan-y; }
+.venn-svg { width: 100%; height: 100%; overflow: visible; }
+.venn-fond { fill: transparent; stroke: none; }
+.venn--accueil .venn-fond { fill: rgba(28, 28, 58, .045); }
+/* Les cercles flottent doucement, chacun à son rythme : ils invitent à les attraper (arrêtés hors de l'écran). */
+.venn--accueil .venn-flotte { animation: flotte 7s ease-in-out infinite alternate; }
+.venn--accueil .venn-flotte[data-cle="talents"] { animation-name: flotte-b; animation-duration: 8.5s; }
+.venn--accueil .venn-flotte[data-cle="besoin"] { animation-name: flotte-c; animation-duration: 6.5s; }
+.venn--accueil .venn-flotte[data-cle="remunere"] { animation-name: flotte-d; animation-duration: 9s; }
+@keyframes flotte { 0% { transform: translate(0, 0); } 50% { transform: translate(7px, -9px); } 100% { transform: translate(-6px, 5px); } }
+@keyframes flotte-b { 0% { transform: translate(0, 0); } 50% { transform: translate(-10px, 6px); } 100% { transform: translate(5px, -7px); } }
+@keyframes flotte-c { 0% { transform: translate(0, 0); } 50% { transform: translate(9px, 7px); } 100% { transform: translate(-7px, -4px); } }
+@keyframes flotte-d { 0% { transform: translate(0, 0); } 50% { transform: translate(-6px, 10px); } 100% { transform: translate(8px, -6px); } }
+.venn--accueil .venn-cercle.tire .venn-flotte { animation-play-state: paused; }
+.venn-trait { fill: none; stroke: var(--marine); stroke-width: 1.6; vector-effect: non-scaling-stroke; }
+.venn--accueil .venn-cercle { cursor: grab; }
+.venn--accueil .venn-cercle.tire { cursor: grabbing; }
+.venn-centre { fill: var(--jaune); }
+.venn-mot { font-family: var(--police-texte); font-weight: 600; font-size: 24px; letter-spacing: .12em; fill: var(--marine); pointer-events: none; }
+.venn-libelles { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; pointer-events: none; }
+.venn-libelle { position: absolute; width: 26%; transform: translate(-50%, -50%); text-align: center; line-height: 1.2; }
+.venn-libelle strong { display: block; font-weight: 500; font-size: clamp(.8rem, .7rem + .35vw, 1rem); }
+.venn-libelle span { display: block; margin-top: .3em; font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase; color: var(--texte-doux); }
+.venn-libelle--aime { left: 50%; top: 13%; width: 34%; }
+.venn-libelle--talents { left: 15%; top: 50%; }
+.venn-libelle--besoin { left: 85%; top: 50%; }
+.venn-libelle--remunere { left: 50%; top: 87%; width: 34%; }
+.venn-aide { position: absolute; left: 0; right: 0; bottom: -8px; margin: 0; text-align: center; font-size: .8125rem; letter-spacing: .18em; text-transform: uppercase; color: var(--texte-doux); }
+.venn-aide .aide-tactile, .venn-aide .aide-sans { display: none; }
+@media (hover: none) { .venn-aide .aide-souris { display: none; } .venn-aide .aide-tactile { display: inline; } }
+.venn-aide.sans-quatre .aide-souris, .venn-aide.sans-quatre .aide-tactile { display: none; }
+.venn-aide.sans-quatre .aide-sans { display: inline; color: var(--marine); font-weight: 600; }
+html:not(.js) .venn-aide { display: none; }
+
+@media (max-width: 760px) {
+  .ouv-accueil { grid-template-columns: minmax(0, 1fr); align-content: start; gap: 4px; padding-top: calc(var(--entete-h) + 14px); }
+  .ouv-venn { width: min(100%, 440px, 46svh); order: 2; }
+  .venn-libelle { width: 30%; }
+  .venn-libelle span { display: none; }
+  .venn-libelle strong { font-size: .75rem; }
+  .venn-aide { bottom: -18px; }
+}
+@media (max-height: 820px) and (min-width: 761px) {
+  .ouv-titre { font-size: clamp(2.4rem, min(5.4vw, 9.6vh), 5.6rem); }
+  .ouv-venn { width: min(100%, 560px, 72svh); }
+}
+@media (max-height: 500px) and (min-width: 761px) {
+  .ouv-titre { font-size: clamp(1.8rem, 7.4vh, 2.6rem); }
+  .ouv-venn { width: min(100%, 70svh); }
+  .venn-libelle span { display: none; }
+  .venn-libelle strong { font-size: .75rem; }
+  .venn-aide { display: none; }
+  .ouv .surtitre { display: none; }
+}
+@media (max-width: 760px) and (max-height: 700px) {
+  .ouv-chapo { display: none; }
+  .ouv-titre { font-size: clamp(2.1rem, 10vw, 2.8rem); }
+  .ouv-venn { width: min(100%, 330px, 42svh); }
+}
+html:not(.js) .ecran { min-height: calc(100svh - 120px); }
+
+/* ---------- Ruban des métiers ---------- */
+.metiers { padding-block: clamp(36px, 6vw, 80px); border-block: 1px solid var(--ligne); background: var(--papier); }
+.metiers-ruban p { font-family: var(--police-titres); font-size: clamp(2.6rem, 7vw, 6.6rem); line-height: 1.12; font-weight: 500; padding-block: .06em; }
+.metiers-italique { font-style: italic; color: var(--texte-doux); }
+
+/* ---------- Réalisations choisies (rangée qui glisse) ---------- */
+.choix { padding-block: clamp(56px, 8vw, 110px) clamp(40px, 6vw, 80px); overflow: hidden; overflow: clip; }
+.choix-tete { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(16px, 4vw, 64px); align-items: end; margin-bottom: clamp(28px, 4vw, 56px); }
+.choix-intro p { color: var(--texte-doux); max-width: 30em; }
+.choix-fenetre { overflow: hidden; overflow: clip; }
+.choix-piste { list-style: none; margin: 0; padding: 0 max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); display: flex; gap: clamp(14px, 2vw, 28px); width: max-content; }
+.choix-carte { width: clamp(280px, 34vw, 520px); flex: none; }
+.choix-carte a { display: block; text-decoration: none; }
+.choix-media { aspect-ratio: 4 / 3 !important; border-radius: var(--rayon); }
+.choix-media img { transition: transform .8s var(--courbe); }
+.choix-carte a:hover .choix-media img { transform: scale(1.04); }
+.choix-legende { display: flex; justify-content: space-between; gap: 12px; padding: 14px 4px 0; font-size: 1rem; }
+.choix-legende strong { font-weight: 600; }
+.choix-legende span { color: var(--texte-doux); text-align: right; }
+@media (max-width: 760px) {
+  .choix-tete { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .choix-fenetre { overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+  .choix-piste { width: max-content; }
+  .choix-carte { width: 78vw; scroll-snap-align: center; }
+  .choix-legende { flex-direction: column; gap: 2px; }
+  .choix-legende span { text-align: left; }
+}
+html:not(.js) .choix-fenetre { overflow-x: auto; }
+
+/* ---------- Eugène en plein écran ---------- */
+.plein { background: var(--papier); }
+.plein [data-collant] { display: grid; place-items: center; }
+.plein .media { position: absolute; inset: 0; border-radius: 0; }
+.plein-mots { position: relative; z-index: 2; display: flex; gap: .35em; margin: 0; font-family: var(--police-titres); font-size: clamp(2.4rem, 7vw, 6.2rem); line-height: 1.1; font-weight: 500; pointer-events: none; }
+.plein-mots span { display: inline-block; background: var(--papier); padding: .02em .22em .1em; border-radius: 12px; }
+.plein-mots span:last-child { font-style: italic; }
+.plein-legende { position: absolute; z-index: 2; left: 50%; bottom: calc(var(--barres-h) + 28px); transform: translateX(-50%); width: min(92%, 760px); margin: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 18px; padding: 14px 20px; border-radius: 16px; background: var(--papier); color: var(--marine); box-shadow: 0 18px 40px -24px rgba(0, 0, 0, .45); }
+:is(html.secours, html:not(.js)) .plein-mots { position: absolute; top: 12%; }
+:is(html.secours, html:not(.js)) .plein [data-collant] { min-height: 100svh; }
+
+/* ---------- Index des métiers ---------- */
+.index { padding-block: clamp(64px, 8vw, 120px); position: relative; }
+.index-grille { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.4fr); gap: clamp(24px, 5vw, 80px); align-items: start; }
+.index-tete { position: sticky; top: calc(var(--entete-h) + 32px); }
+.index-tete p { color: var(--texte-doux); max-width: 26em; }
+.index-liste { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ligne); }
+.index-liste li { border-bottom: 1px solid var(--ligne); }
+.index-lien { display: grid; grid-template-columns: 3.2em minmax(0, 1fr) auto; align-items: center; column-gap: 14px; min-height: 68px; padding: 11px 8px; text-decoration: none; position: relative; transition: padding .35s var(--courbe), background-color .35s; }
+.index-num { font-size: .85rem; letter-spacing: .14em; color: var(--texte-doux); font-variant-numeric: tabular-nums; }
+.index-titre { font-family: var(--police-titres); font-size: clamp(1.45rem, 1.1rem + 1.2vw, 2.3rem); line-height: 1.15; font-weight: 500; }
+.index-court { grid-column: 2; font-size: .95rem; color: var(--texte-doux); }
+.index-rond { grid-column: 3; grid-row: 1 / span 2; width: 22px; height: 22px; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--marine); transition: background-color .3s, transform .35s var(--courbe); }
+.index-lien:hover, .index-lien:focus-visible { padding-left: 20px; background: var(--carte); }
+.index-lien:hover .index-rond, .index-lien:focus-visible .index-rond { background: var(--jaune); box-shadow: none; transform: scale(1.25); }
+.index-apercu { position: fixed; left: 0; top: 0; z-index: 30; width: 260px; aspect-ratio: 4 / 3; border-radius: 16px; overflow: hidden; pointer-events: none; opacity: 0; box-shadow: 0 24px 48px -24px rgba(28, 28, 58, .55); }
+.index-apercu img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 760px) {
+  .index-grille { grid-template-columns: minmax(0, 1fr); }
+  .index-tete { position: static; }
+  .index-lien { min-height: 64px; }
+}
+
+/* ---------- Méthode (fond marine, trois cercles du logo) ---------- */
+.methode { padding-block: clamp(72px, 9vw, 140px); }
+.methode-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(28px, 6vw, 96px); align-items: start; }
+.methode-tete { position: sticky; top: calc(var(--entete-h) + 40px); }
+.methode-etapes { list-style: none; margin: 0; padding: 0; position: relative; display: grid; gap: clamp(36px, 7vh, 80px); }
+.methode-etapes::before { content: ''; position: absolute; left: 31px; top: 34px; bottom: 34px; width: 2px; background: color-mix(in srgb, var(--papier) 22%, var(--marine)); }
+.etape { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 22px; align-items: start; }
+.etape h3 { font-family: var(--police-titres); font-weight: 500; font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.4rem); margin: .1em 0 .3em; }
+.etape p { color: var(--texte-doux); margin: 0; max-width: 30em; }
+.etape-cercle { position: relative; width: 64px; height: 64px; border-radius: 50%; background: var(--marine); box-shadow: inset 0 0 0 3px var(--jaune); }
+.ec-plein { position: absolute; inset: 0; border-radius: 50%; background: var(--jaune); transform: scale(var(--p, 1)); }
+.ec-anneau { position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 3px var(--jaune); transform: translateX(calc(var(--d, 1) * 22px)); }
+.ec-1 .ec-plein { transform: scale(0); }
+.methode-fin { grid-column: 2; margin: clamp(28px, 6vh, 60px) 0 0 86px; font-family: var(--police-titres); font-style: italic; font-size: clamp(1.7rem, 1.2rem + 1.6vw, 2.8rem); line-height: 1.2; }
+@media (max-width: 760px) {
+  .methode-grille { grid-template-columns: minmax(0, 1fr); }
+  .methode-tete { position: static; }
+  .methode-fin { grid-column: 1; margin-left: 0; }
+  .etape { grid-template-columns: 52px minmax(0, 1fr); gap: 16px; }
+  .etape-cercle { width: 52px; height: 52px; }
+  .methode-etapes::before { left: 25px; }
+}
+
+/* ---------- Le test (accueil) ---------- */
+.test { padding-block: clamp(64px, 8vw, 120px); }
+.test-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(24px, 5vw, 80px); align-items: center; }
+.test-tete p { color: var(--texte-doux); max-width: 28em; }
+.test-carte { position: relative; background: var(--carte); border-radius: 28px; padding: clamp(24px, 4vw, 48px); box-shadow: 0 30px 60px -40px rgba(28, 28, 58, .45); overflow: hidden; }
+.anneau { position: absolute; right: -60px; top: -60px; width: 240px; height: 240px; transform: rotate(-90deg); pointer-events: none; }
+.anneau-fond { fill: none; stroke: var(--papier-fonce); stroke-width: 9; }
+.anneau-trait { fill: none; stroke: var(--jaune); stroke-width: 9; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: var(--anneau, 1); }
+.test-question { position: relative; font-family: var(--police-titres); font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.4rem); margin: 0 0 18px; }
+.test-choix { position: relative; list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.pastille { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 999px; box-shadow: inset 0 0 0 2px var(--marine); text-decoration: none; font-weight: 500; background: var(--carte); color: var(--marine); transition: background-color .25s, color .25s; }
+.pastille:hover, .pastille[aria-pressed="true"] { background: var(--marine); color: var(--papier); }
+.test-suite { position: relative; margin: 0; font-size: .92rem; color: var(--texte-doux); }
+@media (max-width: 760px) { .test-grille { grid-template-columns: minmax(0, 1fr); } .anneau { width: 180px; height: 180px; right: -50px; top: -50px; } }
+
+/* ---------- Lola et la citation ---------- */
+.lola { padding-block: clamp(64px, 8vw, 120px) clamp(48px, 7vw, 100px); }
+.lola-grille { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 96px); align-items: center; }
+.lola-portrait-cadre { position: relative; width: min(100%, 440px); justify-self: center; }
+.lola-portrait { aspect-ratio: 1 !important; border-radius: 50%; box-shadow: 0 0 0 10px var(--papier), 0 0 0 12px var(--jaune); }
+.lola-cercles { position: absolute; right: -6%; bottom: 4%; }
+.lola-texte p { color: var(--texte-doux); max-width: 30em; }
+.pierres { margin-top: clamp(48px, 7vw, 96px); text-align: center; }
+.pierres blockquote { margin: 0 auto; max-width: 980px; }
+.pierres-texte { font-family: var(--police-titres); font-size: clamp(1.7rem, 1.1rem + 2.2vw, 3.3rem); line-height: 1.28; font-style: italic; margin: 0 0 .6em; }
+.pierre { display: inline-block; }
+.pierres figcaption { font-size: .82rem; letter-spacing: .26em; text-transform: uppercase; color: var(--texte-doux); }
+@media (max-width: 760px) { .lola-grille { grid-template-columns: minmax(0, 1fr); } .lola-portrait-cadre { width: min(76%, 320px); } }
+
+/* Trois cercles du logo, en petit. */
+.trois-cercles { display: inline-flex; gap: 10px; align-items: center; }
+.trois-cercles .tc { position: relative; width: 22px; height: 22px; border-radius: 50%; background: var(--jaune); }
+.trois-cercles .tc-1 { background: transparent; box-shadow: inset 0 0 0 2px var(--marine); }
+.trois-cercles .tc-3 b { position: absolute; inset: 0; left: 7px; width: 22px; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--marine); }
+
+/* ---------- Appel final ---------- */
+.fin { position: relative; isolation: isolate; min-height: min(92svh, 860px); display: grid; align-items: center; padding-block: clamp(64px, 10vw, 120px); background-color: var(--papier); }
+.fin-fond { position: absolute !important; inset: 0; z-index: -1; border-radius: 0; }
+.fin-contenu { width: min(100% - 2 * var(--gouttiere), var(--largeur)); }
+.fin-carte { width: min(100%, 560px); background: var(--papier); border-radius: 28px; padding: clamp(28px, 4vw, 52px); box-shadow: 0 30px 70px -40px rgba(28, 28, 58, .5); }
+.fin-carte p { color: var(--texte-doux); }
+.fin-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
+@media (max-width: 760px) { .fin { align-items: end; min-height: 86svh; } }
+
+/* ---------- Pied de page (marine) ---------- */
+.pied { background: var(--marine); color: var(--papier); border-top: 0; padding: clamp(56px, 8vw, 96px) 0 calc(28px + var(--barres-h)); --texte-doux: #D9D6E4; }
+.pied-grille { grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); }
+.pied-marque img { width: 120px; height: auto; margin-bottom: 18px; }
+.pied-marque p { color: var(--texte-doux); max-width: 22em; }
+.pied-titre { font-size: .8rem; letter-spacing: .24em; text-transform: uppercase; color: var(--jaune); margin-bottom: .6em; }
+.pied p { margin: 0 0 .3em; }
+.pied a { text-decoration: none; }
+.pied a:hover { text-decoration: underline; text-underline-offset: .25em; }
+.pied-email { min-height: 44px; display: flex; align-items: center; overflow-wrap: anywhere; }
+.pied-bas { color: var(--texte-doux); border-top: 1px solid color-mix(in srgb, var(--papier) 16%, var(--marine)); padding-top: 22px; flex-direction: column; gap: 4px; }
+@media (max-width: 900px) { .pied-grille { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (max-width: 520px) { .pied-grille { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Barre fixe du téléphone ---------- */
+[data-barre-fixe] { background: var(--papier); }
+[data-barre-fixe] .bouton--contour { color: var(--marine); }
+
+/* ---------- Pages intérieures : ouvertures ---------- */
+/* Services : table de graphiste en plein cadre, carte-sommaire à gauche. */
+.ouv-services { position: relative; isolation: isolate; justify-content: center; padding-inline: max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); background-color: var(--papier-fonce); }
+.ouv-services .ouv-fond { position: absolute !important; inset: 0; z-index: -1; border-radius: 0; }
+.ouv-carte { width: min(100%, 620px); background: var(--papier); border-radius: 28px; padding: clamp(24px, 3.4vw, 48px); box-shadow: 0 30px 70px -40px rgba(28, 28, 58, .55); }
+.ouv-carte .ouv-titre { font-size: clamp(2.3rem, min(4.6vw, 8.4vh), 4.6rem); }
+.sommaire-metiers { list-style: none; margin: 0 0 18px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.sommaire-metiers a { display: inline-flex; align-items: center; gap: .45em; min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--carte); box-shadow: inset 0 0 0 1px var(--ligne); text-decoration: none; font-size: .92rem; font-weight: 500; }
+.sommaire-metiers a:hover { background: var(--jaune); box-shadow: none; }
+.sommaire-metiers span { font-size: .75rem; color: var(--texte-doux); font-variant-numeric: tabular-nums; }
+.badge-dix { position: absolute; right: clamp(16px, 6vw, 120px); top: calc(var(--entete-h) + 6vh); width: clamp(110px, 12vw, 170px); aspect-ratio: 1; border-radius: 50%; background: var(--jaune); display: grid; place-content: center; text-align: center; line-height: 1.2; box-shadow: 0 20px 40px -24px rgba(28, 28, 58, .6); }
+.badge-dix strong { font-family: var(--police-titres); font-size: clamp(2.6rem, 4vw, 4.2rem); font-weight: 500; }
+.badge-dix span { font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; margin-top: 10px; }
+@media (max-width: 760px) {
+  .ouv-services { justify-content: flex-end; }
+  .ouv-carte { padding: 22px; }
+  .badge-dix { top: calc(var(--entete-h) + 14px); right: var(--gouttiere); width: 96px; }
+  .badge-dix strong { font-size: 2.2rem; }
+  .sommaire-metiers a { font-size: .85rem; padding: 0 12px; }
+}
+@media (max-height: 820px) and (min-width: 761px) { .sommaire-metiers a { min-height: 44px; font-size: .85rem; } .ouv-carte .ouv-chapo { display: none; } }
+@media (max-height: 500px) { .sommaire-metiers { display: none; } .badge-dix { display: none; } }
+@media (max-width: 760px) and (max-height: 700px), (max-width: 380px) { .badge-dix { display: none; } .ouv-services .sommaire-metiers, .ouv-services .ouv-chapo { display: none; } }
+
+/* Familles de services : rangées image et texte, alternées. */
+.famille { padding-block: clamp(48px, 7vw, 96px); }
+.famille + .famille { border-top: 1px solid var(--ligne); }
+.famille-grille { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: center; }
+.famille:nth-of-type(even) .famille-grille > :first-child { order: 2; }
+.famille-media { aspect-ratio: 16 / 11 !important; border-radius: var(--rayon); }
+.famille-visuel { aspect-ratio: 16 / 11; border-radius: var(--rayon); background: var(--carte); display: grid; place-items: center; padding: 6%; }
+.famille-visuel .venn { width: min(100%, 360px); }
+.famille-num { font-family: var(--police-titres); font-style: italic; font-size: clamp(1.4rem, 1.1rem + 1vw, 2rem); line-height: 1.3; color: var(--texte-doux); margin: 0 0 .35em; }
+.famille h2 { padding-top: .18em; }
+.famille h2 { font-size: clamp(2rem, 1.4rem + 2vw, 3.4rem); line-height: 1.08; }
+.famille-texte > p { color: var(--texte-doux); max-width: 30em; }
+.prestations { list-style: none; margin: 18px 0 22px; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--ligne); }
+.prestations li { display: flex; align-items: center; gap: 12px; padding: 11px 2px; border-bottom: 1px solid var(--ligne); font-weight: 500; }
+.prestations li::before { content: ''; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--jaune); }
+.famille-exemple { font-size: .95rem; color: var(--texte-doux); }
+@media (max-width: 760px) {
+  .famille-grille { grid-template-columns: minmax(0, 1fr); }
+  .famille:nth-of-type(even) .famille-grille > :first-child { order: 0; }
+  .famille-grille > .media, .famille-grille > .famille-visuel { order: 2; }
+}
+
+/* Réalisations : mosaïque qui s'assemble. */
+.ouv-real { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: clamp(20px, 4vw, 64px); padding-inline: max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); }
+.mosaique { position: relative; width: 100%; aspect-ratio: 1 / 1; max-height: 74svh; justify-self: center; }
+.mosaique .tuile { position: absolute; border-radius: 14px; box-shadow: 0 18px 40px -26px rgba(28, 28, 58, .55); }
+.tuile-1 { left: 0; top: 0; width: 49%; height: 39%; }
+.tuile-2 { left: 51%; top: 0; width: 49%; height: 24%; }
+.tuile-3 { left: 51%; top: 26%; width: 23.5%; height: 24%; }
+.tuile-4 { left: 76.5%; top: 26%; width: 23.5%; height: 24%; }
+.tuile-5 { left: 0; top: 41%; width: 49%; height: 30%; }
+.tuile-6 { left: 51%; top: 52%; width: 49%; height: 48%; }
+.tuile-7 { left: 0; top: 73%; width: 49%; height: 27%; }
+.mosaique .tuile img { border-radius: inherit; }
+@media (max-width: 760px) {
+  .ouv-real { grid-template-columns: minmax(0, 1fr); align-content: start; padding-top: calc(var(--entete-h) + 14px); }
+  .mosaique { width: min(100%, 44svh); order: 2; }
+}
+@media (max-height: 820px) and (min-width: 761px) { .mosaique { max-height: 70svh; width: min(100%, 70svh); } }
+
+.galerie-real { padding-block: clamp(48px, 7vw, 96px); }
+.filtres { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-bottom: 26px; }
+.filtres button { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: var(--carte); box-shadow: inset 0 0 0 1px var(--ligne); font-weight: 500; color: var(--marine); }
+.filtres button[aria-pressed="true"] { background: var(--marine); color: var(--papier); box-shadow: none; }
+.filtres-compte { margin: 0 0 0 auto; color: var(--texte-doux); font-size: .95rem; }
+.grille-real { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 26px); }
+.grille-real li { position: relative; }
+.grille-real li.cache { display: none; }
+.real-ouvrir { display: block; width: 100%; padding: 0; border: 0; background: none; text-align: left; color: inherit; }
+.real-media { aspect-ratio: 4 / 3 !important; border-radius: 16px; }
+.real-media img { transition: transform .7s var(--courbe); }
+.real-ouvrir:hover .real-media img { transform: scale(1.04); }
+.real-legende { display: block; padding: 12px 2px 4px; }
+.real-legende strong { display: block; font-weight: 600; }
+.real-legende span { color: var(--texte-doux); font-size: .95rem; }
+.legendes-note { margin-top: 24px; font-size: .9rem; color: var(--texte-doux); }
+@media (max-width: 1000px) { .grille-real { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .grille-real { grid-template-columns: minmax(0, 1fr); } .filtres-compte { width: 100%; margin: 0; } }
+
+.visionneuse { position: fixed; inset: 0; z-index: 950; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--marine); color: var(--papier); }
+.visionneuse[open] { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; }
+.visionneuse::backdrop { background: var(--marine); }
+.vis-haut { display: flex; justify-content: flex-end; padding: 12px var(--gouttiere); }
+.vis-scene { min-width: 0; min-height: 0; display: grid; place-items: center; padding: 0 var(--gouttiere); }
+.vis-scene { position: relative; }
+.vis-scene img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; border-radius: 12px; }
+.vis-bas { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px var(--gouttiere) calc(18px + env(safe-area-inset-bottom)); }
+.vis-legende { margin: 0; }
+.vis-legende strong { display: block; }
+.vis-legende span { color: #D9D6E4; }
+.vis-bouton { min-width: 48px; min-height: 48px; border-radius: 999px; border: 0; background: var(--papier); color: var(--marine); font-weight: 600; padding: 0 16px; }
+.vis-fleches { display: flex; gap: 8px; }
+
+/* L'agence. */
+.ouv-agence { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; gap: clamp(20px, 4vw, 64px); padding-inline: max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); }
+.agence-portrait { position: relative; justify-self: center; width: min(100%, 500px, 62svh); }
+.agence-portrait .media { aspect-ratio: 1 !important; border-radius: 50%; }
+.agence-portrait::before { content: ''; position: absolute; inset: -14px; border-radius: 50%; box-shadow: inset 0 0 0 3px var(--jaune); transform: translateX(26px); pointer-events: none; }
+.agence-portrait .trois-cercles { position: absolute; left: -4%; bottom: 6%; }
+@media (max-width: 760px) {
+  .ouv-agence { grid-template-columns: minmax(0, 1fr); align-content: start; padding-top: calc(var(--entete-h) + 14px); }
+  .agence-portrait { width: min(68%, 34svh); order: 2; }
+}
+@media (max-height: 820px) and (min-width: 761px) { .agence-portrait { width: min(100%, 420px, 58svh); } }
+
+.methode-ikigai { padding-block: clamp(72px, 10vw, 140px); }
+.mi-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 96px); align-items: center; }
+.mi-grille .venn { width: min(100%, 560px); justify-self: center; }
+.venn--agence .venn-libelles { pointer-events: auto; }
+.venn-bouton { display: block; width: 100%; padding: 6px 4px; min-height: 44px; border: 0; border-radius: 14px; background: transparent; color: var(--marine); text-align: center; cursor: pointer; }
+.venn-bouton:hover, .venn-bouton[aria-pressed="true"] { background: var(--jaune); }
+.venn--agence .venn-cercle.actif .venn-trait { stroke-width: 3; }
+.venn--agence .venn-cercle.actif .venn-fond { fill: color-mix(in srgb, var(--jaune) 22%, transparent); }
+.mi-liste { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 4px; }
+.mi-liste li { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 12px; padding: 12px; border-radius: 14px; transition: background-color .3s; }
+.mi-liste li::before { content: ''; width: 14px; height: 14px; margin-top: .35em; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--marine); }
+.mi-liste li.actif { background: var(--carte); }
+.mi-liste li.actif::before, .mi-liste li.mi-centre::before { background: var(--jaune); box-shadow: none; }
+.mi-liste strong { font-weight: 600; }
+@media (max-width: 760px) { .mi-grille { grid-template-columns: minmax(0, 1fr); } .venn--agence .venn-libelle span { display: none; } .venn-bouton strong { font-size: .75rem; } }
+
+.questions { padding-block: clamp(64px, 9vw, 120px); }
+.questions-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 3vw, 40px); margin-top: 28px; }
+.question { background: var(--carte); border-radius: 24px; padding: clamp(22px, 3vw, 36px); }
+.question h3 { font-family: var(--police-titres); font-weight: 500; font-size: clamp(2.2rem, 1.6rem + 2vw, 3.6rem); line-height: 1.12; margin: 0 0 .25em; }
+.question--pourquoi { background: var(--marine); color: var(--papier); }
+.question--pourquoi h3 em { background: linear-gradient(var(--jaune), var(--jaune)) 0 85% / 100% .3em no-repeat; color: var(--papier); }
+.question p { margin: 0; }
+@media (max-width: 860px) { .questions-grille { grid-template-columns: minmax(0, 1fr); } }
+
+.atelier-bande { position: relative; isolation: isolate; min-height: min(86svh, 820px); display: grid; align-items: end; padding-block: clamp(48px, 8vw, 96px); background-color: var(--papier-fonce); }
+.atelier-bande .fin-fond { position: absolute !important; inset: 0; z-index: -1; border-radius: 0; }
+
+.valeurs { padding-block: clamp(80px, 11vw, 150px); }
+.valeurs-grille { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 4vw, 56px); }
+.valeur { display: grid; gap: 16px; }
+.valeur .etape-cercle { width: 88px; height: 88px; }
+.valeur h3 { font-family: var(--police-titres); font-weight: 500; font-size: clamp(2rem, 1.6rem + 1.4vw, 3rem); margin: 0; }
+.valeur p { color: var(--texte-doux); margin: 0; }
+@media (max-width: 760px) { .valeurs-grille { grid-template-columns: minmax(0, 1fr); } }
+
+/* Contact : le test en ouverture. */
+.ouv-contact { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); align-items: center; gap: clamp(20px, 4vw, 64px); padding-inline: max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); }
+.ouv-contact .ouv-titre { font-size: clamp(2.4rem, min(5vw, 9.5vh), 5.2rem); }
+.testeur { position: relative; background: var(--carte); border-radius: 30px; padding: clamp(22px, 3.6vw, 52px); box-shadow: 0 30px 70px -40px rgba(28, 28, 58, .5); min-height: 0; }
+.testeur-haut { display: flex; align-items: center; gap: 18px; margin-bottom: 14px; }
+.testeur-anneau { position: relative; flex: none; width: clamp(96px, 11vw, 156px); aspect-ratio: 1; }
+.testeur-anneau svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.testeur-anneau .anneau-trait { transition: stroke-dashoffset .9s var(--courbe); }
+.testeur-pourcent { position: absolute; inset: 0; margin: 0; display: grid; place-content: center; text-align: center; font-family: var(--police-titres); font-size: clamp(1.4rem, 1.1rem + 1vw, 2rem); font-variant-numeric: tabular-nums; line-height: 1.25; }
+.testeur-pourcent > span { display: block; min-width: 3.4em; }
+.testeur-pourcent small { display: block; font-family: var(--police-texte); font-size: .75rem; line-height: 1.2; letter-spacing: .12em; text-transform: uppercase; margin-top: 10px; color: var(--texte-doux); }
+.testeur-etape { margin: 0 0 4px; font-size: .82rem; letter-spacing: .2em; text-transform: uppercase; color: var(--texte-doux); }
+.testeur-question { margin: 0; font-family: var(--police-titres); font-size: clamp(1.5rem, 1.1rem + 1.1vw, 2.2rem); line-height: 1.15; }
+.testeur-choix { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.testeur-choix .pastille { width: 100%; justify-content: center; min-height: 56px; font-size: 1.02rem; }
+.testeur-choix .pastille { border: 0; cursor: pointer; }
+.testeur-resultat { margin: 0; }
+.testeur-resultat p { font-size: clamp(1.05rem, 1rem + .3vw, 1.25rem); }
+.testeur-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0; }
+.testeur-actions .lien-simple { display: inline-flex; align-items: center; min-height: 44px; padding: 0 6px; color: var(--texte-doux); }
+.testeur [hidden] { display: none !important; }
+html:not(.js) .testeur-resultat { display: none; }
+@media (max-width: 760px) {
+  .ouv-contact { grid-template-columns: minmax(0, 1fr); align-content: start; padding-top: calc(var(--entete-h) + 14px); }
+  .testeur .pastille { min-height: 44px; padding: 0 14px; font-size: .95rem; }
+}
+@media (max-height: 820px) and (min-width: 761px) { .testeur-anneau { width: 86px; } .testeur .pastille { min-height: 44px; } }
+@media (max-height: 500px) { .testeur-haut { display: none; } }
+
+.formulaire-section { padding-block: clamp(64px, 9vw, 120px); }
+.form-grille > *, .formulaire, .champ { min-width: 0; }
+.champ input, .champ select, .champ textarea { width: 100%; min-width: 0; max-width: 100%; }
+.form-grille { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(24px, 5vw, 80px); align-items: start; }
+.form-tete { position: sticky; top: calc(var(--entete-h) + 32px); }
+.form-tete p { color: var(--texte-doux); }
+.formulaire { background: var(--carte); border-radius: 28px; padding: clamp(22px, 3.4vw, 44px); }
+.champs-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 18px; }
+.champ input, .champ select, .champ textarea { background: var(--papier); border-color: color-mix(in srgb, var(--marine) 38%, var(--papier)); border-radius: 12px; }
+.champ textarea { min-height: 150px; resize: vertical; }
+.case { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 12px; align-items: start; margin-bottom: 14px; }
+.case input { width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--marine); }
+.form-pied { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+[data-message-envoi] { background: var(--jaune); color: var(--marine); margin-top: 16px; }
+@media (max-width: 1000px) { .form-grille { grid-template-columns: minmax(0, 1fr); } .form-tete { position: static; } }
+@media (max-width: 760px) { .champs-2 { grid-template-columns: minmax(0, 1fr); } }
+
+.coordonnees { position: relative; isolation: isolate; padding-block: clamp(64px, 9vw, 120px); background-color: var(--papier-fonce); }
+.coordonnees .fin-fond { position: absolute !important; inset: 0; z-index: -1; border-radius: 0; }
+.coord-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(16px, 3vw, 40px); align-items: stretch; }
+.coord-carte { background: var(--papier); border-radius: 28px; padding: clamp(22px, 3.4vw, 44px); }
+.coord-liste { margin: 0; display: grid; gap: 14px; }
+.coord-liste dt { font-size: .8rem; letter-spacing: .22em; text-transform: uppercase; color: var(--texte-doux); }
+.coord-liste dd { margin: 0; font-size: 1.15rem; font-weight: 500; }
+.coord-liste a { display: inline-flex; align-items: center; min-height: 44px; }
+.email-ligne { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.copier { min-height: 44px; padding: 0 14px; border-radius: 999px; border: 0; background: var(--jaune); color: var(--marine); font-weight: 600; font-size: .9rem; }
+.reseaux { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.plan { background: var(--papier); border-radius: 28px; padding: clamp(16px, 2.4vw, 28px); display: grid; align-content: center; }
+.plan svg { width: 100%; height: auto; }
+.plan-ceinture { fill: rgba(28, 28, 58, .06); stroke: var(--marine); stroke-width: 3; }
+.plan-zone { fill: rgba(255, 209, 0, .28); stroke: none; }
+.plan-canal { fill: none; stroke: #8AA7C8; stroke-width: 8; stroke-linecap: round; }
+.plan-route { fill: none; stroke: color-mix(in srgb, var(--marine) 34%, var(--papier)); stroke-width: 3; stroke-linecap: round; }
+.plan-texte { font-family: var(--police-texte); font-size: 18px; fill: var(--marine); }
+.plan-texte--fort { font-weight: 600; }
+.plan-point { fill: var(--jaune); stroke: var(--marine); stroke-width: 3; }
+.plan p { margin: 10px 0 0; font-size: .92rem; color: var(--texte-doux); }
+@media (max-width: 760px) { .coord-grille { grid-template-columns: minmax(0, 1fr); } }
+
+/* 404. */
+.ouv-404 { position: relative; isolation: isolate; justify-content: center; padding-inline: max(var(--gouttiere), calc((100vw - var(--largeur)) / 2)); background-color: var(--papier-fonce); }
+.ouv-404 .ouv-fond { position: absolute !important; inset: 0; z-index: -1; border-radius: 0; }
+.ouv-404 .ouv-carte { width: min(100%, 560px); }
+.disque-404 { position: absolute; right: 14%; top: 50%; width: clamp(70px, 9vw, 120px); aspect-ratio: 1; border-radius: 50%; }
+
+/* Écrans bas : ouvertures intérieures. */
+@media (max-height: 820px) and (min-width: 761px) {
+  .ouv-agence .ouv-titre, .ouv-real .ouv-titre { font-size: clamp(2.3rem, min(5vw, 9vh), 4.6rem); }
+}
+@media (max-height: 500px) and (min-width: 761px) {
+  .ouv-carte { padding: 18px 24px; }
+  .ouv-carte .ouv-titre, .ouv-agence .ouv-titre, .ouv-real .ouv-titre, .ouv-contact .ouv-titre { font-size: clamp(1.7rem, 7vh, 2.4rem); }
+  .ouv-carte .ouv-chapo, .ouv-agence .ouv-chapo, .ouv-real .ouv-chapo, .ouv-contact .ouv-chapo { display: none; }
+  .mosaique { width: min(100%, 66svh); }
+  .agence-portrait { width: min(100%, 60svh); }
+}
+
+/* Écrans très bas d'ordinateur (1000×560) : le titre, le bouton et l'information clé tiennent dans le premier écran. */
+@media (max-height: 640px) and (min-width: 761px) {
+  .ouv .ouv-chapo, .ouv .surtitre, .ouv-services .sommaire-metiers { display: none; }
+  .ouv-titre, .ouv-carte .ouv-titre, .ouv-contact .ouv-titre { font-size: clamp(2rem, 8.6vh, 3.4rem); }
+  .ouv-venn { width: min(100%, 64svh); }
+  .ouv-carte { padding: 20px 26px; }
+}

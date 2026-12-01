@@ -1,0 +1,18 @@
+{
+ "id": "20261201-164630-standard-cible-partiel",
+ "date": "2026-12-01T16:51:22.495Z",
+ "niveau": "standard",
+ "pages": "/,/404,/agence,/contact,/realisations,/services",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "ecran",
+  "mouvement"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 16,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

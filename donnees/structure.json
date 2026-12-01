@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Ikigai Création",
+  "legalName": "Ikigai Création SRL",
+  "url": "https://ikigai-creation-maquette.vercel.app/",
+  "telephone": "+32474236792",
+  "email": "hello@ikigaicreation.com",
+  "founder": { "@type": "Person", "name": "Lola Goossens" },
+  "address": { "@type": "PostalAddress", "streetAddress": "Boulevard Général Wahis 14, bte 46", "postalCode": "1030", "addressLocality": "Schaerbeek", "addressRegion": "Bruxelles-Capitale", "addressCountry": "BE" },
+  "taxID": "BE 0718.898.672",
+  "sameAs": ["https://www.instagram.com/ikigaicreationstudio", "https://www.facebook.com/ikigaicreationstudio", "https://www.linkedin.com/company/73885878"],
+  "description": "Agence de communication visuelle et de stratégie marketing à Bruxelles : identité visuelle, mise en page, vidéo, digital, design 3D, photo, illustration, organisation et formations."
+}

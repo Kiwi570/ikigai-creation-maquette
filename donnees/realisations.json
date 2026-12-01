@@ -1,0 +1,272 @@
+[
+ {
+  "id": "eugene-emballages",
+  "client": "Eugène, chocolatier",
+  "type": "Étiquettes et emballages",
+  "categorie": "identite",
+  "accueil": true,
+  "image": "realisations/eugene-emballages",
+  "alt": "Pots, étiquettes et bouteille aux couleurs d'Eugène, chocolatier, posés sur une table en bois",
+  "ratio": "3 / 2"
+ },
+ {
+  "id": "benoit-toussaint-papeterie",
+  "client": "Benoît Toussaint, plomberie",
+  "type": "Identité et papeterie",
+  "categorie": "identite",
+  "accueil": true,
+  "image": "realisations/benoit-toussaint-papeterie",
+  "alt": "Papeterie de Benoît Toussaint, plomberie et chauffage : en-tête, devis, enveloppes et cartes",
+  "ratio": "3 / 2"
+ },
+ {
+  "id": "os-a-moelle-programme",
+  "client": "L'Os à moelle, cabaret",
+  "type": "Programme de saison",
+  "categorie": "print",
+  "accueil": true,
+  "image": "realisations/os-a-moelle-programme",
+  "alt": "Programme de saison du cabaret L'Os à moelle, couverture à triangles",
+  "ratio": "3 / 2"
+ },
+ {
+  "id": "acelis-papeterie",
+  "client": "Acelis, expertise comptable",
+  "type": "Papeterie",
+  "categorie": "identite",
+  "accueil": true,
+  "image": "realisations/acelis-papeterie",
+  "alt": "Papeterie d'Acelis, expertise comptable et fiscale : enveloppe, lettre et écran de téléphone",
+  "ratio": "4 / 3"
+ },
+ {
+  "id": "medi-market-3d",
+  "client": "Medi-Market, parapharmacie",
+  "type": "Aménagement 3D",
+  "categorie": "3d",
+  "accueil": true,
+  "image": "realisations/medi-market-3d",
+  "alt": "Aménagement 3D d'une parapharmacie Medi-Market : comptoirs, rayons et signalétique",
+  "ratio": "2 / 1"
+ },
+ {
+  "id": "eventimmo-affiche",
+  "client": "Eventimmo, agence immobilière",
+  "type": "Affiche des 20 ans",
+  "categorie": "print",
+  "accueil": true,
+  "image": "realisations/eventimmo-affiche",
+  "alt": "Affiche des 20 ans de l'agence immobilière Eventimmo",
+  "ratio": "16 / 9"
+ },
+ {
+  "id": "cafe-site",
+  "client": "Marque de café",
+  "type": "Site web",
+  "categorie": "web",
+  "accueil": true,
+  "image": "realisations/cafe-site",
+  "alt": "Site web d'une marque de café, violet et sable, sur un ordinateur portable",
+  "ratio": "16 / 9"
+ },
+ {
+  "id": "as-services-papeterie",
+  "client": "AS Services, titres-services",
+  "type": "Identité et papeterie",
+  "categorie": "identite",
+  "accueil": true,
+  "image": "realisations/as-services-papeterie",
+  "alt": "Papeterie d'AS Services : papier à en-tête, enveloppes et cartes de visite",
+  "ratio": "16 / 9"
+ },
+ {
+  "id": "lion-care-logo",
+  "client": "Lion Care, cabinet médical",
+  "type": "Logo",
+  "categorie": "identite",
+  "accueil": false,
+  "image": "realisations/lion-care-logo",
+  "alt": "Logo de Lion Care, cabinet médical, rouge sur fond marine",
+  "ratio": "16 / 9"
+ },
+ {
+  "id": "brasserie-depliant",
+  "client": "La Brasserie @Home, traiteur",
+  "type": "Dépliant",
+  "categorie": "print",
+  "accueil": false,
+  "image": "realisations/brasserie-depliant",
+  "alt": "Dépliant de La Brasserie @Home, traiteur",
+  "ratio": "3 / 2"
+ },
+ {
+  "id": "logosphere-site",
+  "client": "Logosphère, centre pluridisciplinaire",
+  "type": "Site web",
+  "categorie": "web",
+  "accueil": false,
+  "image": "realisations/logosphere-site",
+  "alt": "Site web du centre pluridisciplinaire Logosphère sur un ordinateur portable",
+  "ratio": "16 / 9"
+ },
+ {
+  "id": "salon-ambroisine-cd",
+  "client": "Salon Ambroisine",
+  "type": "Pochette de CD",
+  "categorie": "print",
+  "accueil": false,
+  "image": "realisations/salon-ambroisine-cd",
+  "alt": "Pochette et disque du CD Salon Ambroisine",
+  "ratio": "3 / 2"
+ },
+ {
+  "id": "mc-logo",
+  "client": "MC",
+  "type": "Logo et univers illustré",
+  "categorie": "identite",
+  "accueil": false,
+  "image": "realisations/mc-logo",
+  "alt": "Logo MC sur un paysage de dunes illustré, violet et orange",
+  "ratio": "16 / 9"
+ },
+ {
+  "id": "as-services-depliants",
+  "client": "AS Services",
+  "type": "Dépliants",
+  "categorie": "print",
+  "accueil": false,
+  "image": "realisations/as-services-depliants",
+  "alt": "Dépliants d'AS Services, repassage et aide-ménagère, dans un présentoir",
+  "ratio": "3 / 2"
+ },
+ {
+  "id": "os-a-moelle-humour",
+  "client": "L'Os à moelle",
+  "type": "Programmation humour",
+  "categorie": "print",
+  "accueil": false,
+  "image": "realisations/os-a-moelle-humour",
+  "alt": "Dépliants de la programmation humour de L'Os à moelle",
+  "ratio": "3 / 2"
+ },
+ {
+  "id": "b-jardin-cartes",
+  "client": "B-Jardin, aménagement de jardin",
+  "type": "Cartes de visite",
+  "categorie": "identite",
+  "accueil": false,
+  "image": "realisations/b-jardin-cartes",
+  "alt": "Cartes de visite de B-Jardin, aménagement de jardin",
+  "ratio": "3 / 2"
+ },
+ {
+  "id": "god-save-the-90s",
+  "client": "God Save the 90's",
+  "type": "Page Facebook",
+  "categorie": "reseaux",
+  "accueil": false,
+  "image": "realisations/god-save-the-90s",
+  "alt": "Page Facebook de la soirée God Save the 90's",
+  "ratio": "3 / 2"
+ },
+ {
+  "id": "os-a-moelle-jazz",
+  "client": "L'Os à moelle",
+  "type": "Programmation jazz",
+  "categorie": "print",
+  "accueil": false,
+  "image": "realisations/os-a-moelle-jazz",
+  "alt": "Dépliants de la programmation jazz de L'Os à moelle",
+  "ratio": "3 / 2"
+ },
+ {
+  "id": "acelis-logo",
+  "client": "Acelis",
+  "type": "Logo",
+  "categorie": "identite",
+  "accueil": false,
+  "image": "realisations/acelis-logo",
+  "alt": "Logo d'Acelis, expertise comptable et fiscale",
+  "ratio": "5 / 4"
+ },
+ {
+  "id": "immobilier-site",
+  "client": "Développeur immobilier",
+  "type": "Site web",
+  "categorie": "web",
+  "accueil": false,
+  "image": "realisations/immobilier-site",
+  "alt": "Site web d'un développeur de projets immobiliers, « Living in harmony »",
+  "ratio": "16 / 9"
+ },
+ {
+  "id": "montre-3d",
+  "client": "Montre",
+  "type": "Rendu 3D",
+  "categorie": "3d",
+  "accueil": false,
+  "image": "realisations/montre-3d",
+  "alt": "Rendu 3D d'une montre en acier sur fond noir",
+  "ratio": "1 / 1"
+ },
+ {
+  "id": "repas-site",
+  "client": "Repas livrés à l'école",
+  "type": "Site web",
+  "categorie": "web",
+  "accueil": false,
+  "image": "realisations/repas-site",
+  "alt": "Site web d'un service de repas livrés à l'école",
+  "ratio": "16 / 9"
+ },
+ {
+  "id": "eugene-pots",
+  "client": "Eugène",
+  "type": "Pots et étiquettes",
+  "categorie": "identite",
+  "accueil": false,
+  "image": "realisations/eugene-pots",
+  "alt": "Deux pots de pâte à tartiner Eugène, étiquettes dessinées",
+  "ratio": "1 / 1"
+ },
+ {
+  "id": "domicile-site",
+  "client": "Services à domicile",
+  "type": "Site web",
+  "categorie": "web",
+  "accueil": false,
+  "image": "realisations/domicile-site",
+  "alt": "Site web de services à domicile sur un ordinateur portable",
+  "ratio": "16 / 9"
+ },
+ {
+  "id": "gestion-flotte-site",
+  "client": "Gestion de véhicules",
+  "type": "Site web",
+  "categorie": "web",
+  "accueil": false,
+  "image": "realisations/gestion-flotte-site",
+  "alt": "Site web d'un outil de gestion de véhicules sur un écran de bureau",
+  "ratio": "3 / 2"
+ },
+ {
+  "id": "danse-site",
+  "client": "Danseuse",
+  "type": "Site web",
+  "categorie": "web",
+  "accueil": false,
+  "image": "realisations/danse-site",
+  "alt": "Site web d'une danseuse sur un écran de bureau",
+  "ratio": "3 / 2"
+ },
+ {
+  "id": "team-out-site",
+  "client": "Team Out",
+  "type": "Site web",
+  "categorie": "web",
+  "accueil": false,
+  "image": "realisations/team-out-site",
+  "alt": "Site web de Team Out sur un écran de bureau",
+  "ratio": "3 / 2"
+ }
+]

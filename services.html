@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Services · Ikigai Création, Bruxelles</title>
+<meta name="description" content="Dix métiers sous un même toit : identité visuelle, print, web et réseaux, vidéo, design 3D, mise en page, photo, illustration, organisation et formations.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ikigai-creation-maquette.vercel.app/services">
+<style>:root{--fond:#F6F3EC;--texte:#1C1C3A;--voile-fond:#1C1C3A;--ouverture-fond:#1C1C3A;--menu-fond:#F6F3EC}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F6F3EC">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ikigai Création">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Services · Ikigai Création, Bruxelles">
+<meta property="og:description" content="Dix métiers sous un même toit : identité visuelle, print, web et réseaux, vidéo, design 3D, mise en page, photo, illustration, organisation et formations.">
+<meta property="og:url" content="https://ikigai-creation-maquette.vercel.app/services">
+<meta property="og:image" content="https://ikigai-creation-maquette.vercel.app/assets/partage/services-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les dix métiers d&#39;Ikigai Création">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Ikigai Création","legalName":"Ikigai Création SRL","url":"https://ikigai-creation-maquette.vercel.app/","telephone":"+32474236792","email":"hello@ikigaicreation.com","founder":{"@type":"Person","name":"Lola Goossens"},"address":{"@type":"PostalAddress","streetAddress":"Boulevard Général Wahis 14, bte 46","postalCode":"1030","addressLocality":"Schaerbeek","addressRegion":"Bruxelles-Capitale","addressCountry":"BE"},"taxID":"BE 0718.898.672","sameAs":["https://www.instagram.com/ikigaicreationstudio","https://www.facebook.com/ikigaicreationstudio","https://www.linkedin.com/company/73885878"],"description":"Agence de communication visuelle et de stratégie marketing à Bruxelles : identité visuelle, mise en page, vidéo, digital, design 3D, photo, illustration, organisation et formations."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="quatre" aria-hidden="true"><div class="voile-contenu"><span class="voile-cercles" aria-hidden="true"><i></i><i></i><i></i></span><span data-voile-libelle>Services</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="intro-logo">
+    <span class="ic ic-contour"></span><span class="ic ic-plein" data-ouverture-objet></span><span class="ic ic-double"><i></i></span>
+    <img class="intro-mot" src="/assets/images/logo-mot-clair-600.png" alt="" width="600" height="212">
+  </div>
+  <p class="ouverture-ligne">Communication visuelle · Bruxelles</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Ikigai Création, accueil">
+      <img src="/assets/images/logo-300.png" alt="" width="300" height="195">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/services" data-libelle="Services" aria-current="page">Services</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/agence" data-libelle="L&#39;agence">L&#39;agence</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Parlons de votre projet</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/services" class="menu-lien" data-libelle="Services" aria-current="page">Services</a></li><li style="--i:2"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:3"><a href="/agence" class="menu-lien" data-libelle="L&#39;agence">L&#39;agence</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+32474236792">Appeler +32 474 23 67 92</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv-services ecran" id="debut">
+  <figure class="media ouv-fond" data-grok data-fx="parallaxe" data-fx-force="6" style="--cadrage:67% 48%;--cadrage-mobile:50% 48%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/services-ouverture-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/services-ouverture-1280.webp" srcset="/assets/images/grok/services-ouverture-640.webp 640w, /assets/images/grok/services-ouverture-1280.webp 1280w, /assets/images/grok/services-ouverture-1920.webp 1920w" sizes="100vw" alt="Table de graphiste vue de dessus : papiers, nuancier, règle, crayons et épreuve imprimée de cercles" width="1280" height="853" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="badge-dix" data-iris-centre="disque" aria-hidden="true"><strong>10</strong><span>métiers</span></div>
+  <div class="ouv-carte">
+    <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>Services</p>
+    <h1 class="ouv-titre" data-anime="gsap"><span class="l"><span class="li">Dix métiers, une seule interlocutrice.</span></span></h1>
+    <p class="ouv-chapo" data-anime="gsap">De la stratégie à l&#39;impression, chaque métier sert le même objectif : une communication claire, cohérente et qui donne des résultats.</p>
+    <nav aria-label="Les dix métiers" data-anime="gsap">
+      <ul class="sommaire-metiers"><li><a href="#offline" data-sans-transition><span>01</span>Identité &amp; print</a></li><li><a href="#online" data-sans-transition><span>02</span>Web &amp; réseaux</a></li><li><a href="#video" data-sans-transition><span>03</span>Vidéo</a></li><li><a href="#organisation" data-sans-transition><span>04</span>Organisation</a></li><li><a href="#strategie" data-sans-transition><span>05</span>Stratégie</a></li><li><a href="#design-3d" data-sans-transition><span>06</span>Design 3D</a></li><li><a href="#mise-en-page" data-sans-transition><span>07</span>Mise en page</a></li><li><a href="#photo" data-sans-transition><span>08</span>Photo</a></li><li><a href="#illustration" data-sans-transition><span>09</span>Illustration</a></li><li><a href="#formations" data-sans-transition><span>10</span>Formations</a></li></ul>
+    </nav>
+    <p class="ouv-actions" data-anime="gsap"><a href="/contact#formulaire" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Parlons de votre projet</a></p>
+    <p class="ouv-info" data-info-cle data-anime="gsap"><span class="point-jaune" aria-hidden="true"></span>Un projet qui touche plusieurs métiers ? C&#39;est justement l&#39;idée.</p>
+  </div>
+</section>
+<section class="famille" id="offline">
+  <div class="conteneur famille-grille">
+    <figure class="media famille-media" data-fx="zoom" data-fx-force="10" style="--cadrage:41% 42%">
+  <picture>
+    <img src="/assets/images/realisations/benoit-toussaint-papeterie-1600.webp" srcset="/assets/images/realisations/benoit-toussaint-papeterie-640.webp 640w, /assets/images/realisations/benoit-toussaint-papeterie-1024.webp 1024w, /assets/images/realisations/benoit-toussaint-papeterie-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Papeterie de Benoît Toussaint, plomberie et chauffage" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="famille-texte">
+      <p class="famille-num">01</p>
+      <h2 data-anime="lignes">Communication offline</h2>
+      <p>Le logo, la charte et tout ce qui s&#39;imprime : de la carte de visite à l&#39;habillage d&#39;une vitrine.</p>
+      <ul class="prestations" aria-label="Prestations"><li>Identité visuelle</li><li>Flyers et promotions</li><li>Supports de communication</li><li>Habillage et balisage</li></ul>
+      <p class="famille-exemple">Exemple : Benoît Toussaint, plomberie, identité et papeterie.</p>
+      <p><a href="/contact?service=offline#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
+    </div>
+  </div>
+</section><section class="famille" id="online">
+  <div class="conteneur famille-grille">
+    <figure class="media famille-media" data-fx="zoom" data-fx-force="10" style="--cadrage:35% 39%">
+  <picture>
+    <img src="/assets/images/realisations/logosphere-site-1600.webp" srcset="/assets/images/realisations/logosphere-site-640.webp 640w, /assets/images/realisations/logosphere-site-1024.webp 1024w, /assets/images/realisations/logosphere-site-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Site web du centre Logosphère sur un ordinateur portable" width="1600" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="famille-texte">
+      <p class="famille-num">02</p>
+      <h2 data-anime="lignes">Stratégie online</h2>
+      <p>Un site, des réseaux et des campagnes qui parlent avec la même voix que vos supports imprimés.</p>
+      <ul class="prestations" aria-label="Prestations"><li>Site web</li><li>Réseaux sociaux</li><li>Newsletter et base de données</li><li>Google Ads</li></ul>
+      <p class="famille-exemple">Exemple : Logosphère, centre pluridisciplinaire, site web.</p>
+      <p><a href="/contact?service=online#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
+    </div>
+  </div>
+</section><section class="famille" id="video">
+  <div class="conteneur famille-grille">
+    <figure class="media famille-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:58% 41%">
+  <picture>
+    <img src="/assets/images/grok/service-video-1168.webp" srcset="/assets/images/grok/service-video-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Petit plateau de tournage : caméra sur stabilisateur et lumières" width="1168" height="730" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="famille-texte">
+      <p class="famille-num">03</p>
+      <h2 data-anime="lignes">Vidéo</h2>
+      <p>Des spots et des capsules courtes pour vos réseaux ou vos écrans, du tournage à l&#39;animation.</p>
+      <ul class="prestations" aria-label="Prestations"><li>Spot et capsule</li><li>Production</li><li>Animation</li></ul>
+      <p><a href="/contact?service=video#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
+    </div>
+  </div>
+</section><section class="famille" id="organisation">
+  <div class="conteneur famille-grille">
+    <figure class="media famille-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:57% 60%">
+  <picture>
+    <img src="/assets/images/grok/service-organisation-1168.webp" srcset="/assets/images/grok/service-organisation-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Mur de planification avec cartes blanches et notes jaunes" width="1168" height="730" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="famille-texte">
+      <p class="famille-num">04</p>
+      <h2 data-anime="lignes">Organisation</h2>
+      <p>Un planning clair et tenu, et une seule personne qui coordonne les intervenants.</p>
+      <ul class="prestations" aria-label="Prestations"><li>Organisation</li><li>Planification</li><li>Gestion de projet</li><li>Consultance</li></ul>
+      <p><a href="/contact?service=organisation#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
+    </div>
+  </div>
+</section><section class="famille" id="strategie">
+  <div class="conteneur famille-grille">
+    <div class="famille-visuel" data-visuel><div class="venn venn--petit" data-fx="trace">
+  <svg class="venn-svg" viewBox="0 0 600 600" aria-hidden="true" focusable="false">
+    <g class="venn-ecart" data-cle="aime"><g class="venn-cercle" data-cle="aime"><g class="venn-flotte" data-cle="aime"><circle class="venn-fond" cx="300" cy="190" r="160"/><circle class="venn-trait" cx="300" cy="190" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="talents"><g class="venn-cercle" data-cle="talents"><g class="venn-flotte" data-cle="talents"><circle class="venn-fond" cx="190" cy="300" r="160"/><circle class="venn-trait" cx="190" cy="300" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="besoin"><g class="venn-cercle" data-cle="besoin"><g class="venn-flotte" data-cle="besoin"><circle class="venn-fond" cx="410" cy="300" r="160"/><circle class="venn-trait" cx="410" cy="300" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="remunere"><g class="venn-cercle" data-cle="remunere"><g class="venn-flotte" data-cle="remunere"><circle class="venn-fond" cx="300" cy="410" r="160"/><circle class="venn-trait" cx="300" cy="410" r="160" pathLength="1"/></g></g></g>
+    <path class="venn-centre" d="M256.1 256.1 A160 160 0 0 1 343.9 256.1 A160 160 0 0 1 343.9 343.9 A160 160 0 0 1 256.1 343.9 A160 160 0 0 1 256.1 256.1 Z"/>
+    <text class="venn-mot" x="300" y="309" text-anchor="middle">IKIGAI</text>
+  </svg>
+</div><p class="visuellement-cache">La méthode Ikigai : vos valeurs, vos produits, les attentes de vos clients et l&#39;image attendue par la cible.</p></div>
+    <div class="famille-texte">
+      <p class="famille-num">05</p>
+      <h2 data-anime="lignes">Stratégie marketing</h2>
+      <p>Avant le logo, le pourquoi : vos objectifs, votre cible et votre positionnement.</p>
+      <ul class="prestations" aria-label="Prestations"><li>Stratégie</li><li>Positionnement</li><li>Création de contenu</li><li>Investissement publicitaire</li></ul>
+      <p><a href="/contact?service=strategie#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
+    </div>
+  </div>
+</section><section class="famille" id="design-3d">
+  <div class="conteneur famille-grille">
+    <figure class="media famille-media" data-fx="zoom" data-fx-force="10" style="--cadrage:53% 45%">
+  <picture>
+    <img src="/assets/images/realisations/medi-market-3d-1600.webp" srcset="/assets/images/realisations/medi-market-3d-640.webp 640w, /assets/images/realisations/medi-market-3d-1024.webp 1024w, /assets/images/realisations/medi-market-3d-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Aménagement 3D d&#39;une parapharmacie Medi-Market" width="1600" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="famille-texte">
+      <p class="famille-num">06</p>
+      <h2 data-anime="lignes">Design 3D</h2>
+      <p>Voir un magasin, un stand ou un aménagement avant de le construire, du concept au plan.</p>
+      <ul class="prestations" aria-label="Prestations"><li>Concept</li><li>Plan</li><li>Aménagements</li></ul>
+      <p class="famille-exemple">Exemple : Medi-Market, parapharmacie, aménagement 3d.</p>
+      <p><a href="/contact?service=design-3d#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
+    </div>
+  </div>
+</section><section class="famille" id="mise-en-page">
+  <div class="conteneur famille-grille">
+    <figure class="media famille-media" data-fx="zoom" data-fx-force="10" style="--cadrage:51% 52%">
+  <picture>
+    <img src="/assets/images/realisations/os-a-moelle-programme-1600.webp" srcset="/assets/images/realisations/os-a-moelle-programme-640.webp 640w, /assets/images/realisations/os-a-moelle-programme-1024.webp 1024w, /assets/images/realisations/os-a-moelle-programme-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Programme de saison du cabaret L&#39;Os à moelle" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="famille-texte">
+      <p class="famille-num">07</p>
+      <h2 data-anime="lignes">Mise en page et déclinaison</h2>
+      <p>Magazines, programmes et brochures, et toutes leurs déclinaisons sur chaque format.</p>
+      <ul class="prestations" aria-label="Prestations"><li>Magazine</li><li>Article</li><li>Supports de communication</li><li>Nombreuses déclinaisons</li></ul>
+      <p class="famille-exemple">Exemple : L&#39;Os à moelle, cabaret, programme de saison.</p>
+      <p><a href="/contact?service=mise-en-page#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
+    </div>
+  </div>
+</section><section class="famille" id="photo">
+  <div class="conteneur famille-grille">
+    <figure class="media famille-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 46%">
+  <picture>
+    <img src="/assets/images/grok/service-photo-1168.webp" srcset="/assets/images/grok/service-photo-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Prise de vue d&#39;un pot en verre sur fond papier" width="1168" height="730" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="famille-texte">
+      <p class="famille-num">08</p>
+      <h2 data-anime="lignes">Photo et montage</h2>
+      <p>Shooting, retouche et montage, jusqu&#39;à l&#39;impression en grand format.</p>
+      <ul class="prestations" aria-label="Prestations"><li>Shooting photo</li><li>Retouche</li><li>Montage</li><li>Impression grand format</li></ul>
+      <p><a href="/contact?service=photo#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
+    </div>
+  </div>
+</section><section class="famille" id="illustration">
+  <div class="conteneur famille-grille">
+    <figure class="media famille-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 45%">
+  <picture>
+    <img src="/assets/images/grok/service-illustration-1168.webp" srcset="/assets/images/grok/service-illustration-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Dessins à l&#39;encre de feuilles et de maisons sur un bureau" width="1168" height="730" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="famille-texte">
+      <p class="famille-num">09</p>
+      <h2 data-anime="lignes">Illustration</h2>
+      <p>Des croquis pour présenter une idée, des illustrations pour un livre ou un autre support.</p>
+      <ul class="prestations" aria-label="Prestations"><li>Croquis de présentation</li><li>Illustration pour livre ou autres supports</li></ul>
+      <p><a href="/contact?service=illustration#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
+    </div>
+  </div>
+</section><section class="famille" id="formations">
+  <div class="conteneur famille-grille">
+    <figure class="media famille-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:47% 55%">
+  <picture>
+    <img src="/assets/images/grok/service-formation-1168.webp" srcset="/assets/images/grok/service-formation-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Table préparée pour une formation, carnets et notes jaunes" width="1168" height="730" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="famille-texte">
+      <p class="famille-num">10</p>
+      <h2 data-anime="lignes">Formations</h2>
+      <p>Apprendre les bases des outils graphiques, ou s&#39;organiser en mode projet.</p>
+      <ul class="prestations" aria-label="Prestations"><li>Illustrator, InDesign et Photoshop : les bases</li><li>Organisation</li><li>Gestion de projet</li></ul>
+      <p><a href="/contact?service=formations#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
+    </div>
+  </div>
+</section>
+<section class="fin" id="fin">
+  <figure class="media fin-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 61%;--cadrage-mobile:50% 61%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/atelier-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/atelier-1280.webp" srcset="/assets/images/grok/atelier-640.webp 640w, /assets/images/grok/atelier-1280.webp 1280w, /assets/images/grok/atelier-1920.webp 1920w, /assets/images/grok/atelier-2560.webp 2560w" sizes="100vw" alt="Coin d&#39;atelier de graphiste baigné de lumière : bureau en chêne, épreuves imprimées, plantes et chaise jaune" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur fin-contenu">
+    <div class="fin-carte">
+      <h2 class="titre-section" data-anime="lignes">Un projet qui touche plusieurs métiers ?</h2>
+      <p data-anime>C&#39;est justement l&#39;idée : un seul interlocuteur, un seul planning, une seule image.</p>
+      <p class="fin-actions" data-anime>
+        <a href="/contact#formulaire" class="bouton" data-libelle="Contact">Parlons de votre projet</a>
+        <a href="/realisations" class="bouton bouton--contour" data-libelle="Réalisations">Voir les réalisations</a>
+      </p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair-300.png" alt="Ikigai Création" width="300" height="195" loading="lazy">
+      <p>Communication visuelle et stratégie marketing, à Bruxelles. Clarté, cohérence et résultats.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p><a href="tel:+32474236792">+32 474 23 67 92</a></p>
+      <p class="pied-email"><span class="selectionnable">hello@ikigaicreation.com</span></p>
+      <p>Boulevard Général Wahis 14, bte 46, 1030 Schaerbeek (Bruxelles)</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/services" data-libelle="Services" aria-current="page">Services</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/agence" data-libelle="L&#39;agence">L&#39;agence</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Ikigai</p>
+      <ul><li><a href="https://www.instagram.com/ikigaicreationstudio" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.facebook.com/ikigaicreationstudio" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a></li><li><a href="https://www.linkedin.com/company/73885878" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (nouvel onglet)</span></a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Ikigai Création SRL · BCE 0718.898.672 · Administratrice : Lola Goossens</p>
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter · Conditions générales de vente : à compléter</p>
+    <p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+32474236792">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Votre projet</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "nom": "Ikigai Création",
+  "adresse": "https://ikigai-creation-maquette.vercel.app",
+  "siteActuel": "www.ikigaicreation.com",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "services", "realisations", "agence", "contact"],
+  "actionEntete": { "page": "contact", "ancre": "" },
+  "couleurs": { "fond": "#F6F3EC", "texte": "#1C1C3A", "voile": "#1C1C3A", "ouverture": "#1C1C3A", "menu": "#F6F3EC", "theme": "#F6F3EC" },
+  "formeVoile": "quatre",
+  "contact": {
+    "telephone": "+32 474 23 67 92",
+    "telephoneLien": "+32474236792",
+    "email": "hello@ikigaicreation.com",
+    "adresse": "Boulevard Général Wahis 14, bte 46, 1030 Schaerbeek (Bruxelles)",
+    "adresseCourte": "Bd Général Wahis 14, 1030 Bruxelles"
+  },
+  "reseaux": [
+    { "nom": "Instagram", "url": "https://www.instagram.com/ikigaicreationstudio" },
+    { "nom": "Facebook", "url": "https://www.facebook.com/ikigaicreationstudio" },
+    { "nom": "LinkedIn", "url": "https://www.linkedin.com/company/73885878" }
+  ],
+  "polices": ["/assets/fonts/bodoni-moda-latin-opsz-normal.woff2", "/assets/fonts/jost-latin-wght-normal.woff2"],
+  "imagePartage": "realisations/eugene-emballages-1600.webp",
+  "curseur": false
+}

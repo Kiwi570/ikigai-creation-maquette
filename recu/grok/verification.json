@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-01T15:59:41.894Z",
+  "plan": "/home/claude/ikigai-creation-maquette/plan-images.json",
+  "attendus": 10,
+  "recus": 10,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "appel-esquisse.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A top-down view of thick cream cotton paper with a light pencil sketch of four overlapping circles drawn with a compass, a bright yellow highlighter pen and a graphite pencil lying beside it, a few eraser crumbs, two blank colour swatch cards in deep navy and sunny yellow, all objects grouped on the right third of the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "atelier.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A bright graphic design studio corner in an old townhouse with a tall window and high ceiling: a wide pale oak desk, a large monitor seen from behind so the screen is not visible, neat stacks of printed proofs with abstract shapes only, a pinboard with blank colour swatches, green plants, a mustard yellow chair, nobody in the room. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "service-video.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A small video production set in a white studio: a cinema camera mounted on a gimbal standing on a table, an LED panel light and a softbox, a coiled cable on the floor, nobody, the camera pointing at an empty paper backdrop. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "service-organisation.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A project planning wall made of blank white paper cards and yellow sticky notes with absolutely no writing, arranged in neat columns, thin navy string lines connecting some cards, a pencil resting on a small shelf below. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "service-photo.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A product photography setup in a small studio: a camera on a tripod facing a plain unlabeled glass jar standing on a seamless cream paper backdrop, two softboxes on stands, nobody. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "service-illustration.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "An illustrator's desk seen from above: loose ink drawings of leaves, circles and small houses on cream paper with no lettering, black brush pens, a glass of water, a small yellow watercolour pan. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "service-formation.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A small workshop table prepared for a small training session: closed laptops, open notebooks with blank pages, pencils, coffee cups, yellow sticky notes with no writing, a whiteboard in the background with only three circles drawn on it, nobody. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "contact-rencontre.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A calm meeting corner by a large window looking onto a row of brick townhouses: a small round pale wood table with two chairs, two coffee cups, an open sketchbook with only circles drawn, morning light, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/appel-esquisse",
+      "attendu": "appel-esquisse.jpg",
+      "fichier": "appel-esquisse.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A top-down view of thick cream cotton paper with a light pencil sketch of four overlapping circles drawn with a compass, a bright yellow highlighter pen and a graphite pencil lying beside it, a few eraser crumbs, two blank colour swatch cards in deep navy and sunny yellow, all objects grouped on the right third of the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/services-ouverture",
+      "attendu": "services-ouverture.jpg",
+      "fichier": "services-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/atelier",
+      "attendu": "atelier.jpg",
+      "fichier": "atelier.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A bright graphic design studio corner in an old townhouse with a tall window and high ceiling: a wide pale oak desk, a large monitor seen from behind so the screen is not visible, neat stacks of printed proofs with abstract shapes only, a pinboard with blank colour swatches, green plants, a mustard yellow chair, nobody in the room. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/service-video",
+      "attendu": "service-video.jpg",
+      "fichier": "service-video.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A small video production set in a white studio: a cinema camera mounted on a gimbal standing on a table, an LED panel light and a softbox, a coiled cable on the floor, nobody, the camera pointing at an empty paper backdrop. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/service-organisation",
+      "attendu": "service-organisation.jpg",
+      "fichier": "service-organisation.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A project planning wall made of blank white paper cards and yellow sticky notes with absolutely no writing, arranged in neat columns, thin navy string lines connecting some cards, a pencil resting on a small shelf below. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/service-photo",
+      "attendu": "service-photo.jpg",
+      "fichier": "service-photo.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A product photography setup in a small studio: a camera on a tripod facing a plain unlabeled glass jar standing on a seamless cream paper backdrop, two softboxes on stands, nobody. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/service-illustration",
+      "attendu": "service-illustration.jpg",
+      "fichier": "service-illustration.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "An illustrator's desk seen from above: loose ink drawings of leaves, circles and small houses on cream paper with no lettering, black brush pens, a glass of water, a small yellow watercolour pan. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/service-formation",
+      "attendu": "service-formation.jpg",
+      "fichier": "service-formation.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A small workshop table prepared for a small training session: closed laptops, open notebooks with blank pages, pencils, coffee cups, yellow sticky notes with no writing, a whiteboard in the background with only three circles drawn on it, nobody. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/contact-rencontre",
+      "attendu": "contact-rencontre.jpg",
+      "fichier": "contact-rencontre.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A calm meeting corner by a large window looking onto a row of brick townhouses: a small round pale wood table with two chairs, two coffee cups, an open sketchbook with only circles drawn, morning light, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, bright and optimistic mood, palette of warm off-white paper, deep navy ink and one single touch of sunny yellow, soft morning daylight from a tall window on the left, tactile thick cotton paper, matte card, pale oak wood and graphite, set in a small graphic design studio in an old brick townhouse on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/erreur-404",
+      "attendu": "erreur-404.jpg",
+      "fichier": "erreur-404.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    }
+  ]
+}

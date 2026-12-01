@@ -1,0 +1,6 @@
+{
+  "siteActuel": "www.ikigaicreation.com",
+  "pagesTypes": ["/", "/services", "/realisations", "/agence", "/contact"],
+  "effets": ["cercles-ikigai", "rangee", "trois-cercles", "anneau-test", "pierres", "assemblage", "testeur"],
+  "grille": { "dispenses": {} }
+}

@@ -1,0 +1,141 @@
+[
+ {
+  "id": "offline",
+  "titre": "Communication offline",
+  "court": "Identité & print",
+  "texte": "Le logo, la charte et tout ce qui s'imprime : de la carte de visite à l'habillage d'une vitrine.",
+  "prestations": [
+   "Identité visuelle",
+   "Flyers et promotions",
+   "Supports de communication",
+   "Habillage et balisage"
+  ],
+  "image": "realisations/benoit-toussaint-papeterie",
+  "alt": "Papeterie de Benoît Toussaint, plomberie et chauffage",
+  "exemple": "benoit-toussaint-papeterie"
+ },
+ {
+  "id": "online",
+  "titre": "Stratégie online",
+  "court": "Web & réseaux",
+  "texte": "Un site, des réseaux et des campagnes qui parlent avec la même voix que vos supports imprimés.",
+  "prestations": [
+   "Site web",
+   "Réseaux sociaux",
+   "Newsletter et base de données",
+   "Google Ads"
+  ],
+  "image": "realisations/logosphere-site",
+  "alt": "Site web du centre Logosphère sur un ordinateur portable",
+  "exemple": "logosphere-site"
+ },
+ {
+  "id": "video",
+  "titre": "Vidéo",
+  "court": "Vidéo",
+  "texte": "Des spots et des capsules courtes pour vos réseaux ou vos écrans, du tournage à l'animation.",
+  "prestations": [
+   "Spot et capsule",
+   "Production",
+   "Animation"
+  ],
+  "image": "grok/service-video",
+  "alt": "Petit plateau de tournage : caméra sur stabilisateur et lumières"
+ },
+ {
+  "id": "organisation",
+  "titre": "Organisation",
+  "court": "Organisation",
+  "texte": "Un planning clair et tenu, et une seule personne qui coordonne les intervenants.",
+  "prestations": [
+   "Organisation",
+   "Planification",
+   "Gestion de projet",
+   "Consultance"
+  ],
+  "image": "grok/service-organisation",
+  "alt": "Mur de planification avec cartes blanches et notes jaunes"
+ },
+ {
+  "id": "strategie",
+  "titre": "Stratégie marketing",
+  "court": "Stratégie",
+  "texte": "Avant le logo, le pourquoi : vos objectifs, votre cible et votre positionnement.",
+  "prestations": [
+   "Stratégie",
+   "Positionnement",
+   "Création de contenu",
+   "Investissement publicitaire"
+  ],
+  "image": "",
+  "alt": ""
+ },
+ {
+  "id": "design-3d",
+  "titre": "Design 3D",
+  "court": "Design 3D",
+  "texte": "Voir un magasin, un stand ou un aménagement avant de le construire, du concept au plan.",
+  "prestations": [
+   "Concept",
+   "Plan",
+   "Aménagements"
+  ],
+  "image": "realisations/medi-market-3d",
+  "alt": "Aménagement 3D d'une parapharmacie Medi-Market",
+  "exemple": "medi-market-3d"
+ },
+ {
+  "id": "mise-en-page",
+  "titre": "Mise en page et déclinaison",
+  "court": "Mise en page",
+  "texte": "Magazines, programmes et brochures, et toutes leurs déclinaisons sur chaque format.",
+  "prestations": [
+   "Magazine",
+   "Article",
+   "Supports de communication",
+   "Nombreuses déclinaisons"
+  ],
+  "image": "realisations/os-a-moelle-programme",
+  "alt": "Programme de saison du cabaret L'Os à moelle",
+  "exemple": "os-a-moelle-programme"
+ },
+ {
+  "id": "photo",
+  "titre": "Photo et montage",
+  "court": "Photo",
+  "texte": "Shooting, retouche et montage, jusqu'à l'impression en grand format.",
+  "prestations": [
+   "Shooting photo",
+   "Retouche",
+   "Montage",
+   "Impression grand format"
+  ],
+  "image": "grok/service-photo",
+  "alt": "Prise de vue d'un pot en verre sur fond papier"
+ },
+ {
+  "id": "illustration",
+  "titre": "Illustration",
+  "court": "Illustration",
+  "texte": "Des croquis pour présenter une idée, des illustrations pour un livre ou un autre support.",
+  "prestations": [
+   "Croquis de présentation",
+   "Illustration pour livre ou autres supports"
+  ],
+  "image": "grok/service-illustration",
+  "alt": "Dessins à l'encre de feuilles et de maisons sur un bureau"
+ },
+ {
+  "id": "formations",
+  "titre": "Formations",
+  "court": "Formations",
+  "texte": "Apprendre les bases des outils graphiques, ou s'organiser en mode projet.",
+  "prestations": [
+   "Illustrator, InDesign et Photoshop : les bases",
+   "Organisation",
+   "Gestion de projet"
+  ],
+  "image": "grok/service-formation",
+  "alt": "Table préparée pour une formation, carnets et notes jaunes"
+ }
+]

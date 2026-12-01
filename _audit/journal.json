@@ -1,0 +1,103 @@
+{
+  "projet": "ikigai-creation-maquette",
+  "client": "Ikigai Création",
+  "siteActuel": "https://www.ikigaicreation.com",
+  "versions": [
+    {
+      "version": 1,
+      "skill": "v11.1.1",
+      "perimetre": [
+        "accueil",
+        "services",
+        "realisations",
+        "agence",
+        "contact",
+        "404"
+      ],
+      "etapes": [
+        {
+          "etape": "analyse, bibliothèque et questions",
+          "budget": 20,
+          "debut": "2026-12-01T16:39:30+01:00",
+          "fin": "2026-12-01T16:49:30+01:00"
+        },
+        {
+          "etape": "plans, images du site et document Grok",
+          "budget": 10,
+          "debut": "2026-12-01T16:49:30+01:00",
+          "fin": "2026-12-01T16:54:57+01:00"
+        },
+        {
+          "etape": "construction : accueil",
+          "budget": 40,
+          "debut": "2026-12-01T16:56:00+01:00",
+          "fin": "2026-12-01T17:14:00+01:00"
+        },
+        {
+          "etape": "aperçu de l'accueil en films (attente de la réponse notée à part)",
+          "budget": 5,
+          "debut": "2026-12-01T17:14:00+01:00",
+          "fin": "2026-12-01T17:20:27+01:00"
+        },
+        {
+          "etape": "construction : pages d'onglet, contact et page de catégorie",
+          "budget": 40,
+          "debut": "2026-12-01T17:20:27+01:00",
+          "fin": "2026-12-01T17:24:37+01:00"
+        },
+        {
+          "etape": "audit, regard neuf et corrections",
+          "budget": 25,
+          "debut": "2026-12-01T17:24:37+01:00",
+          "fin": "2026-12-01T18:05:24+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-01T18:05:24+01:00",
+          "fin": "2026-12-01T18:05:24+01:00"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "zip des images du site (arrivé pendant l'analyse)",
+          "debut": "2026-12-01T16:40:00+01:00",
+          "fin": "2026-12-01T16:45:00+01:00"
+        },
+        {
+          "pour": "réponses aux questions",
+          "debut": "2026-12-01T16:49:00+01:00",
+          "fin": "2026-12-01T16:49:30+01:00"
+        },
+        {
+          "pour": "images Grok",
+          "debut": "2026-12-01T16:54:57+01:00",
+          "fin": "2026-12-01T16:59:00+01:00"
+        },
+        {
+          "pour": "réponse à l'aperçu de l'accueil",
+          "debut": "2026-12-01T17:20:27+01:00",
+          "fin": "2026-12-01T17:22:43+01:00"
+        }
+      ],
+      "allersRetours": 1,
+      "modules": [],
+      "audit": {
+        "niveau": "standard + passe des formats (complet : mesures, écran)",
+        "echecsPremierPassage": 27,
+        "relances": 4,
+        "corrections": [
+          "titres Bodoni qui touchaient le surtitre (padding-top)",
+          "rangée des réalisations marquée data-galerie",
+          "premiers écrans du téléphone et du 1000×560 resserrés",
+          "image vide de la visionneuse créée à l'ouverture",
+          "sélecteurs du formulaire qui élargissaient la page à 800 px",
+          "typographie des titres écrits dans les gabarits"
+        ]
+      },
+      "effetsRetires": [],
+      "grilleDispenses": {},
+      "notes": "Voile propre « quatre » (quatre disques depuis les coins) ajouté au socle (voile.js, gouttiere.js, generer.mjs, commun.mjs)."
+    }
+  ]
+}

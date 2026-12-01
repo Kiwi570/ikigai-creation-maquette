@@ -1,0 +1,350 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Parlons de votre projet",
+    "actionCourte": "Votre projet",
+    "appeler": "Appeler",
+    "ecrire": "Écrire",
+    "sommaire": "Sommaire",
+    "confort": "Aller plus loin",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : formulaires simulés, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Communication visuelle · Bruxelles",
+    "logoLien": "Ikigai Création, accueil",
+    "copier": "Copier l'adresse",
+    "copie": "Adresse copiée",
+    "mentions": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter",
+    "cgv": "Conditions générales de vente : à compléter",
+    "societe": "Ikigai Création SRL · BCE 0718.898.672 · Administratrice : Lola Goossens",
+    "suivre": "Suivre Ikigai",
+    "nouvelOnglet": "(nouvel onglet)",
+    "pied": "Communication visuelle et stratégie marketing, à Bruxelles. Clarté, cohérence et résultats.",
+    "contact": "Contact"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Ikigai Création · Communication visuelle et stratégie marketing à Bruxelles",
+      "description": "Agence de communication visuelle à Bruxelles : identité, print, web, vidéo, design 3D et stratégie, avec une seule interlocutrice, Lola Goossens.",
+      "nav": "Accueil",
+      "partageAlt": "Ikigai Création : emballages d'Eugène, chocolatier, et le logo de l'agence",
+      "accroche": "Trouvons l'ikigai de votre marque."
+    },
+    "services": {
+      "titre": "Services · Ikigai Création, Bruxelles",
+      "description": "Dix métiers sous un même toit : identité visuelle, print, web et réseaux, vidéo, design 3D, mise en page, photo, illustration, organisation et formations.",
+      "nav": "Services",
+      "partageAlt": "Les dix métiers d'Ikigai Création",
+      "accroche": "Dix métiers, une seule interlocutrice."
+    },
+    "realisations": {
+      "titre": "Réalisations · Ikigai Création, Bruxelles",
+      "description": "Identités, papeteries, programmes, sites web et aménagements 3D réalisés par Ikigai Création.",
+      "nav": "Réalisations",
+      "partageAlt": "Réalisations d'Ikigai Création",
+      "accroche": "Des pierres qui s'assemblent."
+    },
+    "agence": {
+      "titre": "L'agence et la méthode Ikigai · Ikigai Création",
+      "description": "Lola Goossens, graphiste et gestionnaire de projet, et la méthode Ikigai : trouver ce qui relie vos valeurs, vos talents, vos clients et votre image.",
+      "nav": "L'agence",
+      "partageAlt": "Lola Goossens et la méthode Ikigai",
+      "accroche": "Une graphiste, une méthode, un seul interlocuteur."
+    },
+    "contact": {
+      "titre": "Contact · Ikigai Création, Bruxelles",
+      "description": "Devrais-je travailler avec Ikigai ? Faites le test en deux questions, puis écrivez ou appelez : la réponse arrive vite.",
+      "nav": "Contact",
+      "partageAlt": "Contacter Ikigai Création à Bruxelles",
+      "accroche": "Devrais-je travailler avec Ikigai ?"
+    },
+    "404": {
+      "titre": "Page introuvable · Ikigai Création",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "ouverture": {
+      "surtitre": "Communication visuelle & stratégie marketing · Bruxelles",
+      "titreA": "Trouvons",
+      "titreMot": "l'ikigai",
+      "titreB": "de votre marque.",
+      "texte": "Graphisme, vidéo, digital, design 3D et stratégie : de l'idée à l'impression, tout se rejoint au même endroit, avec une seule interlocutrice.",
+      "action": "Parlons de votre projet",
+      "secondaire": "Voir les réalisations",
+      "info": "Réponse rapide, planning respecté.",
+      "schemaTitre": "La méthode Ikigai, en quatre cercles",
+      "aide": "Attrapez un cercle",
+      "aideTactile": "Faites glisser un cercle",
+      "sansQuatre": "Sans les quatre, pas d'ikigai."
+    },
+    "methodeCercles": {
+      "aime": "Ce que l'on aime faire",
+      "aimeSous": "Vos valeurs",
+      "talents": "Nos talents",
+      "talentsSous": "Vos produits",
+      "besoin": "Le monde en a besoin",
+      "besoinSous": "Les attentes de vos clients",
+      "remunere": "On peut en être rémunéré",
+      "remunereSous": "L'image attendue par la cible",
+      "centre": "Ikigai"
+    },
+    "metiers": {
+      "titre": "Dix métiers sous un même toit",
+      "rangee1": "Identité visuelle · Mise en page · Illustration · Photo · Vidéo ·",
+      "rangee2": "Digital · Réseaux sociaux · Design 3D · Stratégie · Formations ·"
+    },
+    "realisations": {
+      "surtitre": "Réalisations",
+      "titre": "De belles créations, tout de suite comprises.",
+      "texte": "Une papeterie pour un plombier, une étiquette pour un chocolatier, le programme d'un cabaret : chaque projet part de ce que la marque veut dire.",
+      "tout": "Toutes les réalisations",
+      "region": "Réalisations choisies, défilement horizontal"
+    },
+    "plein": {
+      "mot1": "De belles",
+      "mot2": "créations",
+      "legende": "Eugène, chocolatier à Bruxelles : étiquettes, pots et emballages.",
+      "lien": "Voir le projet"
+    },
+    "services": {
+      "surtitre": "Services",
+      "titre": "Un seul interlocuteur, de la stratégie à l'impression.",
+      "texte": "Pas besoin de jongler entre un graphiste, un vidéaste et un imprimeur : Ikigai réunit ces métiers et coordonne le projet.",
+      "tout": "Tous les services"
+    },
+    "methode": {
+      "surtitre": "Comment ça se passe",
+      "titre": "De hauts objectifs, puis on agit vite.",
+      "e1Titre": "De hauts objectifs",
+      "e1Texte": "On commence par définir ensemble vos objectifs : ce que vous voulez dire, à qui, et pourquoi.",
+      "e2Titre": "Un plan d'actions",
+      "e2Texte": "Les objectifs deviennent un plan clair : quels supports, dans quel ordre, avec quel budget.",
+      "e3Titre": "Nous agissons vite",
+      "e3Texte": "La réponse arrive rapidement et le planning est respecté.",
+      "fin": "Et ensuite, « y'aura plus qu'à ».",
+      "lien": "La méthode en détail"
+    },
+    "test": {
+      "surtitre": "Le test",
+      "titre": "<span class=\"insecable\">Devrais-je</span> travailler avec Ikigai ?",
+      "texte": "Deux questions, une réponse franche. Commencez ici, la suite vous attend sur la page Contact.",
+      "question": "Vous êtes :",
+      "suite": "Choisissez, la suite arrive sur la page Contact."
+    },
+    "lola": {
+      "surtitre": "Derrière Ikigai",
+      "titre": "Lola Goossens, graphiste et gestionnaire de projet.",
+      "texte": "Derrière Ikigai Création, il y a Lola Goossens, graphiste créative et gestionnaire de projet : elle dessine vos supports, elle planifie, et elle suit votre projet jusqu'au bout.",
+      "citation": "La pierre n'a point d'espoir d'être autre chose que pierre. Mais de collaborer, elle s'assemble et devient temple.",
+      "auteur": "Antoine de Saint-Exupéry",
+      "lien": "Découvrir l'agence",
+      "alt": "Portrait de Lola Goossens, d'Ikigai Création"
+    },
+    "fin": {
+      "titre": "Et si on cherchait votre ikigai ?",
+      "texte": "Racontez votre projet, même s'il n'est encore qu'une idée : c'est en discutant que l'on crée de grandes choses.",
+      "action": "Parlons de votre projet",
+      "test": "Faire le test d'abord"
+    }
+  },
+  "services": {
+    "ouverture": {
+      "surtitre": "Services",
+      "titre": "Dix métiers, une seule interlocutrice.",
+      "texte": "De la stratégie à l'impression, chaque métier sert le même objectif : une communication claire, cohérente et qui donne des résultats.",
+      "action": "Parlons de votre projet",
+      "info": "Un projet qui touche plusieurs métiers ? C'est justement l'idée.",
+      "sommaire": "Les dix métiers"
+    },
+    "prestations": "Prestations",
+    "exemple": "Exemple",
+    "enParler": "En parler",
+    "strategieVisuel": "La méthode Ikigai : vos valeurs, vos produits, les attentes de vos clients et l'image attendue par la cible.",
+    "formations": {
+      "titre": "Les outils de base, enfin apprivoisés.",
+      "texte": "Les formations portent sur Illustrator, InDesign et Photoshop, et sur l'organisation et la gestion de projet.",
+      "outils": "Illustrator · InDesign · Photoshop"
+    },
+    "fin": {
+      "titre": "Un projet qui touche plusieurs métiers ?",
+      "texte": "C'est justement l'idée : un seul interlocuteur, un seul planning, une seule image.",
+      "action": "Parlons de votre projet",
+      "realisations": "Voir les réalisations"
+    }
+  },
+  "realisations": {
+    "ouverture": {
+      "surtitre": "Réalisations",
+      "titre": "Des pierres qui s'assemblent.",
+      "texte": "Logos, papeteries, programmes, sites et aménagements : quelques projets menés pour des commerces, des cabinets et des lieux de culture.",
+      "action": "Parlons de votre projet",
+      "info": "{n} projets à parcourir, à filtrer par métier."
+    },
+    "filtres": "Filtrer les réalisations",
+    "tous": "Tout",
+    "categories": {
+      "identite": "Identité",
+      "print": "Print",
+      "web": "Web",
+      "3d": "Design 3D",
+      "reseaux": "Réseaux"
+    },
+    "compte": "projets affichés",
+    "ouvrir": "Agrandir",
+    "visionneuse": "Visionneuse des réalisations",
+    "precedent": "Réalisation précédente",
+    "suivant": "Réalisation suivante",
+    "fermer": "Fermer la visionneuse",
+    "legendes": "Les légendes reprennent ce qu'on lit sur chaque création ; elles seront confirmées par Ikigai Création.",
+    "fin": {
+      "titre": "Votre projet sera le prochain ?",
+      "texte": "Logo, flyer, site ou vitrine : parlons-en, le planning suivra.",
+      "action": "Parlons de votre projet",
+      "services": "Voir les services"
+    }
+  },
+  "agence": {
+    "ouverture": {
+      "surtitre": "L'agence",
+      "titre": "Une graphiste, une méthode, un seul interlocuteur.",
+      "texte": "Ikigai Création, c'est Lola Goossens : graphiste créative et gestionnaire de projet, à Bruxelles. Elle conçoit vos supports et organise tout le reste.",
+      "action": "Parlons de votre projet",
+      "info": "Schaerbeek, Bruxelles · réponse rapide",
+      "alt": "Portrait de Lola Goossens devant un mur blanc et une plante"
+    },
+    "methode": {
+      "surtitre": "La méthode Ikigai",
+      "titre": "Votre marque est au centre des quatre cercles.",
+      "texte": "Ikigai, en japonais, c'est la raison d'être. Appliqué à une marque, il se trouve là où se croisent quatre questions. Touchez un cercle pour le lire.",
+      "aimeTexte": "Ce que vous aimez faire dit vos valeurs : c'est ce qui vous distingue.",
+      "talentsTexte": "Vos talents deviennent vos produits et vos services.",
+      "besoinTexte": "Ce dont le monde a besoin, ce sont les attentes réelles de vos clients.",
+      "remunereTexte": "On en est rémunéré quand l'image correspond à celle qu'attend votre cible.",
+      "centreTexte": "Au centre, l'ikigai : une communication claire, qui vous ressemble et qui vend."
+    },
+    "questions": {
+      "surtitre": "Avant le logo",
+      "titre": "Quoi ? Comment ? Pourquoi ?",
+      "texte": "Avant de refaire un logo, un site ou des réseaux, on se pose trois questions.",
+      "quoi": "Ce que vous proposez à vos clients.",
+      "comment": "La manière dont vous le proposez.",
+      "pourquoi": "Votre raison d'être : la question la plus importante, et celle à laquelle on répond le moins souvent."
+    },
+    "valeurs": {
+      "surtitre": "Ce qui guide chaque projet",
+      "titre": "Trois mots, trois cercles.",
+      "v1": "Clarté",
+      "v1Texte": "Un message que l'on comprend tout de suite.",
+      "v2": "Cohérence",
+      "v2Texte": "La même image sur chaque support, du flyer au site.",
+      "v3": "Résultats",
+      "v3Texte": "Des objectifs fixés au départ, et un planning respecté."
+    },
+    "atelier": {
+      "titre": "Créer et organiser, au même endroit.",
+      "texte": "Graphisme, mise en page, vidéo et 3D d'un côté ; planification, gestion de projet et formation de l'autre. Les deux au même endroit : moins d'allers-retours."
+    },
+    "citation": {
+      "surtitre": "Ce qu'on croit",
+      "texte": "La pierre n'a point d'espoir d'être autre chose que pierre. Mais de collaborer, elle s'assemble et devient temple.",
+      "auteur": "Antoine de Saint-Exupéry"
+    },
+    "fin": {
+      "titre": "Trouvons votre ikigai ensemble.",
+      "texte": "Un premier échange suffit pour savoir si l'on est faits pour travailler ensemble.",
+      "action": "Parlons de votre projet",
+      "test": "Faire le test"
+    }
+  },
+  "contact": {
+    "ouverture": {
+      "surtitre": "Contact",
+      "titre": "<span class=\"insecable\">Devrais-je</span> travailler avec Ikigai ?",
+      "texte": "Deux questions, une réponse franche, et votre message déjà préparé.",
+      "info": "Réponse rapide : écrivez, appelez, ou faites d'abord le test.",
+      "etape": "Question {n} sur 2",
+      "q1": "Vous êtes :",
+      "q2": "Votre projet :",
+      "recommencer": "Recommencer",
+      "ecrire": "Écrire à Ikigai",
+      "appeler": "Appeler",
+      "rien": "Ne rien faire, retour à l'accueil",
+      "merci": "Merci d'avoir suivi les étapes.",
+      "anneau": "Compatibilité",
+      "curieux": "Curieux"
+    },
+    "formulaire": {
+      "surtitre": "Votre message",
+      "titre": "Racontez votre projet.",
+      "texte": "Tous les champs marqués d'un astérisque sont à remplir.",
+      "nom": "Nom et prénom *",
+      "societe": "Société ou association",
+      "email": "E-mail *",
+      "telephone": "Téléphone",
+      "profil": "Vous êtes",
+      "besoin": "Votre projet",
+      "service": "Le métier qui vous intéresse",
+      "serviceTous": "Je ne sais pas encore",
+      "message": "Votre message *",
+      "rgpd": "J'accepte que mes données servent uniquement à répondre à ma demande. *",
+      "rgpdLien": "Politique de confidentialité : à compléter.",
+      "newsletter": "Je veux recevoir la newsletter : conseils en communication, outils pratiques et nouvelles de l'agence.",
+      "envoyer": "Envoyer",
+      "simule": "Demande simulée : rien n'a été envoyé. Sur le site final, elle arrivera chez Ikigai Création."
+    },
+    "coordonnees": {
+      "surtitre": "Coordonnées",
+      "titre": "À Schaerbeek, au nord de Bruxelles.",
+      "telephone": "Téléphone",
+      "email": "E-mail",
+      "adresse": "Adresse",
+      "reseaux": "Réseaux",
+      "carte": "Plan de Bruxelles : Ikigai Création est à Schaerbeek, boulevard Général Wahis.",
+      "itineraire": "Itinéraire",
+      "rdv": "Appelez ou écrivez : la réponse arrive vite."
+    }
+  },
+  "test": {
+    "profils": {
+      "agence": "Une agence",
+      "societe": "Une société",
+      "personne": "Un particulier",
+      "asbl": "Une ASBL",
+      "fournisseur": "Un fournisseur",
+      "autre": "Autre"
+    },
+    "besoins": {
+      "precis": "Un projet précis",
+      "idee": "Une idée à structurer",
+      "rien": "Rien de précis pour l'instant",
+      "curieux": "Juste curieux, curieuse"
+    },
+    "resultats": {
+      "r100": "Ikigai Création est le prestataire qu'il vous faut ! Ne tardez pas à nous contacter.",
+      "r96": "Ikigai Création est le prestataire qu'il vous faut ! Nous serions ravis d'accompagner et de collaborer avec une agence comme la vôtre.",
+      "r90": "Ikigai Création est sûrement le partenaire qu'il vous faut, mais il nous faut plus d'informations sur vos attentes. N'hésitez pas à nous contacter : c'est en discutant que l'on crée de grandes choses.",
+      "r82": "Nous pourrons sûrement vous aider, mais il est difficile de vous accompagner sans projet. N'hésitez pas à nous contacter : c'est en discutant que l'on crée de grandes choses.",
+      "r78": "Nous avons du mal à vous guider… mais peut-être qu'une collaboration peut naître ? N'hésitez pas à nous contacter : c'est en discutant que l'on crée de grandes choses.",
+      "r20": "Nous avons du mal à vous guider sans une prise de contact… Contactez-nous pour discuter de vos attentes : ensemble, nous trouverons la meilleure solution.",
+      "curieux": "Hello ! Cet outil vous plaît ? N'hésitez pas à nous envoyer votre avis, nous serions ravis de vous lire."
+    }
+  },
+  "erreur": {
+    "surtitre": "Erreur 404",
+    "titre": "Ce cercle-là ne mène nulle part.",
+    "texte": "La page que vous cherchez n'existe pas ou plus. Les quatre autres vous attendent.",
+    "accueil": "Retour à l'accueil",
+    "realisations": "Voir les réalisations"
+  }
+}

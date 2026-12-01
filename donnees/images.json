@@ -1,0 +1,2861 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/ikigai-creation-recu/logo-sombre.png",
+    "role": "logo",
+    "alt": "Ikigai Création",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "f23e2abad03a27ee",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 6338,
+      "logo-480.webp": 12648
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Ikigai Création\", sizes: '240px' })"
+  },
+  "realisations/eugene-emballages": {
+    "nom": "realisations/eugene-emballages",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-13.jpg",
+    "role": "galerie",
+    "alt": "Pots, étiquettes et bouteille aux couleurs d'Eugène, chocolatier, posés sur une table en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "8423c9db1021d8ff",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 44%",
+    "sujet": {
+      "x": 23.4,
+      "y": 2.6,
+      "l": 49.6,
+      "h": 63.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1772,
+      "height": 1181,
+      "source": [
+        1772,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/eugene-emballages-640.webp",
+      "realisations/eugene-emballages-1024.webp",
+      "realisations/eugene-emballages-1600.webp"
+    ],
+    "poids": {
+      "realisations/eugene-emballages-640.webp": 54418,
+      "realisations/eugene-emballages-1024.webp": 104282,
+      "realisations/eugene-emballages-1600.webp": 180308
+    },
+    "media": "c.media({ nom: 'realisations/eugene-emballages', alt: \"Pots, étiquettes et bouteille aux couleurs d'Eugène, chocolatier, posés sur une table en bois\", cadrage: '48% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "realisations/as-services-papeterie": {
+    "nom": "realisations/as-services-papeterie",
+    "source": "recu/ikigai-creation-recu/logo-charte-graphique-visuel.jpg",
+    "role": "galerie",
+    "alt": "Papeterie d'AS Services : papier à en-tête, enveloppes et cartes de visite",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "abe170f9c7425505",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 14.5,
+      "y": 0,
+      "l": 70.8,
+      "h": 99.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/as-services-papeterie-640.webp",
+      "realisations/as-services-papeterie-1024.webp",
+      "realisations/as-services-papeterie-1600.webp"
+    ],
+    "poids": {
+      "realisations/as-services-papeterie-640.webp": 18144,
+      "realisations/as-services-papeterie-1024.webp": 32728,
+      "realisations/as-services-papeterie-1600.webp": 54130
+    },
+    "media": "c.media({ nom: 'realisations/as-services-papeterie', alt: \"Papeterie d'AS Services : papier à en-tête, enveloppes et cartes de visite\", cadrage: '50% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "realisations/benoit-toussaint-papeterie": {
+    "nom": "realisations/benoit-toussaint-papeterie",
+    "source": "recu/ikigai-creation-recu/identite-visuelle-flyers-promo.jpg",
+    "role": "galerie",
+    "alt": "Papeterie de Benoît Toussaint, plomberie et chauffage : en-tête, devis, enveloppes et cartes",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "bb27a9ee84cc20d9",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "41% 42%",
+    "sujet": {
+      "x": 11.5,
+      "y": 0.4,
+      "l": 61.3,
+      "h": 99.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1334
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/benoit-toussaint-papeterie-640.webp",
+      "realisations/benoit-toussaint-papeterie-1024.webp",
+      "realisations/benoit-toussaint-papeterie-1600.webp"
+    ],
+    "poids": {
+      "realisations/benoit-toussaint-papeterie-640.webp": 24674,
+      "realisations/benoit-toussaint-papeterie-1024.webp": 52294,
+      "realisations/benoit-toussaint-papeterie-1600.webp": 101088
+    },
+    "media": "c.media({ nom: 'realisations/benoit-toussaint-papeterie', alt: \"Papeterie de Benoît Toussaint, plomberie et chauffage : en-tête, devis, enveloppes et cartes\", cadrage: '41% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "realisations/as-services-depliants": {
+    "nom": "realisations/as-services-depliants",
+    "source": "recu/ikigai-creation-recu/communication-offline-6.jpg",
+    "role": "galerie",
+    "alt": "Dépliants d'AS Services, repassage et aide-ménagère, dans un présentoir",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "053b88deeb768ac6",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 24.5,
+      "y": 7.5,
+      "l": 54.9,
+      "h": 85.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1772,
+      "height": 1181,
+      "source": [
+        1772,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/as-services-depliants-640.webp",
+      "realisations/as-services-depliants-1024.webp",
+      "realisations/as-services-depliants-1600.webp"
+    ],
+    "poids": {
+      "realisations/as-services-depliants-640.webp": 21562,
+      "realisations/as-services-depliants-1024.webp": 46202,
+      "realisations/as-services-depliants-1600.webp": 86196
+    },
+    "media": "c.media({ nom: 'realisations/as-services-depliants', alt: \"Dépliants d'AS Services, repassage et aide-ménagère, dans un présentoir\", cadrage: '50% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "realisations/acelis-papeterie": {
+    "nom": "realisations/acelis-papeterie",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-10.jpg",
+    "role": "galerie",
+    "alt": "Papeterie d'Acelis, expertise comptable et fiscale : enveloppe, lettre et écran de téléphone",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "086e3a3fe987cede",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "42% 47%",
+    "sujet": {
+      "x": 6.2,
+      "y": 1.4,
+      "l": 89,
+      "h": 89.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1505
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/acelis-papeterie-640.webp",
+      "realisations/acelis-papeterie-1024.webp",
+      "realisations/acelis-papeterie-1600.webp"
+    ],
+    "poids": {
+      "realisations/acelis-papeterie-640.webp": 9922,
+      "realisations/acelis-papeterie-1024.webp": 23054,
+      "realisations/acelis-papeterie-1600.webp": 44586
+    },
+    "media": "c.media({ nom: 'realisations/acelis-papeterie', alt: \"Papeterie d'Acelis, expertise comptable et fiscale : enveloppe, lettre et écran de téléphone\", cadrage: '42% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "realisations/acelis-logo": {
+    "nom": "realisations/acelis-logo",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-24.png",
+    "role": "galerie",
+    "alt": "Logo d'Acelis, expertise comptable et fiscale",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "592c6340e617041b",
+    "ratio": "5:4",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 49%",
+    "sujet": {
+      "x": 14.4,
+      "y": 35.6,
+      "l": 73.4,
+      "h": 30.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 1,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.99,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1541,
+      "height": 1233,
+      "source": [
+        1576,
+        1233
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/acelis-logo-640.webp",
+      "realisations/acelis-logo-1024.webp",
+      "realisations/acelis-logo-1600.webp"
+    ],
+    "poids": {
+      "realisations/acelis-logo-640.webp": 16832,
+      "realisations/acelis-logo-1024.webp": 27326,
+      "realisations/acelis-logo-1600.webp": 33144
+    },
+    "media": "c.media({ nom: 'realisations/acelis-logo', alt: \"Logo d'Acelis, expertise comptable et fiscale\", cadrage: '48% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '5 / 4' })"
+  },
+  "realisations/lion-care-logo": {
+    "nom": "realisations/lion-care-logo",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-11.png",
+    "role": "galerie",
+    "alt": "Logo de Lion Care, cabinet médical, rouge sur fond marine",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0536942bc5f89c34",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 44%",
+    "sujet": {
+      "x": 39.1,
+      "y": 22.2,
+      "l": 28.6,
+      "h": 28.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.98,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.93,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.91,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.88,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 7,
+      "top": 0,
+      "width": 1993,
+      "height": 1121,
+      "source": [
+        2000,
+        1121
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/lion-care-logo-640.webp",
+      "realisations/lion-care-logo-1024.webp",
+      "realisations/lion-care-logo-1600.webp"
+    ],
+    "poids": {
+      "realisations/lion-care-logo-640.webp": 6086,
+      "realisations/lion-care-logo-1024.webp": 11092,
+      "realisations/lion-care-logo-1600.webp": 19102
+    },
+    "media": "c.media({ nom: 'realisations/lion-care-logo', alt: \"Logo de Lion Care, cabinet médical, rouge sur fond marine\", cadrage: '53% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "realisations/mc-logo": {
+    "nom": "realisations/mc-logo",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-3.jpg",
+    "role": "galerie",
+    "alt": "Logo MC sur un paysage de dunes illustré, violet et orange",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "90556b11ea8834c5",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 37%",
+    "sujet": {
+      "x": 42.7,
+      "y": 18,
+      "l": 16.2,
+      "h": 37.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.87,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.71,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/mc-logo-640.webp",
+      "realisations/mc-logo-1024.webp",
+      "realisations/mc-logo-1600.webp"
+    ],
+    "poids": {
+      "realisations/mc-logo-640.webp": 7408,
+      "realisations/mc-logo-1024.webp": 12852,
+      "realisations/mc-logo-1600.webp": 20996
+    },
+    "media": "c.media({ nom: 'realisations/mc-logo', alt: \"Logo MC sur un paysage de dunes illustré, violet et orange\", cadrage: '50% 37%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "realisations/eventimmo-affiche": {
+    "nom": "realisations/eventimmo-affiche",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-9.png",
+    "role": "galerie",
+    "alt": "Affiche des 20 ans de l'agence immobilière Eventimmo",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b33dcd4075be5f1f",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 22.5,
+      "y": 0.1,
+      "l": 56.2,
+      "h": 99.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 3,
+      "top": 0,
+      "width": 1995,
+      "height": 1122,
+      "source": [
+        2000,
+        1122
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/eventimmo-affiche-640.webp",
+      "realisations/eventimmo-affiche-1024.webp",
+      "realisations/eventimmo-affiche-1600.webp"
+    ],
+    "poids": {
+      "realisations/eventimmo-affiche-640.webp": 20830,
+      "realisations/eventimmo-affiche-1024.webp": 41922,
+      "realisations/eventimmo-affiche-1600.webp": 80312
+    },
+    "media": "c.media({ nom: 'realisations/eventimmo-affiche', alt: \"Affiche des 20 ans de l'agence immobilière Eventimmo\", cadrage: '50% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "realisations/os-a-moelle-programme": {
+    "nom": "realisations/os-a-moelle-programme",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-15.jpg",
+    "role": "galerie",
+    "alt": "Programme de saison du cabaret L'Os à moelle, couverture à triangles",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6ae7c7a650675150",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "51% 52%",
+    "sujet": {
+      "x": 5.4,
+      "y": 23.6,
+      "l": 91.7,
+      "h": 68.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1772,
+      "height": 1181,
+      "source": [
+        1772,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/os-a-moelle-programme-640.webp",
+      "realisations/os-a-moelle-programme-1024.webp",
+      "realisations/os-a-moelle-programme-1600.webp"
+    ],
+    "poids": {
+      "realisations/os-a-moelle-programme-640.webp": 31458,
+      "realisations/os-a-moelle-programme-1024.webp": 61214,
+      "realisations/os-a-moelle-programme-1600.webp": 114498
+    },
+    "media": "c.media({ nom: 'realisations/os-a-moelle-programme', alt: \"Programme de saison du cabaret L'Os à moelle, couverture à triangles\", cadrage: '51% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "realisations/os-a-moelle-humour": {
+    "nom": "realisations/os-a-moelle-humour",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-18.jpg",
+    "role": "galerie",
+    "alt": "Dépliants de la programmation humour de L'Os à moelle",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0fcde5ee0bb98268",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "29% 44%",
+    "sujet": {
+      "x": 14.5,
+      "y": 33.1,
+      "l": 28.1,
+      "h": 24.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1772,
+      "height": 1181,
+      "source": [
+        1772,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/os-a-moelle-humour-640.webp",
+      "realisations/os-a-moelle-humour-1024.webp",
+      "realisations/os-a-moelle-humour-1600.webp"
+    ],
+    "poids": {
+      "realisations/os-a-moelle-humour-640.webp": 36442,
+      "realisations/os-a-moelle-humour-1024.webp": 84036,
+      "realisations/os-a-moelle-humour-1600.webp": 180944
+    },
+    "media": "c.media({ nom: 'realisations/os-a-moelle-humour', alt: \"Dépliants de la programmation humour de L'Os à moelle\", cadrage: '29% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "realisations/os-a-moelle-jazz": {
+    "nom": "realisations/os-a-moelle-jazz",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-19.jpg",
+    "role": "galerie",
+    "alt": "Dépliants de la programmation jazz de L'Os à moelle",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e65c2276db855669",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "55% 44%",
+    "sujet": {
+      "x": 8.5,
+      "y": 9.7,
+      "l": 84.9,
+      "h": 76.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1772,
+      "height": 1181,
+      "source": [
+        1772,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/os-a-moelle-jazz-640.webp",
+      "realisations/os-a-moelle-jazz-1024.webp",
+      "realisations/os-a-moelle-jazz-1600.webp"
+    ],
+    "poids": {
+      "realisations/os-a-moelle-jazz-640.webp": 40552,
+      "realisations/os-a-moelle-jazz-1024.webp": 96824,
+      "realisations/os-a-moelle-jazz-1600.webp": 206298
+    },
+    "media": "c.media({ nom: 'realisations/os-a-moelle-jazz', alt: \"Dépliants de la programmation jazz de L'Os à moelle\", cadrage: '55% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "realisations/brasserie-depliant": {
+    "nom": "realisations/brasserie-depliant",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-21.jpg",
+    "role": "galerie",
+    "alt": "Dépliant de La Brasserie @Home, traiteur",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b9303063d7cac589",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "51% 45%",
+    "sujet": {
+      "x": 0.4,
+      "y": 33.4,
+      "l": 91.4,
+      "h": 43.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1772,
+      "height": 1181,
+      "source": [
+        1772,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/brasserie-depliant-640.webp",
+      "realisations/brasserie-depliant-1024.webp",
+      "realisations/brasserie-depliant-1600.webp"
+    ],
+    "poids": {
+      "realisations/brasserie-depliant-640.webp": 44622,
+      "realisations/brasserie-depliant-1024.webp": 99386,
+      "realisations/brasserie-depliant-1600.webp": 206328
+    },
+    "media": "c.media({ nom: 'realisations/brasserie-depliant', alt: \"Dépliant de La Brasserie @Home, traiteur\", cadrage: '51% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "realisations/b-jardin-cartes": {
+    "nom": "realisations/b-jardin-cartes",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-22.jpg",
+    "role": "galerie",
+    "alt": "Cartes de visite de B-Jardin, aménagement de jardin",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "99c3d726052ff709",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 51%",
+    "sujet": {
+      "x": 21.4,
+      "y": 0.1,
+      "l": 56.6,
+      "h": 99.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1772,
+      "height": 1181,
+      "source": [
+        1772,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/b-jardin-cartes-640.webp",
+      "realisations/b-jardin-cartes-1024.webp",
+      "realisations/b-jardin-cartes-1600.webp"
+    ],
+    "poids": {
+      "realisations/b-jardin-cartes-640.webp": 17038,
+      "realisations/b-jardin-cartes-1024.webp": 44832,
+      "realisations/b-jardin-cartes-1600.webp": 113990
+    },
+    "media": "c.media({ nom: 'realisations/b-jardin-cartes', alt: \"Cartes de visite de B-Jardin, aménagement de jardin\", cadrage: '49% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "realisations/salon-ambroisine-cd": {
+    "nom": "realisations/salon-ambroisine-cd",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-23.png",
+    "role": "galerie",
+    "alt": "Pochette et disque du CD Salon Ambroisine",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c27b5602fe8a8d37",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 9.8,
+      "y": 0.3,
+      "l": 85.6,
+      "h": 89
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1772,
+      "height": 1181,
+      "source": [
+        1772,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/salon-ambroisine-cd-640.webp",
+      "realisations/salon-ambroisine-cd-1024.webp",
+      "realisations/salon-ambroisine-cd-1600.webp"
+    ],
+    "poids": {
+      "realisations/salon-ambroisine-cd-640.webp": 45312,
+      "realisations/salon-ambroisine-cd-1024.webp": 115836,
+      "realisations/salon-ambroisine-cd-1600.webp": 243610
+    },
+    "media": "c.media({ nom: 'realisations/salon-ambroisine-cd', alt: \"Pochette et disque du CD Salon Ambroisine\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "realisations/eugene-pots": {
+    "nom": "realisations/eugene-pots",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-25.jpg",
+    "role": "galerie",
+    "alt": "Deux pots de pâte à tartiner Eugène, étiquettes dessinées",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "43358ecadf27ccb4",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 47%",
+    "sujet": {
+      "x": 22.8,
+      "y": 0,
+      "l": 51.9,
+      "h": 99.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1181,
+      "height": 1181,
+      "source": [
+        1181,
+        1181
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1181 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,35 fois (source de 1181 px après recadrage)"
+    ],
+    "fichiers": [
+      "realisations/eugene-pots-640.webp",
+      "realisations/eugene-pots-1024.webp",
+      "realisations/eugene-pots-1600.webp"
+    ],
+    "poids": {
+      "realisations/eugene-pots-640.webp": 30606,
+      "realisations/eugene-pots-1024.webp": 56558,
+      "realisations/eugene-pots-1600.webp": 93866
+    },
+    "media": "c.media({ nom: 'realisations/eugene-pots', alt: \"Deux pots de pâte à tartiner Eugène, étiquettes dessinées\", cadrage: '48% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "realisations/logosphere-site": {
+    "nom": "realisations/logosphere-site",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-4.jpg",
+    "role": "galerie",
+    "alt": "Site web du centre pluridisciplinaire Logosphère sur un ordinateur portable",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6a624f36354b4f92",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "35% 39%",
+    "sujet": {
+      "x": 17.9,
+      "y": 1.3,
+      "l": 36.4,
+      "h": 93.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1192
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/logosphere-site-640.webp",
+      "realisations/logosphere-site-1024.webp",
+      "realisations/logosphere-site-1600.webp"
+    ],
+    "poids": {
+      "realisations/logosphere-site-640.webp": 36710,
+      "realisations/logosphere-site-1024.webp": 70558,
+      "realisations/logosphere-site-1600.webp": 128868
+    },
+    "media": "c.media({ nom: 'realisations/logosphere-site', alt: \"Site web du centre pluridisciplinaire Logosphère sur un ordinateur portable\", cadrage: '35% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "realisations/cafe-site": {
+    "nom": "realisations/cafe-site",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-6.jpg",
+    "role": "galerie",
+    "alt": "Site web d'une marque de café, violet et sable, sur un ordinateur portable",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "086bdd14d85427b0",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 19.3,
+      "y": 20.1,
+      "l": 59.6,
+      "h": 71.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 15,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1140
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/cafe-site-640.webp",
+      "realisations/cafe-site-1024.webp",
+      "realisations/cafe-site-1600.webp"
+    ],
+    "poids": {
+      "realisations/cafe-site-640.webp": 11180,
+      "realisations/cafe-site-1024.webp": 20504,
+      "realisations/cafe-site-1600.webp": 35062
+    },
+    "media": "c.media({ nom: 'realisations/cafe-site', alt: \"Site web d'une marque de café, violet et sable, sur un ordinateur portable\", cadrage: '50% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "realisations/immobilier-site": {
+    "nom": "realisations/immobilier-site",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-5.jpg",
+    "role": "galerie",
+    "alt": "Site web d'un développeur de projets immobiliers, « Living in harmony »",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9d63880493e19f40",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "52% 47%",
+    "sujet": {
+      "x": 28.7,
+      "y": 19.9,
+      "l": 44.5,
+      "h": 68
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.74,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.65,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.62,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.62,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/immobilier-site-640.webp",
+      "realisations/immobilier-site-1024.webp",
+      "realisations/immobilier-site-1600.webp"
+    ],
+    "poids": {
+      "realisations/immobilier-site-640.webp": 7760,
+      "realisations/immobilier-site-1024.webp": 14012,
+      "realisations/immobilier-site-1600.webp": 24730
+    },
+    "media": "c.media({ nom: 'realisations/immobilier-site', alt: \"Site web d'un développeur de projets immobiliers, « Living in harmony »\", cadrage: '52% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "realisations/repas-site": {
+    "nom": "realisations/repas-site",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-7.jpg",
+    "role": "galerie",
+    "alt": "Site web d'un service de repas livrés à l'école",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3915a6e13bc35624",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 18.6,
+      "y": 19.2,
+      "l": 63.3,
+      "h": 74.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 15,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1140
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/repas-site-640.webp",
+      "realisations/repas-site-1024.webp",
+      "realisations/repas-site-1600.webp"
+    ],
+    "poids": {
+      "realisations/repas-site-640.webp": 10684,
+      "realisations/repas-site-1024.webp": 19960,
+      "realisations/repas-site-1600.webp": 33142
+    },
+    "media": "c.media({ nom: 'realisations/repas-site', alt: \"Site web d'un service de repas livrés à l'école\", cadrage: '50% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "realisations/domicile-site": {
+    "nom": "realisations/domicile-site",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-8.png",
+    "role": "galerie",
+    "alt": "Site web de services à domicile sur un ordinateur portable",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4a6dfb5eb91a0f09",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "62% 33%",
+    "sujet": {
+      "x": 39.2,
+      "y": 3.1,
+      "l": 52,
+      "h": 75.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 11,
+      "top": 0,
+      "width": 1989,
+      "height": 1119,
+      "source": [
+        2000,
+        1119
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/domicile-site-640.webp",
+      "realisations/domicile-site-1024.webp",
+      "realisations/domicile-site-1600.webp"
+    ],
+    "poids": {
+      "realisations/domicile-site-640.webp": 42216,
+      "realisations/domicile-site-1024.webp": 75542,
+      "realisations/domicile-site-1600.webp": 122752
+    },
+    "media": "c.media({ nom: 'realisations/domicile-site', alt: \"Site web de services à domicile sur un ordinateur portable\", cadrage: '62% 33%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "realisations/gestion-flotte-site": {
+    "nom": "realisations/gestion-flotte-site",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-12.jpg",
+    "role": "galerie",
+    "alt": "Site web d'un outil de gestion de véhicules sur un écran de bureau",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ef2b51c39714cda0",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 37%",
+    "sujet": {
+      "x": 25.2,
+      "y": 4.3,
+      "l": 46.6,
+      "h": 84.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1772,
+      "height": 1181,
+      "source": [
+        1772,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/gestion-flotte-site-640.webp",
+      "realisations/gestion-flotte-site-1024.webp",
+      "realisations/gestion-flotte-site-1600.webp"
+    ],
+    "poids": {
+      "realisations/gestion-flotte-site-640.webp": 33644,
+      "realisations/gestion-flotte-site-1024.webp": 67160,
+      "realisations/gestion-flotte-site-1600.webp": 129184
+    },
+    "media": "c.media({ nom: 'realisations/gestion-flotte-site', alt: \"Site web d'un outil de gestion de véhicules sur un écran de bureau\", cadrage: '47% 37%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "realisations/danse-site": {
+    "nom": "realisations/danse-site",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-16.jpg",
+    "role": "galerie",
+    "alt": "Site web d'une danseuse sur un écran de bureau",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7a9863948cf3781d",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 42%",
+    "sujet": {
+      "x": 26,
+      "y": 26.4,
+      "l": 41.6,
+      "h": 62.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1772,
+      "height": 1181,
+      "source": [
+        1772,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/danse-site-640.webp",
+      "realisations/danse-site-1024.webp",
+      "realisations/danse-site-1600.webp"
+    ],
+    "poids": {
+      "realisations/danse-site-640.webp": 36346,
+      "realisations/danse-site-1024.webp": 75098,
+      "realisations/danse-site-1600.webp": 138558
+    },
+    "media": "c.media({ nom: 'realisations/danse-site', alt: \"Site web d'une danseuse sur un écran de bureau\", cadrage: '47% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "realisations/team-out-site": {
+    "nom": "realisations/team-out-site",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-20.jpg",
+    "role": "galerie",
+    "alt": "Site web de Team Out sur un écran de bureau",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0415357ae0b773a2",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 40%",
+    "sujet": {
+      "x": 25,
+      "y": 1.2,
+      "l": 49.1,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1772,
+      "height": 1181,
+      "source": [
+        1772,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/team-out-site-640.webp",
+      "realisations/team-out-site-1024.webp",
+      "realisations/team-out-site-1600.webp"
+    ],
+    "poids": {
+      "realisations/team-out-site-640.webp": 39074,
+      "realisations/team-out-site-1024.webp": 83054,
+      "realisations/team-out-site-1600.webp": 162948
+    },
+    "media": "c.media({ nom: 'realisations/team-out-site', alt: \"Site web de Team Out sur un écran de bureau\", cadrage: '48% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "realisations/god-save-the-90s": {
+    "nom": "realisations/god-save-the-90s",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-14.jpg",
+    "role": "galerie",
+    "alt": "Page Facebook de la soirée God Save the 90's",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c7d86994c985f844",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "35% 49%",
+    "sujet": {
+      "x": 8.9,
+      "y": 7.2,
+      "l": 84.3,
+      "h": 76.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1772,
+      "height": 1181,
+      "source": [
+        1772,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "realisations/god-save-the-90s-640.webp",
+      "realisations/god-save-the-90s-1024.webp",
+      "realisations/god-save-the-90s-1600.webp"
+    ],
+    "poids": {
+      "realisations/god-save-the-90s-640.webp": 44416,
+      "realisations/god-save-the-90s-1024.webp": 83010,
+      "realisations/god-save-the-90s-1600.webp": 137958
+    },
+    "media": "c.media({ nom: 'realisations/god-save-the-90s', alt: \"Page Facebook de la soirée God Save the 90's\", cadrage: '35% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "realisations/medi-market-3d": {
+    "nom": "realisations/medi-market-3d",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-27.jpg",
+    "role": "galerie",
+    "alt": "Aménagement 3D d'une parapharmacie Medi-Market : comptoirs, rayons et signalétique",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a40832bb86695590",
+    "ratio": "2:1",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 45%",
+    "sujet": {
+      "x": 33.6,
+      "y": 32.4,
+      "l": 38.7,
+      "h": 25
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 78,
+      "top": 0,
+      "width": 1522,
+      "height": 761,
+      "source": [
+        1600,
+        761
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,05 fois (source de 1522 px après recadrage)"
+    ],
+    "fichiers": [
+      "realisations/medi-market-3d-640.webp",
+      "realisations/medi-market-3d-1024.webp",
+      "realisations/medi-market-3d-1600.webp"
+    ],
+    "poids": {
+      "realisations/medi-market-3d-640.webp": 18384,
+      "realisations/medi-market-3d-1024.webp": 34086,
+      "realisations/medi-market-3d-1600.webp": 56182
+    },
+    "media": "c.media({ nom: 'realisations/medi-market-3d', alt: \"Aménagement 3D d'une parapharmacie Medi-Market : comptoirs, rayons et signalétique\", cadrage: '53% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 1' })"
+  },
+  "realisations/montre-3d": {
+    "nom": "realisations/montre-3d",
+    "source": "recu/ikigai-creation-recu/communication-offline-7.jpg",
+    "role": "galerie",
+    "alt": "Rendu 3D d'une montre en acier sur fond noir",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b8737ed0c2b12e6e",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 30%",
+    "sujet": {
+      "x": 35.3,
+      "y": 16.2,
+      "l": 29.4,
+      "h": 27.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1181,
+      "height": 1181,
+      "source": [
+        1181,
+        1181
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1181 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,35 fois (source de 1181 px après recadrage)"
+    ],
+    "fichiers": [
+      "realisations/montre-3d-640.webp",
+      "realisations/montre-3d-1024.webp",
+      "realisations/montre-3d-1600.webp"
+    ],
+    "poids": {
+      "realisations/montre-3d-640.webp": 33992,
+      "realisations/montre-3d-1024.webp": 52702,
+      "realisations/montre-3d-1600.webp": 82312
+    },
+    "media": "c.media({ nom: 'realisations/montre-3d', alt: \"Rendu 3D d'une montre en acier sur fond noir\", cadrage: '50% 30%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "eugene-plein": {
+    "nom": "eugene-plein",
+    "source": "recu/ikigai-creation-recu/ikigai-creation-communication-visuelle-13.jpg",
+    "role": "section-fond",
+    "alt": "Pots, étiquettes et bouteille aux couleurs d'Eugène, chocolatier",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "86fe79713ab46c33",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 44%"
+    },
+    "cadrage": "48% 49%",
+    "sujet": {
+      "x": 23.4,
+      "y": 0,
+      "l": 49.6,
+      "h": 75.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 31,
+      "width": 1772,
+      "height": 997,
+      "source": [
+        1772,
+        1181
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,44 fois (source de 1772 px après recadrage)"
+    ],
+    "fichiers": [
+      "eugene-plein-640.webp",
+      "eugene-plein-1280.webp",
+      "eugene-plein-1920.webp",
+      "eugene-plein-2560.webp",
+      "eugene-plein-mobile-640.webp"
+    ],
+    "poids": {
+      "eugene-plein-640.webp": 45228,
+      "eugene-plein-1280.webp": 112944,
+      "eugene-plein-1920.webp": 185130,
+      "eugene-plein-2560.webp": 258770,
+      "eugene-plein-mobile-640.webp": 105216
+    },
+    "media": "c.media({ nom: 'eugene-plein', alt: \"Pots, étiquettes et bouteille aux couleurs d'Eugène, chocolatier\", cadrage: '48% 49%', cadrageMobile: '50% 44%', sizes: '100vw' })"
+  },
+  "lola": {
+    "nom": "lola",
+    "source": "recu/recadrees/lola-portrait.jpg",
+    "role": "portrait",
+    "alt": "Portrait de Lola Goossens, d'Ikigai Création",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c4e429f3056b60dd",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 15.6,
+      "y": 21.9,
+      "l": 68.8,
+      "h": 78.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 900,
+      "height": 900,
+      "source": [
+        900,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "900 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "lola-480.webp",
+      "lola-800.webp"
+    ],
+    "poids": {
+      "lola-480.webp": 14274,
+      "lola-800.webp": 26528
+    },
+    "media": "c.media({ nom: 'lola', alt: \"Portrait de Lola Goossens, d'Ikigai Création\", cadrage: '50% 42%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '1 / 1' })"
+  },
+  "grok/appel-esquisse": {
+    "nom": "grok/appel-esquisse",
+    "source": "recu/grok/appel-esquisse.jpg",
+    "role": "section-fond",
+    "alt": "Esquisse au crayon de quatre cercles qui se croisent, surligneur jaune et nuancier marine et jaune",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "af7b7c7414f9c2a3",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 47%"
+    },
+    "cadrage": "77% 47%",
+    "sujet": {
+      "x": 12.5,
+      "y": 0,
+      "l": 87.5,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/appel-esquisse-640.webp",
+      "grok/appel-esquisse-1280.webp",
+      "grok/appel-esquisse-1920.webp",
+      "grok/appel-esquisse-2560.webp",
+      "grok/appel-esquisse-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/appel-esquisse-640.webp": 24770,
+      "grok/appel-esquisse-1280.webp": 90780,
+      "grok/appel-esquisse-1920.webp": 160100,
+      "grok/appel-esquisse-2560.webp": 223646,
+      "grok/appel-esquisse-mobile-640.webp": 56912
+    },
+    "media": "c.media({ nom: 'grok/appel-esquisse', alt: \"Esquisse au crayon de quatre cercles qui se croisent, surligneur jaune et nuancier marine et jaune\", cadrage: '77% 47%', cadrageMobile: '50% 47%', sizes: '100vw' })"
+  },
+  "grok/services-ouverture": {
+    "nom": "grok/services-ouverture",
+    "source": "recu/grok/services-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Table de graphiste vue de dessus : papiers, nuancier, règle, crayons et épreuve imprimée de cercles",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "c4bca5d4b26cfa3f",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 48%"
+    },
+    "cadrage": "67% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/services-ouverture-640.webp",
+      "grok/services-ouverture-1280.webp",
+      "grok/services-ouverture-1920.webp",
+      "grok/services-ouverture-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/services-ouverture-640.webp": 33040,
+      "grok/services-ouverture-1280.webp": 120302,
+      "grok/services-ouverture-1920.webp": 206526,
+      "grok/services-ouverture-mobile-640.webp": 63944
+    },
+    "media": "c.media({ nom: 'grok/services-ouverture', alt: \"Table de graphiste vue de dessus : papiers, nuancier, règle, crayons et épreuve imprimée de cercles\", cadrage: '67% 48%', cadrageMobile: '50% 48%', sizes: '100vw', priorite: true })"
+  },
+  "grok/atelier": {
+    "nom": "grok/atelier",
+    "source": "recu/grok/atelier.jpg",
+    "role": "section-fond",
+    "alt": "Coin d'atelier de graphiste baigné de lumière : bureau en chêne, épreuves imprimées, plantes et chaise jaune",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "eb998de92e954778",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 61%"
+    },
+    "cadrage": "50% 61%",
+    "sujet": {
+      "x": 6.3,
+      "y": 5.6,
+      "l": 93.7,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/atelier-640.webp",
+      "grok/atelier-1280.webp",
+      "grok/atelier-1920.webp",
+      "grok/atelier-2560.webp",
+      "grok/atelier-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/atelier-640.webp": 17258,
+      "grok/atelier-1280.webp": 44194,
+      "grok/atelier-1920.webp": 74386,
+      "grok/atelier-2560.webp": 107408,
+      "grok/atelier-mobile-640.webp": 20312
+    },
+    "media": "c.media({ nom: 'grok/atelier', alt: \"Coin d'atelier de graphiste baigné de lumière : bureau en chêne, épreuves imprimées, plantes et chaise jaune\", cadrage: '50% 61%', cadrageMobile: '50% 61%', sizes: '100vw' })"
+  },
+  "grok/service-video": {
+    "nom": "grok/service-video",
+    "source": "recu/grok/service-video.jpg",
+    "role": "carte-service",
+    "alt": "Petit plateau de tournage : caméra sur stabilisateur, panneau LED et boîte à lumière",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "29942bd8c1db51d0",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "58% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 5.6,
+      "l": 97.2,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.01,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 168,
+      "top": 0,
+      "width": 1613,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/service-video-1168.webp"
+    ],
+    "poids": {
+      "grok/service-video-1168.webp": 41138
+    },
+    "media": "c.media({ nom: 'grok/service-video', alt: \"Petit plateau de tournage : caméra sur stabilisateur, panneau LED et boîte à lumière\", cadrage: '58% 41%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/service-organisation": {
+    "nom": "grok/service-organisation",
+    "source": "recu/grok/service-organisation.jpg",
+    "role": "carte-service",
+    "alt": "Mur de planification : cartes blanches et notes jaunes reliées par des fils marine",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "653a01c4de5dfe44",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "57% 60%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 179,
+      "top": 0,
+      "width": 1613,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/service-organisation-1168.webp"
+    ],
+    "poids": {
+      "grok/service-organisation-1168.webp": 31636
+    },
+    "media": "c.media({ nom: 'grok/service-organisation', alt: \"Mur de planification : cartes blanches et notes jaunes reliées par des fils marine\", cadrage: '57% 60%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/service-photo": {
+    "nom": "grok/service-photo",
+    "source": "recu/grok/service-photo.jpg",
+    "role": "carte-service",
+    "alt": "Prise de vue d'un pot en verre sur fond papier, appareil sur trépied et boîtes à lumière",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "67fe58574339d088",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 90,
+      "top": 0,
+      "width": 1613,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/service-photo-1168.webp"
+    ],
+    "poids": {
+      "grok/service-photo-1168.webp": 35284
+    },
+    "media": "c.media({ nom: 'grok/service-photo', alt: \"Prise de vue d'un pot en verre sur fond papier, appareil sur trépied et boîtes à lumière\", cadrage: '50% 46%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/service-illustration": {
+    "nom": "grok/service-illustration",
+    "source": "recu/grok/service-illustration.jpg",
+    "role": "carte-service",
+    "alt": "Bureau d'illustratrice : dessins à l'encre de feuilles et de maisons, feutres pinceaux et godet jaune",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e5f877c3dbe7a4b8",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 98.8,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 143,
+      "top": 0,
+      "width": 1613,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/service-illustration-1168.webp"
+    ],
+    "poids": {
+      "grok/service-illustration-1168.webp": 95406
+    },
+    "media": "c.media({ nom: 'grok/service-illustration', alt: \"Bureau d'illustratrice : dessins à l'encre de feuilles et de maisons, feutres pinceaux et godet jaune\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/service-formation": {
+    "nom": "grok/service-formation",
+    "source": "recu/grok/service-formation.jpg",
+    "role": "carte-service",
+    "alt": "Table préparée pour une formation : ordinateurs fermés, carnets, cafés et notes jaunes",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f7d2968d7e05c868",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "47% 55%",
+    "sujet": {
+      "x": 3.4,
+      "y": 0,
+      "l": 96.6,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1613,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/service-formation-1168.webp"
+    ],
+    "poids": {
+      "grok/service-formation-1168.webp": 44822
+    },
+    "media": "c.media({ nom: 'grok/service-formation', alt: \"Table préparée pour une formation : ordinateurs fermés, carnets, cafés et notes jaunes\", cadrage: '47% 55%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/contact-rencontre": {
+    "nom": "grok/contact-rencontre",
+    "source": "recu/grok/contact-rencontre.jpg",
+    "role": "section-fond",
+    "alt": "Coin de rendez-vous près d'une fenêtre : table ronde, deux cafés et un carnet de croquis",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b0745c138ac74978",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 65%"
+    },
+    "cadrage": "68% 65%",
+    "sujet": {
+      "x": 34.4,
+      "y": 11.1,
+      "l": 65.6,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.79,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/contact-rencontre-640.webp",
+      "grok/contact-rencontre-1280.webp",
+      "grok/contact-rencontre-1920.webp",
+      "grok/contact-rencontre-2560.webp",
+      "grok/contact-rencontre-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/contact-rencontre-640.webp": 16376,
+      "grok/contact-rencontre-1280.webp": 42188,
+      "grok/contact-rencontre-1920.webp": 71132,
+      "grok/contact-rencontre-2560.webp": 103750,
+      "grok/contact-rencontre-mobile-640.webp": 38860
+    },
+    "media": "c.media({ nom: 'grok/contact-rencontre', alt: \"Coin de rendez-vous près d'une fenêtre : table ronde, deux cafés et un carnet de croquis\", cadrage: '68% 65%', cadrageMobile: '50% 65%', sizes: '100vw' })"
+  },
+  "grok/erreur-404": {
+    "nom": "grok/erreur-404",
+    "source": "recu/grok/erreur-404.jpg",
+    "role": "404",
+    "alt": "Un seul disque de papier jaune, perdu sur une grande feuille vide",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "c3dac9e3345c5101",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 61%"
+    },
+    "cadrage": "72% 61%",
+    "sujet": {
+      "x": 21.9,
+      "y": 0,
+      "l": 78.1,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/erreur-404-640.webp",
+      "grok/erreur-404-1280.webp",
+      "grok/erreur-404-1920.webp",
+      "grok/erreur-404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/erreur-404-640.webp": 9366,
+      "grok/erreur-404-1280.webp": 44096,
+      "grok/erreur-404-1920.webp": 89204,
+      "grok/erreur-404-mobile-640.webp": 29138
+    },
+    "media": "c.media({ nom: 'grok/erreur-404', alt: \"Un seul disque de papier jaune, perdu sur une grande feuille vide\", cadrage: '72% 61%', cadrageMobile: '50% 61%', sizes: '100vw' })"
+  }
+}
