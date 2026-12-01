@@ -1,15 +1,15 @@
 # Rapport d’audit
 
-Projet : `ikigai-creation-maquette` · 01/12/2026 19:59:14 · 6 min · 1 page(s) · audit standard ciblé sur /
+Projet : `ikigai-creation-maquette` · 01/12/2026 20:27:03 · 23 min · 6 page(s) · audit complet
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261201-185312-standard-cible` · version ?v=2
+- Passe : `20261201-190428-complet` · version ?v=2
 - Échecs : **0**
-- À regarder : **8**
+- À regarder : **16**
 - Non lancé : **1**
-- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), grille wouahou (5), mesures (11), balayage (1), films d’ouverture (2), films de transition (2), bords de l’écran (2), intro accélérable et passable (7), menu (1), clavier (1), liens et boutons (1), liens profonds (16), liens vers la page en cours (1), changements de hauteur (1), tient dans l’écran (5), fluidité (2), défilement selon l’appareil (5), mouvement (2), effets du plan (6), souris immobile (1), vitesse (1), captures (1)
+- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), grille wouahou (5), mesures (234), balayage (5), films d’ouverture (10), films de transition (10), bords de l’écran (6), intro accélérable et passable (7), menu (1), clavier (6), liens et boutons (6), liens profonds (16), liens vers la page en cours (5), changements de hauteur (5), tient dans l’écran (8), fluidité (10), défilement selon l’appareil (5), mouvement (10), effets du plan (6), souris immobile (5), vitesse (5), captures (1)
 
 ## Grille wouahou
 
@@ -37,7 +37,8 @@ Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fa
 | 20261201-183718-standard-cible-partiel | standard | /,/agence | fichiers, mesures | 0 | 4 | 0 | complet |
 | 20261201-183819-complet-partiel | complet | toutes | mesures, ecran | 0 | 5 | 0 | complet |
 | 20261201-184743-rapide | rapide | toutes | toutes | 0 | 7 | 1 | complet |
-| **20261201-185312-standard-cible** (celle-ci) | standard | / | toutes | 0 | 8 | 1 | complet |
+| 20261201-185312-standard-cible | standard | / | toutes | 0 | 8 | 1 | complet |
+| **20261201-190428-complet** (celle-ci) | complet | toutes | toutes | 0 | 16 | 1 | complet |
 
 ## Échecs
 
@@ -49,6 +50,10 @@ Aucun.
 
 - **« à compléter » visible** — `contact.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
 
+### numéro de version (1)
+
+- **numéro de version** — ?v=2 est celui de la dernière livraison : à changer avant de livrer
+
 ### grille : rien ne relie les sections (point 4) (1)
 
 - **grille : rien ne relie les sections (point 4)** — sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille="fil"
@@ -57,18 +62,28 @@ Aucun.
 
 - **grille : aucun titre ne fait l’événement (point 5)** — sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille="typo"
 
-### section sans visuel (2)
+### section sans visuel (5)
 
-- **section sans visuel** — `/` — section#services « Services Un seul interlocuteur, de la stratégie à  » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 844×390 normal, 1920×1080 normal, 1366×768 normal, 1366×768 sansJs, 1366×768 sansWebgl)_
-- **section sans visuel** — `/` — section#test-accueil « Le test Devrais-je travailler avec Ikigai ? Deux q » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(844×390 normal)_
+- **section sans visuel** — `/` — section#test-accueil « Le test Devrais-je travailler avec Ikigai ? Deux q » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(844×390 normal, 844×390 sansJs, 844×390 sansWebgl)_
+- **section sans visuel** — `/` — section#services « Services Un seul interlocuteur, de la stratégie à  » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(844×390 normal, 768×1024 normal, 1024×768 normal, 1000×560 normal, 1280×720 normal, 1366×768 normal, +24)_
+- **section sans visuel** — `/agence` — section#questions « Avant le logo Quoi ? Comment ? Pourquoi ? Avant de » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/contact` — section#formulaire « Votre message Racontez votre projet. Trois champs  » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/contact` — section#debut « Devrais-je travailler avec Ikigai ? Écrire à Ikiga » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(844×390 normal, 844×390 sansJs, 844×390 sansWebgl)_
 
-### ouverture : changement brusque (1)
+### ouverture : changement brusque (2)
 
-- **ouverture : changement brusque** — `/` — à 2067 ms (différence 23 %) (films/ouverture-1366.png) _(1366×768 film)_
+- **ouverture : changement brusque** — `/` — à 2167 ms (différence 23 %) (films/ouverture-1366.png) _(1366×768 film)_
+- **ouverture : changement brusque** — `/` — à 2300 ms (différence 22 %) (films/ouverture-1366.png) _(1366×768 film)_
 
-### rechargement au milieu de la page (1)
+### rechargement au milieu de la page (3)
 
 - **rechargement au milieu de la page** — `/` — écran différent à la même position après rechargement (8.8 %), voir comparaisons/rechargement-*.png _(1366×768)_
+- **rechargement au milieu de la page** — `/realisations` — écran différent à la même position après rechargement (20.9 %), voir comparaisons/rechargement-realisations-*.png _(1366×768)_
+- **rechargement au milieu de la page** — `/services` — écran différent à la même position après rechargement (13.8 %), voir comparaisons/rechargement-services-*.png _(1366×768)_
+
+### fluidité (1)
+
+- **fluidité** — `/realisations` — 5 % d'images de plus de 50 ms _(1366×768 défilement à la molette, processeur ralenti 4 fois)_
 
 ### effet qui ne bouge pas au défilement (1)
 
@@ -89,16 +104,41 @@ Aucun.
 ## Repères
 
 - Numéro de version des fichiers : ?v=2
-- Journal v2 : 1 étape(s) notée(s), 24 min de travail pour 60 min de budget, 0 min d’attente de l’utilisateur.
-- Audit standard : étapes lourdes sur /.
+- Journal v2 : 3 étape(s) notée(s), 69 min de travail pour 90 min de budget, 0 min d’attente de l’utilisateur.
+- Journal : « audit, regard neuf et corrections » 45 min pour 25 prévues.
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
-- Ouverture / (1366×768) : 2595 ms depuis le premier octet
-- Ouverture / (390×844) : 2663 ms depuis le premier octet
-- Bords de l’écran : 89 images d’intro, 5 de voile et 38 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.
+- Ouverture / (1366×768) : 2807 ms depuis le premier octet
+- Ouverture /agence (1366×768) : 2610 ms depuis le premier octet
+- Ouverture /contact (1366×768) : 2422 ms depuis le premier octet
+- film de l'ouverture /contact 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)
+- Ouverture /realisations (1366×768) : 2552 ms depuis le premier octet
+- Ouverture /services (1366×768) : 2483 ms depuis le premier octet
+- Ouverture / (390×844) : 2672 ms depuis le premier octet
+- Ouverture /agence (390×844) : 2515 ms depuis le premier octet
+- Ouverture /contact (390×844) : 2415 ms depuis le premier octet
+- Ouverture /realisations (390×844) : 2598 ms depuis le premier octet
+- film de l'ouverture /realisations 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)
+- Ouverture /services (390×844) : 2490 ms depuis le premier octet
+- Bords de l’écran : 394 images d’intro, 17 de voile et 132 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.
 - Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.
-- Fluidité / 1366×768 (molette) : 2 % d'images lentes sur 384, tâche la plus longue 58 ms
-- Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1344, tâche la plus longue 0 ms
-- Vitesse / : 0.57 s de calcul au chargement (téléphone ralenti).
+- Tient dans l'écran /agence : aucune section épinglée ou plein écran.
+- Tient dans l'écran /contact : aucune section épinglée ou plein écran.
+- Tient dans l'écran /realisations : aucune section épinglée ou plein écran.
+- Tient dans l'écran /services : aucune section épinglée ou plein écran.
+- Fluidité / 1366×768 (molette) : 2 % d'images lentes sur 391, tâche la plus longue 77 ms
+- Fluidité /agence 1366×768 (molette) : 0 % d'images lentes sur 282, tâche la plus longue 0 ms
+- Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 183, tâche la plus longue 0 ms
+- Fluidité /services 1366×768 (molette) : 0 % d'images lentes sur 229, tâche la plus longue 0 ms
+- Fluidité / 390×844 (doigt) : 1 % d'images lentes sur 1318, tâche la plus longue 0 ms
+- Fluidité /agence 390×844 (doigt) : 0 % d'images lentes sur 1369, tâche la plus longue 0 ms
+- Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1339, tâche la plus longue 0 ms
+- Fluidité /realisations 390×844 (doigt) : 0 % d'images lentes sur 1345, tâche la plus longue 0 ms
+- Fluidité /services 390×844 (doigt) : 0 % d'images lentes sur 1354, tâche la plus longue 0 ms
+- Vitesse / : 0.52 s de calcul au chargement (téléphone ralenti).
+- Vitesse /agence : 0.37 s de calcul au chargement (téléphone ralenti).
+- Vitesse /contact : 0.30 s de calcul au chargement (téléphone ralenti).
+- Vitesse /realisations : 0.39 s de calcul au chargement (téléphone ralenti).
+- Vitesse /services : 0.42 s de calcul au chargement (téléphone ralenti).
 
 ## Fichiers
 

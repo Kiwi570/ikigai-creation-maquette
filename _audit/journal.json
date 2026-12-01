@@ -136,7 +136,7 @@
         "offre-a-tiroirs"
       ],
       "audit": {
-        "niveau": "standard + passe des formats + ciblés",
+        "niveau": "complet (validation) : 0 échec, 16 à regarder, Safari non lancé",
         "echecs": 0,
         "passes": [
           "20261201-180808-rapide",
@@ -145,7 +145,8 @@
           "20261201-183718-standard-cible-partiel",
           "20261201-183819-complet-partiel",
           "20261201-184743-rapide",
-          "20261201-185312-standard-cible"
+          "20261201-185312-standard-cible",
+          "20261201-190428-complet"
         ],
         "corrige": [
           "mention IA sur les vignettes du téléphone",
@@ -160,7 +161,7 @@
         "rangee"
       ],
       "grilleDispenses": {},
-      "notes": "v2 d'après le document « Audit complet · maquette Ikigai Création v1 »."
+      "notes": "v2 d'après le document « Audit complet · maquette Ikigai Création v1 ». Validée par l'utilisateur le 1er décembre 2026 ; audit complet sans échec."
     }
   ]
 }

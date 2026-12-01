@@ -1,12 +1,12 @@
 {
- "id": "20261201-185312-standard-cible",
- "date": "2026-12-01T18:59:14.889Z",
- "niveau": "standard",
- "pages": "/",
+ "id": "20261201-190428-complet",
+ "date": "2026-12-01T19:27:03.386Z",
+ "niveau": "complet",
+ "pages": "toutes",
  "etapes": "toutes",
  "version": "2",
  "echecs": 0,
- "aRegarder": 8,
+ "aRegarder": 16,
  "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
