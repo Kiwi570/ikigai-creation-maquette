@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F3EC">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -72,7 +72,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <header data-entete>
   <div class="entete-rangee">
     <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Ikigai Création, accueil">
-      <img src="/assets/images/logo-300.png" alt="" width="300" height="195">
+      <img src="/assets/images/logo-mot-600.png" alt="" width="600" height="212">
     </a>
     <nav data-nav aria-label="Navigation principale">
       <ul><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/agence" data-libelle="L&#39;agence">L&#39;agence</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
@@ -103,7 +103,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/services" class="menu-lien" data-libelle="Services">Services</a></li><li style="--i:2"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:3"><a href="/agence" class="menu-lien" data-libelle="L&#39;agence">L&#39;agence</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
-  <p><a class="bouton" href="tel:+32474236792">Appeler +32 474 23 67 92</a></p>
+  <div class="menu-plus">
+    <p><a href="/contact" class="menu-test" data-libelle="Contact">Faire le test en deux questions</a></p>
+    <p><a class="bouton" href="tel:+32474236792">Appeler +32 474 23 67 92</a></p>
+    <p class="menu-email"><span class="selectionnable">hello@ikigaicreation.com</span></p>
+    <p class="menu-reseaux"><a href="https://www.instagram.com/ikigaicreationstudio" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="https://www.facebook.com/ikigaicreationstudio" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="https://www.linkedin.com/company/73885878" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
+    <span class="menu-cercles" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </div>
 </div>
 <main id="contenu" tabindex="-1" data-sans-effet>
 <section class="ouv ouv-404 ecran" id="debut">
@@ -118,7 +124,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <h1 class="ouv-titre" data-anime="gsap"><span class="l"><span class="li">Ce cercle-là ne mène nulle part.</span></span></h1>
     <p class="ouv-chapo" data-anime="gsap">La page que vous cherchez n&#39;existe pas ou plus. Les quatre autres vous attendent.</p>
     <p class="ouv-actions" data-anime="gsap"><a href="/" class="bouton" data-libelle="Accueil" data-action-principale>Retour à l&#39;accueil</a> <a href="/realisations" class="lien-fleche" data-libelle="Réalisations">Voir les réalisations</a></p>
-    <p class="ouv-info" data-info-cle data-anime="gsap"><span class="point-jaune" aria-hidden="true"></span>+32 474 23 67 92</p>
+    <p class="ouv-info" data-info-cle data-anime="gsap">+32 474 23 67 92</p>
   </div>
 </section>
 </main>

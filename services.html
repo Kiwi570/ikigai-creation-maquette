@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F3EC">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -72,7 +72,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <header data-entete>
   <div class="entete-rangee">
     <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Ikigai Création, accueil">
-      <img src="/assets/images/logo-300.png" alt="" width="300" height="195">
+      <img src="/assets/images/logo-mot-600.png" alt="" width="600" height="212">
     </a>
     <nav data-nav aria-label="Navigation principale">
       <ul><li><a href="/services" data-libelle="Services" aria-current="page">Services</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/agence" data-libelle="L&#39;agence">L&#39;agence</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
@@ -103,7 +103,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/services" class="menu-lien" data-libelle="Services" aria-current="page">Services</a></li><li style="--i:2"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:3"><a href="/agence" class="menu-lien" data-libelle="L&#39;agence">L&#39;agence</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
-  <p><a class="bouton" href="tel:+32474236792">Appeler +32 474 23 67 92</a></p>
+  <div class="menu-plus">
+    <p><a href="/contact" class="menu-test" data-libelle="Contact">Faire le test en deux questions</a></p>
+    <p><a class="bouton" href="tel:+32474236792">Appeler +32 474 23 67 92</a></p>
+    <p class="menu-email"><span class="selectionnable">hello@ikigaicreation.com</span></p>
+    <p class="menu-reseaux"><a href="https://www.instagram.com/ikigaicreationstudio" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="https://www.facebook.com/ikigaicreationstudio" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="https://www.linkedin.com/company/73885878" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
+    <span class="menu-cercles" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </div>
 </div>
 <main id="contenu" tabindex="-1">
 <section class="ouv ouv-services ecran" id="debut">
@@ -112,172 +118,152 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/grok/services-ouverture-1280.webp" srcset="/assets/images/grok/services-ouverture-640.webp 640w, /assets/images/grok/services-ouverture-1280.webp 1280w, /assets/images/grok/services-ouverture-1920.webp 1920w" sizes="100vw" alt="Table de graphiste vue de dessus : papiers, nuancier, règle, crayons et épreuve imprimée de cercles" width="1280" height="853" fetchpriority="high" loading="eager" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-  <div class="badge-dix" data-iris-centre="disque" aria-hidden="true"><strong>10</strong><span>métiers</span></div>
+  <div class="badge-dix badge-venn" data-iris-centre="disque" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
   <div class="ouv-carte">
     <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>Services</p>
     <h1 class="ouv-titre" data-anime="gsap"><span class="l"><span class="li">Dix métiers, une seule interlocutrice.</span></span></h1>
     <p class="ouv-chapo" data-anime="gsap">De la stratégie à l&#39;impression, chaque métier sert le même objectif : une communication claire, cohérente et qui donne des résultats.</p>
-    <nav aria-label="Les dix métiers" data-anime="gsap">
-      <ul class="sommaire-metiers"><li><a href="#offline" data-sans-transition><span>01</span>Identité &amp; print</a></li><li><a href="#online" data-sans-transition><span>02</span>Web &amp; réseaux</a></li><li><a href="#video" data-sans-transition><span>03</span>Vidéo</a></li><li><a href="#organisation" data-sans-transition><span>04</span>Organisation</a></li><li><a href="#strategie" data-sans-transition><span>05</span>Stratégie</a></li><li><a href="#design-3d" data-sans-transition><span>06</span>Design 3D</a></li><li><a href="#mise-en-page" data-sans-transition><span>07</span>Mise en page</a></li><li><a href="#photo" data-sans-transition><span>08</span>Photo</a></li><li><a href="#illustration" data-sans-transition><span>09</span>Illustration</a></li><li><a href="#formations" data-sans-transition><span>10</span>Formations</a></li></ul>
-    </nav>
-    <p class="ouv-actions" data-anime="gsap"><a href="/contact#formulaire" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Parlons de votre projet</a></p>
-    <p class="ouv-info" data-info-cle data-anime="gsap"><span class="point-jaune" aria-hidden="true"></span>Un projet qui touche plusieurs métiers ? C&#39;est justement l&#39;idée.</p>
+    <p class="ouv-actions" data-anime="gsap"><a href="/contact#formulaire" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Parlons de votre projet</a> <a class="lien-fleche" href="#metiers" data-sans-transition>Les dix métiers</a></p>
+    <p class="ouv-info" data-info-cle data-anime="gsap">Un projet qui touche plusieurs métiers ? C&#39;est justement l&#39;idée.</p>
   </div>
 </section>
-<section class="famille" id="offline">
-  <div class="conteneur famille-grille">
-    <figure class="media famille-media" data-fx="zoom" data-fx-force="10" style="--cadrage:41% 42%">
+<section class="ofr" id="metiers" data-effet="offre">
+  <div class="conteneur">
+    <div class="ofr__tete">
+      <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>Les dix métiers</p>
+      <h2 class="titre-section" data-anime="lignes">Ouvrez un tiroir, tout est dedans.</h2>
+      <p class="ofr__intro" data-anime>Chaque métier, ses prestations et un exemple réel. Un projet en touche souvent plusieurs : c&#39;est justement l&#39;idée.</p>
+    </div>
+    <div class="ofr__corps">
+      <ol class="ofr__tiroirs">
+        <li class="ofr__tiroir" id="offline" data-sujet="Communication offline">
+          <h3 class="ofr__titre"><button type="button" class="ofr__poignee" aria-expanded="true"><span class="ofr__num">01</span><span class="ofr__nom">Communication offline</span><span class="ofr__resume">Identité visuelle · Flyers et promotions · Supports de communication</span></button></h3>
+          <div class="ofr__contenu"><div class="ofr__interieur">
+            <figure class="media ofr__image" style="--cadrage:41% 42%">
   <picture>
-    <img src="/assets/images/realisations/benoit-toussaint-papeterie-1600.webp" srcset="/assets/images/realisations/benoit-toussaint-papeterie-640.webp 640w, /assets/images/realisations/benoit-toussaint-papeterie-1024.webp 1024w, /assets/images/realisations/benoit-toussaint-papeterie-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Papeterie de Benoît Toussaint, plomberie et chauffage" width="1600" height="1066" loading="lazy" decoding="async">
+    <img src="/assets/images/realisations/benoit-toussaint-papeterie-1600.webp" srcset="/assets/images/realisations/benoit-toussaint-papeterie-640.webp 640w, /assets/images/realisations/benoit-toussaint-papeterie-1024.webp 1024w, /assets/images/realisations/benoit-toussaint-papeterie-1600.webp 1600w" sizes="(max-width: 959px) 92vw, 40vw" alt="Papeterie de Benoît Toussaint, plomberie et chauffage" width="1600" height="1066" loading="lazy" decoding="async">
   </picture>
 </figure>
-    <div class="famille-texte">
-      <p class="famille-num">01</p>
-      <h2 data-anime="lignes">Communication offline</h2>
-      <p>Le logo, la charte et tout ce qui s&#39;imprime : de la carte de visite à l&#39;habillage d&#39;une vitrine.</p>
-      <ul class="prestations" aria-label="Prestations"><li>Identité visuelle</li><li>Flyers et promotions</li><li>Supports de communication</li><li>Habillage et balisage</li></ul>
-      <p class="famille-exemple">Exemple : Benoît Toussaint, plomberie, identité et papeterie.</p>
-      <p><a href="/contact?service=offline#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
-    </div>
-  </div>
-</section><section class="famille" id="online">
-  <div class="conteneur famille-grille">
-    <figure class="media famille-media" data-fx="zoom" data-fx-force="10" style="--cadrage:35% 39%">
+            <p>Le logo, la charte et tout ce qui s&#39;imprime : de la carte de visite à l&#39;habillage d&#39;une vitrine.</p>
+            <ul class="prestations" aria-label="Prestations"><li>Identité visuelle</li><li>Flyers et promotions</li><li>Supports de communication</li><li>Habillage et balisage</li></ul>
+            <p class="famille-exemple">Exemple : Benoît Toussaint, plomberie, identité et papeterie. <a href="/realisations?voir=benoit-toussaint-papeterie" class="lien-simple" data-libelle="Réalisations">Voir le projet</a></p>
+            <p><a class="bouton ofr__parler" href="/contact?service=offline#formulaire">En parler</a></p>
+          </div></div>
+        </li><li class="ofr__tiroir" id="online" data-sujet="Stratégie online">
+          <h3 class="ofr__titre"><button type="button" class="ofr__poignee" aria-expanded="false"><span class="ofr__num">02</span><span class="ofr__nom">Stratégie online</span><span class="ofr__resume">Site web · Réseaux sociaux · Newsletter et base de données</span></button></h3>
+          <div class="ofr__contenu"><div class="ofr__interieur">
+            <figure class="media ofr__image" style="--cadrage:35% 39%">
   <picture>
-    <img src="/assets/images/realisations/logosphere-site-1600.webp" srcset="/assets/images/realisations/logosphere-site-640.webp 640w, /assets/images/realisations/logosphere-site-1024.webp 1024w, /assets/images/realisations/logosphere-site-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Site web du centre Logosphère sur un ordinateur portable" width="1600" height="900" loading="lazy" decoding="async">
+    <img src="/assets/images/realisations/logosphere-site-1600.webp" srcset="/assets/images/realisations/logosphere-site-640.webp 640w, /assets/images/realisations/logosphere-site-1024.webp 1024w, /assets/images/realisations/logosphere-site-1600.webp 1600w" sizes="(max-width: 959px) 92vw, 40vw" alt="Site web du centre Logosphère sur un ordinateur portable" width="1600" height="900" loading="lazy" decoding="async">
   </picture>
 </figure>
-    <div class="famille-texte">
-      <p class="famille-num">02</p>
-      <h2 data-anime="lignes">Stratégie online</h2>
-      <p>Un site, des réseaux et des campagnes qui parlent avec la même voix que vos supports imprimés.</p>
-      <ul class="prestations" aria-label="Prestations"><li>Site web</li><li>Réseaux sociaux</li><li>Newsletter et base de données</li><li>Google Ads</li></ul>
-      <p class="famille-exemple">Exemple : Logosphère, centre pluridisciplinaire, site web.</p>
-      <p><a href="/contact?service=online#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
-    </div>
-  </div>
-</section><section class="famille" id="video">
-  <div class="conteneur famille-grille">
-    <figure class="media famille-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:58% 41%">
+            <p>Un site, des réseaux et des campagnes qui parlent avec la même voix que vos supports imprimés.</p>
+            <ul class="prestations" aria-label="Prestations"><li>Site web</li><li>Réseaux sociaux</li><li>Newsletter et base de données</li><li>Google Ads</li></ul>
+            <p class="famille-exemple">Exemple : Logosphère, centre pluridisciplinaire, site web. <a href="/realisations?voir=logosphere-site" class="lien-simple" data-libelle="Réalisations">Voir le projet</a></p>
+            <p><a class="bouton ofr__parler" href="/contact?service=online#formulaire">En parler</a></p>
+          </div></div>
+        </li><li class="ofr__tiroir" id="video" data-sujet="Vidéo">
+          <h3 class="ofr__titre"><button type="button" class="ofr__poignee" aria-expanded="false"><span class="ofr__num">03</span><span class="ofr__nom">Vidéo</span><span class="ofr__resume">Spot et capsule · Production · Animation</span></button></h3>
+          <div class="ofr__contenu"><div class="ofr__interieur">
+            <figure class="media ofr__image" data-grok style="--cadrage:58% 41%">
   <picture>
-    <img src="/assets/images/grok/service-video-1168.webp" srcset="/assets/images/grok/service-video-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Petit plateau de tournage : caméra sur stabilisateur et lumières" width="1168" height="730" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/service-video-1168.webp" srcset="/assets/images/grok/service-video-1168.webp 1168w" sizes="(max-width: 959px) 92vw, 40vw" alt="Petit plateau de tournage : caméra sur stabilisateur et lumières" width="1168" height="730" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <div class="famille-texte">
-      <p class="famille-num">03</p>
-      <h2 data-anime="lignes">Vidéo</h2>
-      <p>Des spots et des capsules courtes pour vos réseaux ou vos écrans, du tournage à l&#39;animation.</p>
-      <ul class="prestations" aria-label="Prestations"><li>Spot et capsule</li><li>Production</li><li>Animation</li></ul>
-      <p><a href="/contact?service=video#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
-    </div>
-  </div>
-</section><section class="famille" id="organisation">
-  <div class="conteneur famille-grille">
-    <figure class="media famille-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:57% 60%">
+            <p>Des spots et des capsules courtes pour vos réseaux ou vos écrans, du tournage à l&#39;animation.</p>
+            <ul class="prestations" aria-label="Prestations"><li>Spot et capsule</li><li>Production</li><li>Animation</li></ul>
+            <p><a class="bouton ofr__parler" href="/contact?service=video#formulaire">En parler</a></p>
+          </div></div>
+        </li><li class="ofr__tiroir" id="organisation" data-sujet="Organisation">
+          <h3 class="ofr__titre"><button type="button" class="ofr__poignee" aria-expanded="false"><span class="ofr__num">04</span><span class="ofr__nom">Organisation</span><span class="ofr__resume">Organisation · Planification · Gestion de projet</span></button></h3>
+          <div class="ofr__contenu"><div class="ofr__interieur">
+            <figure class="media ofr__image" data-grok style="--cadrage:57% 60%">
   <picture>
-    <img src="/assets/images/grok/service-organisation-1168.webp" srcset="/assets/images/grok/service-organisation-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Mur de planification avec cartes blanches et notes jaunes" width="1168" height="730" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/service-organisation-1168.webp" srcset="/assets/images/grok/service-organisation-1168.webp 1168w" sizes="(max-width: 959px) 92vw, 40vw" alt="Mur de planification avec cartes blanches et notes jaunes" width="1168" height="730" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <div class="famille-texte">
-      <p class="famille-num">04</p>
-      <h2 data-anime="lignes">Organisation</h2>
-      <p>Un planning clair et tenu, et une seule personne qui coordonne les intervenants.</p>
-      <ul class="prestations" aria-label="Prestations"><li>Organisation</li><li>Planification</li><li>Gestion de projet</li><li>Consultance</li></ul>
-      <p><a href="/contact?service=organisation#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
-    </div>
-  </div>
-</section><section class="famille" id="strategie">
-  <div class="conteneur famille-grille">
-    <div class="famille-visuel" data-visuel><div class="venn venn--petit" data-fx="trace">
+            <p>Un planning clair et tenu, et une seule personne qui coordonne les intervenants.</p>
+            <ul class="prestations" aria-label="Prestations"><li>Organisation</li><li>Planification</li><li>Gestion de projet</li><li>Consultance</li></ul>
+            <p><a class="bouton ofr__parler" href="/contact?service=organisation#formulaire">En parler</a></p>
+          </div></div>
+        </li><li class="ofr__tiroir" id="strategie" data-sujet="Stratégie marketing">
+          <h3 class="ofr__titre"><button type="button" class="ofr__poignee" aria-expanded="false"><span class="ofr__num">05</span><span class="ofr__nom">Stratégie marketing</span><span class="ofr__resume">Stratégie · Positionnement · Création de contenu</span></button></h3>
+          <div class="ofr__contenu"><div class="ofr__interieur">
+            <figure class="ofr__image ofr__image--venn"><div class="venn venn--petit">
   <svg class="venn-svg" viewBox="0 0 600 600" aria-hidden="true" focusable="false">
     <g class="venn-ecart" data-cle="aime"><g class="venn-cercle" data-cle="aime"><g class="venn-flotte" data-cle="aime"><circle class="venn-fond" cx="300" cy="190" r="160"/><circle class="venn-trait" cx="300" cy="190" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="talents"><g class="venn-cercle" data-cle="talents"><g class="venn-flotte" data-cle="talents"><circle class="venn-fond" cx="190" cy="300" r="160"/><circle class="venn-trait" cx="190" cy="300" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="besoin"><g class="venn-cercle" data-cle="besoin"><g class="venn-flotte" data-cle="besoin"><circle class="venn-fond" cx="410" cy="300" r="160"/><circle class="venn-trait" cx="410" cy="300" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="remunere"><g class="venn-cercle" data-cle="remunere"><g class="venn-flotte" data-cle="remunere"><circle class="venn-fond" cx="300" cy="410" r="160"/><circle class="venn-trait" cx="300" cy="410" r="160" pathLength="1"/></g></g></g>
     <path class="venn-centre" d="M256.1 256.1 A160 160 0 0 1 343.9 256.1 A160 160 0 0 1 343.9 343.9 A160 160 0 0 1 256.1 343.9 A160 160 0 0 1 256.1 256.1 Z"/>
     <text class="venn-mot" x="300" y="309" text-anchor="middle">IKIGAI</text>
   </svg>
-</div><p class="visuellement-cache">La méthode Ikigai : vos valeurs, vos produits, les attentes de vos clients et l&#39;image attendue par la cible.</p></div>
-    <div class="famille-texte">
-      <p class="famille-num">05</p>
-      <h2 data-anime="lignes">Stratégie marketing</h2>
-      <p>Avant le logo, le pourquoi : vos objectifs, votre cible et votre positionnement.</p>
-      <ul class="prestations" aria-label="Prestations"><li>Stratégie</li><li>Positionnement</li><li>Création de contenu</li><li>Investissement publicitaire</li></ul>
-      <p><a href="/contact?service=strategie#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
-    </div>
-  </div>
-</section><section class="famille" id="design-3d">
-  <div class="conteneur famille-grille">
-    <figure class="media famille-media" data-fx="zoom" data-fx-force="10" style="--cadrage:53% 45%">
+</div><figcaption class="visuellement-cache">La méthode Ikigai : vos valeurs, vos produits, les attentes de vos clients et l&#39;image attendue par la cible.</figcaption></figure>
+            <p>Avant le logo, le pourquoi : vos objectifs, votre cible et votre positionnement.</p>
+            <ul class="prestations" aria-label="Prestations"><li>Stratégie</li><li>Positionnement</li><li>Création de contenu</li><li>Investissement publicitaire</li></ul>
+            <p><a class="bouton ofr__parler" href="/contact?service=strategie#formulaire">En parler</a></p>
+          </div></div>
+        </li><li class="ofr__tiroir" id="design-3d" data-sujet="Design 3D">
+          <h3 class="ofr__titre"><button type="button" class="ofr__poignee" aria-expanded="false"><span class="ofr__num">06</span><span class="ofr__nom">Design 3D</span><span class="ofr__resume">Concept · Plan · Aménagements</span></button></h3>
+          <div class="ofr__contenu"><div class="ofr__interieur">
+            <figure class="media ofr__image" style="--cadrage:53% 45%">
   <picture>
-    <img src="/assets/images/realisations/medi-market-3d-1600.webp" srcset="/assets/images/realisations/medi-market-3d-640.webp 640w, /assets/images/realisations/medi-market-3d-1024.webp 1024w, /assets/images/realisations/medi-market-3d-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Aménagement 3D d&#39;une parapharmacie Medi-Market" width="1600" height="800" loading="lazy" decoding="async">
+    <img src="/assets/images/realisations/medi-market-3d-1600.webp" srcset="/assets/images/realisations/medi-market-3d-640.webp 640w, /assets/images/realisations/medi-market-3d-1024.webp 1024w, /assets/images/realisations/medi-market-3d-1600.webp 1600w" sizes="(max-width: 959px) 92vw, 40vw" alt="Aménagement 3D d&#39;une parapharmacie Medi-Market" width="1600" height="800" loading="lazy" decoding="async">
   </picture>
 </figure>
-    <div class="famille-texte">
-      <p class="famille-num">06</p>
-      <h2 data-anime="lignes">Design 3D</h2>
-      <p>Voir un magasin, un stand ou un aménagement avant de le construire, du concept au plan.</p>
-      <ul class="prestations" aria-label="Prestations"><li>Concept</li><li>Plan</li><li>Aménagements</li></ul>
-      <p class="famille-exemple">Exemple : Medi-Market, parapharmacie, aménagement 3d.</p>
-      <p><a href="/contact?service=design-3d#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
-    </div>
-  </div>
-</section><section class="famille" id="mise-en-page">
-  <div class="conteneur famille-grille">
-    <figure class="media famille-media" data-fx="zoom" data-fx-force="10" style="--cadrage:51% 52%">
+            <p>Voir un magasin, un stand ou un aménagement avant de le construire, du concept au plan.</p>
+            <ul class="prestations" aria-label="Prestations"><li>Concept</li><li>Plan</li><li>Aménagements</li></ul>
+            <p class="famille-exemple">Exemple : Medi-Market, parapharmacie, aménagement 3D. <a href="/realisations?voir=medi-market-3d" class="lien-simple" data-libelle="Réalisations">Voir le projet</a></p>
+            <p><a class="bouton ofr__parler" href="/contact?service=design-3d#formulaire">En parler</a></p>
+          </div></div>
+        </li><li class="ofr__tiroir" id="mise-en-page" data-sujet="Mise en page et déclinaison">
+          <h3 class="ofr__titre"><button type="button" class="ofr__poignee" aria-expanded="false"><span class="ofr__num">07</span><span class="ofr__nom">Mise en page et déclinaison</span><span class="ofr__resume">Magazine · Article · Supports de communication</span></button></h3>
+          <div class="ofr__contenu"><div class="ofr__interieur">
+            <figure class="media ofr__image" style="--cadrage:51% 52%">
   <picture>
-    <img src="/assets/images/realisations/os-a-moelle-programme-1600.webp" srcset="/assets/images/realisations/os-a-moelle-programme-640.webp 640w, /assets/images/realisations/os-a-moelle-programme-1024.webp 1024w, /assets/images/realisations/os-a-moelle-programme-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Programme de saison du cabaret L&#39;Os à moelle" width="1600" height="1066" loading="lazy" decoding="async">
+    <img src="/assets/images/realisations/os-a-moelle-programme-1600.webp" srcset="/assets/images/realisations/os-a-moelle-programme-640.webp 640w, /assets/images/realisations/os-a-moelle-programme-1024.webp 1024w, /assets/images/realisations/os-a-moelle-programme-1600.webp 1600w" sizes="(max-width: 959px) 92vw, 40vw" alt="Programme de saison du cabaret L&#39;Os à moelle" width="1600" height="1066" loading="lazy" decoding="async">
   </picture>
 </figure>
-    <div class="famille-texte">
-      <p class="famille-num">07</p>
-      <h2 data-anime="lignes">Mise en page et déclinaison</h2>
-      <p>Magazines, programmes et brochures, et toutes leurs déclinaisons sur chaque format.</p>
-      <ul class="prestations" aria-label="Prestations"><li>Magazine</li><li>Article</li><li>Supports de communication</li><li>Nombreuses déclinaisons</li></ul>
-      <p class="famille-exemple">Exemple : L&#39;Os à moelle, cabaret, programme de saison.</p>
-      <p><a href="/contact?service=mise-en-page#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
-    </div>
-  </div>
-</section><section class="famille" id="photo">
-  <div class="conteneur famille-grille">
-    <figure class="media famille-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 46%">
+            <p>Magazines, programmes et brochures, et toutes leurs déclinaisons sur chaque format.</p>
+            <ul class="prestations" aria-label="Prestations"><li>Magazine</li><li>Article</li><li>Supports de communication</li><li>Nombreuses déclinaisons</li></ul>
+            <p class="famille-exemple">Exemple : L&#39;Os à moelle, cabaret, programme de saison. <a href="/realisations?voir=os-a-moelle-programme" class="lien-simple" data-libelle="Réalisations">Voir le projet</a></p>
+            <p><a class="bouton ofr__parler" href="/contact?service=mise-en-page#formulaire">En parler</a></p>
+          </div></div>
+        </li><li class="ofr__tiroir" id="photo" data-sujet="Photo et montage">
+          <h3 class="ofr__titre"><button type="button" class="ofr__poignee" aria-expanded="false"><span class="ofr__num">08</span><span class="ofr__nom">Photo et montage</span><span class="ofr__resume">Shooting photo · Retouche · Montage</span></button></h3>
+          <div class="ofr__contenu"><div class="ofr__interieur">
+            <figure class="media ofr__image" data-grok style="--cadrage:50% 46%">
   <picture>
-    <img src="/assets/images/grok/service-photo-1168.webp" srcset="/assets/images/grok/service-photo-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Prise de vue d&#39;un pot en verre sur fond papier" width="1168" height="730" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/service-photo-1168.webp" srcset="/assets/images/grok/service-photo-1168.webp 1168w" sizes="(max-width: 959px) 92vw, 40vw" alt="Prise de vue d&#39;un pot en verre sur fond papier" width="1168" height="730" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <div class="famille-texte">
-      <p class="famille-num">08</p>
-      <h2 data-anime="lignes">Photo et montage</h2>
-      <p>Shooting, retouche et montage, jusqu&#39;à l&#39;impression en grand format.</p>
-      <ul class="prestations" aria-label="Prestations"><li>Shooting photo</li><li>Retouche</li><li>Montage</li><li>Impression grand format</li></ul>
-      <p><a href="/contact?service=photo#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
-    </div>
-  </div>
-</section><section class="famille" id="illustration">
-  <div class="conteneur famille-grille">
-    <figure class="media famille-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 45%">
+            <p>Shooting, retouche et montage, jusqu&#39;à l&#39;impression en grand format.</p>
+            <ul class="prestations" aria-label="Prestations"><li>Shooting photo</li><li>Retouche</li><li>Montage</li><li>Impression grand format</li></ul>
+            <p><a class="bouton ofr__parler" href="/contact?service=photo#formulaire">En parler</a></p>
+          </div></div>
+        </li><li class="ofr__tiroir" id="illustration" data-sujet="Illustration">
+          <h3 class="ofr__titre"><button type="button" class="ofr__poignee" aria-expanded="false"><span class="ofr__num">09</span><span class="ofr__nom">Illustration</span><span class="ofr__resume">Croquis de présentation · Illustration pour livre ou autres supports</span></button></h3>
+          <div class="ofr__contenu"><div class="ofr__interieur">
+            <figure class="media ofr__image" data-grok style="--cadrage:50% 45%">
   <picture>
-    <img src="/assets/images/grok/service-illustration-1168.webp" srcset="/assets/images/grok/service-illustration-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Dessins à l&#39;encre de feuilles et de maisons sur un bureau" width="1168" height="730" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/service-illustration-1168.webp" srcset="/assets/images/grok/service-illustration-1168.webp 1168w" sizes="(max-width: 959px) 92vw, 40vw" alt="Dessins à l&#39;encre de feuilles et de maisons sur un bureau" width="1168" height="730" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <div class="famille-texte">
-      <p class="famille-num">09</p>
-      <h2 data-anime="lignes">Illustration</h2>
-      <p>Des croquis pour présenter une idée, des illustrations pour un livre ou un autre support.</p>
-      <ul class="prestations" aria-label="Prestations"><li>Croquis de présentation</li><li>Illustration pour livre ou autres supports</li></ul>
-      <p><a href="/contact?service=illustration#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
-    </div>
-  </div>
-</section><section class="famille" id="formations">
-  <div class="conteneur famille-grille">
-    <figure class="media famille-media" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:47% 55%">
+            <p>Des croquis pour présenter une idée, des illustrations pour un livre ou un autre support.</p>
+            <ul class="prestations" aria-label="Prestations"><li>Croquis de présentation</li><li>Illustration pour livre ou autres supports</li></ul>
+            <p><a class="bouton ofr__parler" href="/contact?service=illustration#formulaire">En parler</a></p>
+          </div></div>
+        </li><li class="ofr__tiroir" id="formations" data-sujet="Formations">
+          <h3 class="ofr__titre"><button type="button" class="ofr__poignee" aria-expanded="false"><span class="ofr__num">10</span><span class="ofr__nom">Formations</span><span class="ofr__resume">Illustrator, InDesign et Photoshop : les bases · Organisation · Gestion de projet</span></button></h3>
+          <div class="ofr__contenu"><div class="ofr__interieur">
+            <figure class="media ofr__image" data-grok style="--cadrage:47% 55%">
   <picture>
-    <img src="/assets/images/grok/service-formation-1168.webp" srcset="/assets/images/grok/service-formation-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Table préparée pour une formation, carnets et notes jaunes" width="1168" height="730" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/service-formation-1168.webp" srcset="/assets/images/grok/service-formation-1168.webp 1168w" sizes="(max-width: 959px) 92vw, 40vw" alt="Table préparée pour une formation, carnets et notes jaunes" width="1168" height="730" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <div class="famille-texte">
-      <p class="famille-num">10</p>
-      <h2 data-anime="lignes">Formations</h2>
-      <p>Apprendre les bases des outils graphiques, ou s&#39;organiser en mode projet.</p>
-      <ul class="prestations" aria-label="Prestations"><li>Illustrator, InDesign et Photoshop : les bases</li><li>Organisation</li><li>Gestion de projet</li></ul>
-      <p><a href="/contact?service=formations#formulaire" class="lien-fleche" data-libelle="Contact">En parler</a></p>
+            <p>Apprendre les bases des outils graphiques, ou s&#39;organiser en mode projet.</p>
+            <ul class="prestations" aria-label="Prestations"><li>Illustrator, InDesign et Photoshop : les bases</li><li>Organisation</li><li>Gestion de projet</li></ul>
+            <p><a class="bouton ofr__parler" href="/contact?service=formations#formulaire">En parler</a></p>
+          </div></div>
+        </li>
+      </ol>
     </div>
   </div>
 </section>

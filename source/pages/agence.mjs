@@ -1,20 +1,27 @@
-/* L'agence : portrait de Lola dans un grand cercle, la méthode Ikigai (toucher un cercle l'explique ; toutes les
-   explications restent lisibles dans la liste), « Quoi ? Comment ? Pourquoi ? », l'atelier, les trois valeurs. */
+/* L'agence : portrait de Lola dans un grand cercle, la méthode Ikigai (toucher un cercle l'explique et le remplit
+   d'une réalisation ; toutes les explications restent lisibles dans la liste), « Quoi ? Comment ? Pourquoi ? »,
+   l'atelier, les trois valeurs en mots géants. */
 import { html } from '../../outils/gabarit.mjs';
-import { img, venn, troisCercles, surtitre } from '../gabarits/composants.mjs';
+import { img, venn, troisCercles, surtitre, minuscule } from '../gabarits/composants.mjs';
 
 export const page = { cle: 'agence', fichier: 'agence', imagePartage: 'lola-800.webp' };
 
 const CLES = ['aime', 'talents', 'besoin', 'remunere'];
+/* Une réalisation pour illustrer chaque cercle (elle remplit le cercle touché). */
+const EXEMPLES = { aime: 'eugene-emballages', talents: 'medi-market-3d', besoin: 'benoit-toussaint-papeterie', remunere: 'eventimmo-affiche' };
 
-export default (c) => html`
+export default (c) => {
+  const R = Object.fromEntries(c.donnees.realisations.map((r) => [r.id, r]));
+  const fichier = (nom) => { const e = c.donnees.images[nom]; return e ? '/assets/images/' + (e.fichiers.find((f) => /-640\.webp$/.test(f)) || e.fichiers[0]) : ''; };
+  const photos = Object.fromEntries(CLES.map((k) => [k, fichier('realisations/' + EXEMPLES[k])]));
+  return html`
 <section class="ouv ouv-agence ecran" id="debut">
   <div class="ouv-texte">
     ${surtitre(c.t('agence.ouverture.surtitre'))}
     <h1 class="ouv-titre" data-anime="gsap"><span class="l"><span class="li">${c.t('agence.ouverture.titre')}</span></span></h1>
     <p class="ouv-chapo" data-anime="gsap">${c.t('agence.ouverture.texte')}</p>
     <p class="ouv-actions" data-anime="gsap">${c.lien('contact', { ancre: 'formulaire', classe: 'bouton', texte: c.t('agence.ouverture.action'), attrs: 'data-action-principale data-survol="magnetique"' })}</p>
-    <p class="ouv-info" data-info-cle data-anime="gsap"><span class="point-jaune" aria-hidden="true"></span>${c.t('agence.ouverture.info')}</p>
+    <p class="ouv-info" data-info-cle data-anime="gsap">${c.t('agence.ouverture.info')}</p>
   </div>
   <div class="agence-portrait">
     ${img(c, 'lola', { alt: c.s('agence.ouverture.alt'), sizes: '(max-width: 760px) 68vw, 36vw', priorite: true, attrs: 'data-iris-centre="disque" data-fx="zoom" data-fx-force="8"' })}
@@ -24,7 +31,10 @@ export default (c) => html`
 
 <section class="methode-ikigai" id="methode">
   <div class="conteneur mi-grille">
-    ${venn(c, { classe: 'venn--agence', boutons: true, attrs: 'data-fx="trace"' })}
+    <div class="mi-schema">
+      ${venn(c, { classe: 'venn--agence', boutons: true, photos, attrs: 'data-fx="trace"' })}
+      <p class="mi-legende" aria-live="polite" data-legende-cercle data-vide="${c.s('agence.methode.legendeVide')}" data-legendes="${JSON.stringify(Object.fromEntries(CLES.map((k) => [k, c.s('agence.methode.legende', { client: R[EXEMPLES[k]].client, type: minuscule(R[EXEMPLES[k]].type) })])))}">${c.t('agence.methode.legendeVide')}</p>
+    </div>
     <div>
       ${surtitre(c.t('agence.methode.surtitre'))}
       <h2 class="titre-section" data-anime="lignes">${c.t('agence.methode.titre')}</h2>
@@ -64,10 +74,10 @@ export default (c) => html`
   <div class="conteneur">
     ${surtitre(c.t('agence.valeurs.surtitre'))}
     <h2 class="titre-section" data-anime="lignes">${c.t('agence.valeurs.titre')}</h2>
-    <ol class="valeurs-grille" data-effet="trois-cercles" data-visuel>
-      ${[1, 2, 3].map((n) => html`<li class="valeur">
+    <ol class="valeurs-mots" data-effet="trois-cercles" data-visuel>
+      ${[1, 2, 3].map((n) => html`<li class="valeur valeur-${n}">
         <span class="etape-cercle ec-${n}" aria-hidden="true"><i class="ec-plein"></i>${n === 3 ? html`<i class="ec-anneau"></i>` : ''}</span>
-        <h3>${c.t('agence.valeurs.v' + n)}</h3>
+        <h3 class="valeur-mot">${c.t('agence.valeurs.v' + n)}</h3>
         <p>${c.t('agence.valeurs.v' + n + 'Texte')}</p>
       </li>`)}
     </ol>
@@ -88,3 +98,4 @@ export default (c) => html`
   </div>
 </section>
 `;
+};

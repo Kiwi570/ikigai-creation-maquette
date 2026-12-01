@@ -27,7 +27,8 @@
     "suivre": "Suivre Ikigai",
     "nouvelOnglet": "(nouvel onglet)",
     "pied": "Communication visuelle et stratégie marketing, à Bruxelles. Clarté, cohérence et résultats.",
-    "contact": "Contact"
+    "contact": "Contact",
+    "menuTest": "Faire le test en deux questions"
   },
   "pages": {
     "accueil": {
@@ -79,14 +80,15 @@
       "titreA": "Trouvons",
       "titreMot": "l'ikigai",
       "titreB": "de votre marque.",
-      "texte": "Graphisme, vidéo, digital, design 3D et stratégie : de l'idée à l'impression, tout se rejoint au même endroit, avec une seule interlocutrice.",
+      "texte": "Graphisme, vidéo, digital, design 3D et stratégie : de l'idée à l'impression, tout se rejoint au même endroit.",
       "action": "Parlons de votre projet",
       "secondaire": "Voir les réalisations",
-      "info": "Réponse rapide, planning respecté.",
+      "info": "Lola Goossens, votre seule interlocutrice. Réponse rapide, planning respecté.",
       "schemaTitre": "La méthode Ikigai, en quatre cercles",
       "aide": "Attrapez un cercle",
       "aideTactile": "Faites glisser un cercle",
-      "sansQuatre": "Sans les quatre, pas d'ikigai."
+      "sansQuatre": "Sans les quatre, pas d'ikigai.",
+      "photos": "Dans les cercles : quatre réalisations d'Ikigai Création."
     },
     "methodeCercles": {
       "aime": "Ce que l'on aime faire",
@@ -100,16 +102,18 @@
       "centre": "Ikigai"
     },
     "metiers": {
-      "titre": "Dix métiers sous un même toit",
-      "rangee1": "Identité visuelle · Mise en page · Illustration · Photo · Vidéo ·",
-      "rangee2": "Digital · Réseaux sociaux · Design 3D · Stratégie · Formations ·"
+      "titre": "Quelques marques accompagnées par Ikigai Création",
+      "rangee1": "Eugène · Benoît Toussaint · L'Os à moelle · Acelis · Medi-Market · Eventimmo ·",
+      "rangee2": "AS Services · Lion Care · Logosphère · Salon Ambroisine · B-Jardin · La Brasserie @Home ·"
     },
     "realisations": {
       "surtitre": "Réalisations",
       "titre": "De belles créations, tout de suite comprises.",
       "texte": "Une papeterie pour un plombier, une étiquette pour un chocolatier, le programme d'un cabaret : chaque projet part de ce que la marque veut dire.",
       "tout": "Toutes les réalisations",
-      "region": "Réalisations choisies, défilement horizontal"
+      "region": "Réalisations choisies",
+      "prec": "Réalisation précédente",
+      "suiv": "Réalisation suivante"
     },
     "plein": {
       "mot1": "De belles",
@@ -121,7 +125,8 @@
       "surtitre": "Services",
       "titre": "Un seul interlocuteur, de la stratégie à l'impression.",
       "texte": "Pas besoin de jongler entre un graphiste, un vidéaste et un imprimeur : Ikigai réunit ces métiers et coordonne le projet.",
-      "tout": "Tous les services"
+      "tout": "Tous les services",
+      "vignette": "Voir"
     },
     "methode": {
       "surtitre": "Comment ça se passe",
@@ -133,14 +138,17 @@
       "e3Titre": "Nous agissons vite",
       "e3Texte": "La réponse arrive rapidement et le planning est respecté.",
       "fin": "Et ensuite, « y'aura plus qu'à ».",
-      "lien": "La méthode en détail"
+      "lien": "La méthode en détail",
+      "e4Titre": "Et ensuite, « y'aura plus qu'à ».",
+      "e4Texte": "Vos supports sont prêts, imprimés ou en ligne : il ne reste qu'à les utiliser."
     },
     "test": {
       "surtitre": "Le test",
       "titre": "<span class=\"insecable\">Devrais-je</span> travailler avec Ikigai ?",
-      "texte": "Deux questions, une réponse franche. Commencez ici, la suite vous attend sur la page Contact.",
+      "texte": "Deux questions, une réponse franche. Si le résultat vous parle, votre message est déjà préparé.",
       "question": "Vous êtes :",
-      "suite": "Choisissez, la suite arrive sur la page Contact."
+      "suite": "Choisissez, la suite arrive sur la page Contact.",
+      "rien": "Voir d'abord les réalisations"
     },
     "lola": {
       "surtitre": "Derrière Ikigai",
@@ -165,7 +173,8 @@
       "texte": "De la stratégie à l'impression, chaque métier sert le même objectif : une communication claire, cohérente et qui donne des résultats.",
       "action": "Parlons de votre projet",
       "info": "Un projet qui touche plusieurs métiers ? C'est justement l'idée.",
-      "sommaire": "Les dix métiers"
+      "sommaire": "Les dix métiers",
+      "voir": "Les dix métiers"
     },
     "prestations": "Prestations",
     "exemple": "Exemple",
@@ -181,6 +190,11 @@
       "texte": "C'est justement l'idée : un seul interlocuteur, un seul planning, une seule image.",
       "action": "Parlons de votre projet",
       "realisations": "Voir les réalisations"
+    },
+    "metiers": {
+      "surtitre": "Les dix métiers",
+      "titre": "Ouvrez un tiroir, tout est dedans.",
+      "texte": "Chaque métier, ses prestations et un exemple réel. Un projet en touche souvent plusieurs : c'est justement l'idée."
     }
   },
   "realisations": {
@@ -189,7 +203,7 @@
       "titre": "Des pierres qui s'assemblent.",
       "texte": "Logos, papeteries, programmes, sites et aménagements : quelques projets menés pour des commerces, des cabinets et des lieux de culture.",
       "action": "Parlons de votre projet",
-      "info": "{n} projets à parcourir, à filtrer par métier."
+      "info": "{n} projets : les quinze plus parlants d'abord, filtrables par métier."
     },
     "filtres": "Filtrer les réalisations",
     "tous": "Tout",
@@ -212,7 +226,10 @@
       "texte": "Logo, flyer, site ou vitrine : parlons-en, le planning suivra.",
       "action": "Parlons de votre projet",
       "services": "Voir les services"
-    }
+    },
+    "plus": "Voir les {n} autres projets",
+    "moins": "Revenir aux quinze premiers",
+    "pareil": "Un projet comme celui-ci ?"
   },
   "agence": {
     "ouverture": {
@@ -226,12 +243,14 @@
     "methode": {
       "surtitre": "La méthode Ikigai",
       "titre": "Votre marque est au centre des quatre cercles.",
-      "texte": "Ikigai, en japonais, c'est la raison d'être. Appliqué à une marque, il se trouve là où se croisent quatre questions. Touchez un cercle pour le lire.",
+      "texte": "Ikigai, en japonais, c'est la raison d'être. Appliqué à une marque, il se trouve là où se croisent quatre questions. Touchez un cercle : il se remplit d'une réalisation.",
       "aimeTexte": "Ce que vous aimez faire dit vos valeurs : c'est ce qui vous distingue.",
       "talentsTexte": "Vos talents deviennent vos produits et vos services.",
       "besoinTexte": "Ce dont le monde a besoin, ce sont les attentes réelles de vos clients.",
       "remunereTexte": "On en est rémunéré quand l'image correspond à celle qu'attend votre cible.",
-      "centreTexte": "Au centre, l'ikigai : une communication claire, qui vous ressemble et qui vend."
+      "centreTexte": "Au centre, l'ikigai : une communication claire, qui vous ressemble et qui vend.",
+      "legende": "Dans le cercle : {client}, {type}.",
+      "legendeVide": "Touchez un cercle pour le remplir."
     },
     "questions": {
       "surtitre": "Avant le logo",
@@ -243,7 +262,7 @@
     },
     "valeurs": {
       "surtitre": "Ce qui guide chaque projet",
-      "titre": "Trois mots, trois cercles.",
+      "titre": "Trois mots guident chaque projet.",
       "v1": "Clarté",
       "v1Texte": "Un message que l'on comprend tout de suite.",
       "v2": "Cohérence",
@@ -282,12 +301,13 @@
       "rien": "Ne rien faire, retour à l'accueil",
       "merci": "Merci d'avoir suivi les étapes.",
       "anneau": "Compatibilité",
-      "curieux": "Curieux"
+      "curieux": "Curieux",
+      "resultat": "Résultat"
     },
     "formulaire": {
       "surtitre": "Votre message",
       "titre": "Racontez votre projet.",
-      "texte": "Tous les champs marqués d'un astérisque sont à remplir.",
+      "texte": "Trois champs suffisent ; le reste est facultatif, et déjà rempli si vous avez fait le test.",
       "nom": "Nom et prénom *",
       "societe": "Société ou association",
       "email": "E-mail *",
@@ -301,7 +321,10 @@
       "rgpdLien": "Politique de confidentialité : à compléter.",
       "newsletter": "Je veux recevoir la newsletter : conseils en communication, outils pratiques et nouvelles de l'agence.",
       "envoyer": "Envoyer",
-      "simule": "Demande simulée : rien n'a été envoyé. Sur le site final, elle arrivera chez Ikigai Création."
+      "simule": "Demande simulée : rien n'a été envoyé. Sur le site final, elle arrivera chez Ikigai Création.",
+      "direct": "Ou écrivez directement à",
+      "preciser": "Préciser ma demande (facultatif)",
+      "tampon": "bien reçu"
     },
     "coordonnees": {
       "surtitre": "Coordonnées",

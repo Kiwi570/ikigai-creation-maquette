@@ -8,14 +8,14 @@ Adresse prévue : https://ikigai-creation-maquette.vercel.app
 
 | Page | Ouverture | Contenu |
 |---|---|---|
-| Accueil | Les quatre cercles de la méthode (on en attrape un, il revient) | Dix métiers, réalisations choisies, Eugène en plein écran, index des services, méthode, le test, Lola et Saint-Exupéry, appel final |
-| Services | Table de graphiste en plein cadre, carte-sommaire des dix métiers | Les dix familles et leurs prestations, « En parler » prérempli |
-| Réalisations | Sept projets qui s'assemblent en mosaïque | 27 réalisations filtrables (identité, print, web, 3D, réseaux), visionneuse, une adresse par projet (`?voir=id`) |
-| L'agence | Portrait de Lola dans un grand cercle | Méthode Ikigai (toucher un cercle l'explique), quoi, comment, pourquoi, atelier, valeurs |
-| Contact | Le test « Devrais-je travailler avec Ikigai ? » | Formulaire simulé rempli par le test, coordonnées, plan schématique, réseaux |
+| Accueil | Les quatre cercles de la méthode, remplis de quatre vraies réalisations (on en attrape un, sa photo et son étiquette le suivent, il revient) ; Lola en une ligne | Marques accompagnées, six réalisations choisies (défilement et flèches), le test complet jouable sur place, Eugène en plein écran, les dix métiers sur deux colonnes, méthode en quatre temps, Lola et Saint-Exupéry, appel final |
+| Services | Table de graphiste en plein cadre, signe des quatre cercles | Les dix métiers en tiroirs (un ouvert à la fois, image collante sur ordinateur), exemple réel, « En parler » qui choisit le métier dans le formulaire |
+| Réalisations | Sept projets qui s'assemblent en mosaïque | Planches (l'image posée sur un carton), quinze projets d'abord dont trois en vedette, les douze autres sur demande, filtres, visionneuse avec le métier et « Un projet comme celui-ci ? », une adresse par projet (`?voir=id`) |
+| L'agence | Portrait de Lola dans un grand cercle | Méthode Ikigai (toucher un cercle l'explique et le remplit d'une réalisation), quoi, comment, pourquoi, atelier, valeurs en mots géants |
+| Contact | Le test « Devrais-je travailler avec Ikigai ? » | Formulaire court (nom, e-mail, message ; le reste replié, prérempli par le test ou par Services), tampon IKIGAI à l'envoi, coordonnées et bouton Itinéraire, réseaux |
 | 404 | Disque jaune perdu sur une feuille | Retour à l'accueil |
 
-Pages du site actuel non reprises en v1 (disponibles en v2) : page « Le test » à part, Actualités (6 articles de 2020 et 2021), mentions légales, politique de confidentialité, conditions générales de vente.
+Pages du site actuel non reprises (disponibles dans une prochaine version) : page « Le test » à part, Actualités (6 articles de 2020 et 2021), mentions légales, politique de confidentialité, conditions générales de vente.
 
 ## À fournir par Ikigai Création (à compléter)
 
@@ -34,6 +34,9 @@ Pages du site actuel non reprises en v1 (disponibles en v2) : page « Le test »
 - Témoignages et logos clients : aucun sur le site actuel, aucun affiché. Une recommandation de Profirst (2011) existe sur lolagoossens.com : à confirmer si Ikigai veut l'utiliser.
 - Légendes des réalisations : le site actuel n'en a pas. Elles reprennent le nom lisible sur chaque création et le type de travail (Accueil, Réalisations, Services) : **liste à confirmer** (AS Services, Benoît Toussaint, Acelis, Lion Care, MC, Eventimmo, L'Os à moelle, La Brasserie @Home, B-Jardin, Salon Ambroisine, Eugène, Logosphère, Team Out, God Save the 90's, Medi-Market, et les sites sans nom lisible : café, développeur immobilier, repas à l'école, services à domicile, gestion de véhicules, danseuse ; montre en 3D).
 - Le test : les libellés de la deuxième question ne sont pas lisibles sur le site actuel (images). Ils sont formulés d'après l'offre (projet précis, idée à structurer, rien de précis, juste curieux). Les textes de résultat (100, 96, 90, 82, 78, 20 % et « curieux ») sont ceux du site actuel ; la correspondance entre les choix et les résultats est à valider.
+- Ruban de l'accueil : les noms des marques sont ceux lus sur les réalisations (même liste à confirmer que les légendes).
+- Cercles de l'accueil et de L'agence : les réalisations qui les remplissent illustrent la méthode ; elles ne disent pas que ces projets ont suivi tel cercle.
+- Méthode en quatre temps : le quatrième (« y'aura plus qu'à ») reprend la formule du site actuel ; sa phrase d'explication est à valider.
 - Photos de l'atelier : aucune. Les ambiances viennent des illustrations générées, jamais présentées comme le vrai bureau.
 
 ### Incohérences relevées sur le site actuel
@@ -43,6 +46,14 @@ Pages du site actuel non reprises en v1 (disponibles en v2) : page « Le test »
 - Deux adresses e-mail (hello@ikigaicreation.com et info@lolagoossens.com).
 - Lien LinkedIn de la page Contact vers une adresse d'administration.
 - Blog arrêté en décembre 2021.
+
+### Pour aller plus loin (à fournir, rien n'a été inventé)
+
+- Deux ou trois témoignages de clients, avec leur accord.
+- Des photos de Lola au travail (une seule photo pour l'instant).
+- Délais habituels ou fourchettes de prix, si Ikigai veut les montrer.
+- Les trois projets dont Ikigai est la plus fière, avec deux phrases sur chacun (contexte, résultat).
+- Un avant / après d'une identité refaite.
 
 ## À la mise en ligne définitive
 

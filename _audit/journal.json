@@ -98,6 +98,69 @@
       "effetsRetires": [],
       "grilleDispenses": {},
       "notes": "Voile propre « quatre » (quatre disques depuis les coins) ajouté au socle (voile.js, gouttiere.js, generer.mjs, commun.mjs)."
+    },
+    {
+      "version": 2,
+      "skill": "v11.1.1",
+      "perimetre": [
+        "accueil",
+        "services",
+        "realisations",
+        "agence",
+        "contact",
+        "404"
+      ],
+      "etapes": [
+        {
+          "etape": "v2 : corrections de l'audit complet (accueil, services en tiroirs, réalisations, agence, contact)",
+          "budget": 60,
+          "debut": "2026-12-01T18:53:44+01:00",
+          "fin": "2026-12-01T19:17:48+01:00"
+        },
+        {
+          "etape": "audit, regard neuf et corrections",
+          "budget": 25,
+          "debut": "2026-12-01T19:17:48+01:00",
+          "fin": "2026-12-01T20:02:22+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-01T20:02:22+01:00",
+          "fin": "2026-12-01T20:02:22+01:00"
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 1,
+      "modules": [
+        "offre-a-tiroirs"
+      ],
+      "audit": {
+        "niveau": "standard + passe des formats + ciblés",
+        "echecs": 0,
+        "passes": [
+          "20261201-180808-rapide",
+          "20261201-181436-rapide-partiel",
+          "20261201-181756-standard",
+          "20261201-183718-standard-cible-partiel",
+          "20261201-183819-complet-partiel",
+          "20261201-184743-rapide",
+          "20261201-185312-standard-cible"
+        ],
+        "corrige": [
+          "mention IA sur les vignettes du téléphone",
+          "liens profonds sous l'en-tête (tiroirs, test)",
+          "textes qui se chevauchent sur L'agence",
+          "surtitre et mention IA sous 13 px",
+          "rien ne bougeait seul sur le premier écran"
+        ]
+      },
+      "effetsRetires": [
+        "anneau-test",
+        "rangee"
+      ],
+      "grilleDispenses": {},
+      "notes": "v2 d'après le document « Audit complet · maquette Ikigai Création v1 »."
     }
   ]
 }

@@ -13,7 +13,7 @@ export default (c) => html`
     <h1 class="ouv-titre" data-anime="gsap"><span class="l"><span class="li">${c.t('erreur.titre')}</span></span></h1>
     <p class="ouv-chapo" data-anime="gsap">${c.t('erreur.texte')}</p>
     <p class="ouv-actions" data-anime="gsap">${c.lien('accueil', { classe: 'bouton', texte: c.t('erreur.accueil'), attrs: 'data-action-principale' })} ${c.lien('realisations', { classe: 'lien-fleche', texte: c.t('erreur.realisations') })}</p>
-    <p class="ouv-info" data-info-cle data-anime="gsap"><span class="point-jaune" aria-hidden="true"></span>${c.site.contact.telephone}</p>
+    <p class="ouv-info" data-info-cle data-anime="gsap">${c.site.contact.telephone}</p>
   </div>
 </section>
 `;

@@ -1,27 +1,43 @@
 # Rapport d’audit
 
-Projet : `ikigai-creation-maquette` · 01/12/2026 18:05:04 · 1 min · 1 page(s) · audit standard ciblé sur /realisations (étapes : parcours)
+Projet : `ikigai-creation-maquette` · 01/12/2026 19:59:14 · 6 min · 1 page(s) · audit standard ciblé sur /
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261201-170353-standard-cible-partiel` · version ?v=1
+- Passe : `20261201-185312-standard-cible` · version ?v=2
 - Échecs : **0**
-- À regarder : **1**
-- Non lancé : **0**
-- Contrôles passés : intro accélérable et passable (7), menu (1), clavier (1), liens et boutons (1), liens profonds (2), liens vers la page en cours (1), changements de hauteur (1)
+- À regarder : **8**
+- Non lancé : **1**
+- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), grille wouahou (5), mesures (11), balayage (1), films d’ouverture (2), films de transition (2), bords de l’écran (2), intro accélérable et passable (7), menu (1), clavier (1), liens et boutons (1), liens profonds (16), liens vers la page en cours (1), changements de hauteur (1), tient dans l’écran (5), fluidité (2), défilement selon l’appareil (5), mouvement (2), effets du plan (6), souris immobile (1), vitesse (1), captures (1)
 
-## Passes de cette version (?v=1)
+## Grille wouahou
+
+| Point | État | Détail |
+|---|---|---|
+| 1. L’effet signature se manipule | ✓ présent | accueil |
+| 2. L’intro devient la page | ✓ présent | objet d’ouverture sur 5 page(s), versObjet dans l’intro |
+| 3. La transition reprend le motif | ✓ présent | voile en quatre |
+| 4. Quelque chose relie les sections et les pages | ✗ absent | sur aucune page |
+| 5. Un titre fait l’événement sur chaque page | ✗ absent | sur aucune page |
+| 6. La scène est un geste du métier | · sans objet | aucune scène épinglée marquée ni galerie générique |
+| 7. L’action principale a un retour physique | ✓ présent | sur /contact |
+
+Le script vérifie les marques (`data-grille`, `data-iris-centre`, forme du voile, `versObjet`) ; la force et la justesse de chaque point se jugent sur les captures et les films.
+
+## Passes de cette version (?v=2)
 
 Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fait pas disparaître la preuve d’une passe plus large.
 
 | Passe | Niveau | Pages | Étapes | Échecs | À regarder | Non lancé | Statut |
 |---|---|---|---|---:|---:|---:|---|
-| 20261201-162437-standard | standard | toutes | toutes | 27 | 37 | 1 | échecs |
-| 20261201-164630-standard-cible-partiel | standard | /,/404,/agence,/contact,/realisations,/services | fichiers, mesures, ecran, mouvement | 0 | 16 | 0 | complet |
-| 20261201-165317-complet-partiel | complet | toutes | mesures, ecran | 2 | 15 | 0 | échecs |
-| 20261201-170028-complet-cible-partiel | complet | /,/services | fichiers, mesures | 0 | 10 | 0 | complet |
-| **20261201-170353-standard-cible-partiel** (celle-ci) | standard | /realisations | parcours | 0 | 1 | 0 | complet |
+| 20261201-180808-rapide | rapide | toutes | toutes | 8 | 11 | 1 | échecs |
+| 20261201-181436-rapide-partiel | rapide | toutes | fichiers, mesures, parcours | 0 | 4 | 0 | complet |
+| 20261201-181756-standard | standard | toutes | toutes | 3 | 13 | 1 | échecs |
+| 20261201-183718-standard-cible-partiel | standard | /,/agence | fichiers, mesures | 0 | 4 | 0 | complet |
+| 20261201-183819-complet-partiel | complet | toutes | mesures, ecran | 0 | 5 | 0 | complet |
+| 20261201-184743-rapide | rapide | toutes | toutes | 0 | 7 | 1 | complet |
+| **20261201-185312-standard-cible** (celle-ci) | standard | / | toutes | 0 | 8 | 1 | complet |
 
 ## Échecs
 
@@ -29,20 +45,60 @@ Aucun.
 
 ## À regarder
 
+### « à compléter » visible (1)
+
+- **« à compléter » visible** — `contact.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
+
+### grille : rien ne relie les sections (point 4) (1)
+
+- **grille : rien ne relie les sections (point 4)** — sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille="fil"
+
+### grille : aucun titre ne fait l’événement (point 5) (1)
+
+- **grille : aucun titre ne fait l’événement (point 5)** — sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille="typo"
+
+### section sans visuel (2)
+
+- **section sans visuel** — `/` — section#services « Services Un seul interlocuteur, de la stratégie à  » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 844×390 normal, 1920×1080 normal, 1366×768 normal, 1366×768 sansJs, 1366×768 sansWebgl)_
+- **section sans visuel** — `/` — section#test-accueil « Le test Devrais-je travailler avec Ikigai ? Deux q » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(844×390 normal)_
+
+### ouverture : changement brusque (1)
+
+- **ouverture : changement brusque** — `/` — à 2067 ms (différence 23 %) (films/ouverture-1366.png) _(1366×768 film)_
+
 ### rechargement au milieu de la page (1)
 
-- **rechargement au milieu de la page** — `/realisations` — écran différent à la même position après rechargement (17.6 %), voir comparaisons/rechargement-realisations-*.png _(1366×768)_
+- **rechargement au milieu de la page** — `/` — écran différent à la même position après rechargement (8.8 %), voir comparaisons/rechargement-*.png _(1366×768)_
+
+### effet qui ne bouge pas au défilement (1)
+
+- **effet qui ne bouge pas au défilement** — `/` — div#test.testeur — testeur : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section _(1366×768 normal, 390×844 normal)_
 
 ## Non lancé
 
-Tout a été lancé.
+- **Safari (WebKit)** : WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)
 
+### À vérifier dans Safari sur le Mac (WebKit indisponible ici)
+
+- Ouverture de chaque page : rien qui clignote, intro complète au premier chargement et au rechargement.
+- Changement de page : le voile couvre l’écran, pas de page blanche ; retour arrière sans intro ni voile resté.
+- Défilement : fluide (natif), en-tête qui se cache et revient sans clignoter, sections épinglées entières.
+- Menu sur iPhone (mode Responsive de Safari) : ouverture, fermeture, page bloquée derrière.
+- Polices, images, mention « Illustration générée », formulaires et barre fixe du bas.
 
 ## Repères
 
-- Audit standard : étapes lourdes sur /realisations.
+- Numéro de version des fichiers : ?v=2
+- Journal v2 : 1 étape(s) notée(s), 24 min de travail pour 60 min de budget, 0 min d’attente de l’utilisateur.
+- Audit standard : étapes lourdes sur /.
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
+- Ouverture / (1366×768) : 2595 ms depuis le premier octet
+- Ouverture / (390×844) : 2663 ms depuis le premier octet
+- Bords de l’écran : 89 images d’intro, 5 de voile et 38 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.
 - Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.
+- Fluidité / 1366×768 (molette) : 2 % d'images lentes sur 384, tâche la plus longue 58 ms
+- Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1344, tâche la plus longue 0 ms
+- Vitesse / : 0.57 s de calcul au chargement (téléphone ralenti).
 
 ## Fichiers
 

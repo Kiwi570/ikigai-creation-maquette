@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F3EC">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -72,7 +72,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <header data-entete>
   <div class="entete-rangee">
     <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Ikigai Création, accueil">
-      <img src="/assets/images/logo-300.png" alt="" width="300" height="195">
+      <img src="/assets/images/logo-mot-600.png" alt="" width="600" height="212">
     </a>
     <nav data-nav aria-label="Navigation principale">
       <ul><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/agence" data-libelle="L&#39;agence" aria-current="page">L&#39;agence</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
@@ -103,7 +103,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/services" class="menu-lien" data-libelle="Services">Services</a></li><li style="--i:2"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:3"><a href="/agence" class="menu-lien" data-libelle="L&#39;agence" aria-current="page">L&#39;agence</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
-  <p><a class="bouton" href="tel:+32474236792">Appeler +32 474 23 67 92</a></p>
+  <div class="menu-plus">
+    <p><a href="/contact" class="menu-test" data-libelle="Contact">Faire le test en deux questions</a></p>
+    <p><a class="bouton" href="tel:+32474236792">Appeler +32 474 23 67 92</a></p>
+    <p class="menu-email"><span class="selectionnable">hello@ikigaicreation.com</span></p>
+    <p class="menu-reseaux"><a href="https://www.instagram.com/ikigaicreationstudio" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="https://www.facebook.com/ikigaicreationstudio" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="https://www.linkedin.com/company/73885878" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
+    <span class="menu-cercles" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </div>
 </div>
 <main id="contenu" tabindex="-1">
 <section class="ouv ouv-agence ecran" id="debut">
@@ -112,7 +118,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <h1 class="ouv-titre" data-anime="gsap"><span class="l"><span class="li">Une graphiste, une méthode, un seul interlocuteur.</span></span></h1>
     <p class="ouv-chapo" data-anime="gsap">Ikigai Création, c&#39;est Lola Goossens : graphiste créative et gestionnaire de projet, à Bruxelles. Elle conçoit vos supports et organise tout le reste.</p>
     <p class="ouv-actions" data-anime="gsap"><a href="/contact#formulaire" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Parlons de votre projet</a></p>
-    <p class="ouv-info" data-info-cle data-anime="gsap"><span class="point-jaune" aria-hidden="true"></span>Schaerbeek, Bruxelles · réponse rapide</p>
+    <p class="ouv-info" data-info-cle data-anime="gsap">Schaerbeek, Bruxelles · réponse rapide</p>
   </div>
   <div class="agence-portrait">
     <figure class="media " data-iris-centre="disque" data-fx="zoom" data-fx-force="8" style="--cadrage:50% 42%">
@@ -125,8 +131,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="methode-ikigai" id="methode">
   <div class="conteneur mi-grille">
-    <div class="venn venn--agence" data-fx="trace">
+    <div class="mi-schema">
+      <div class="venn venn--agence venn--photos" data-fx="trace">
   <svg class="venn-svg" viewBox="0 0 600 600" aria-hidden="true" focusable="false">
+    <defs><mask id="vm-aime" maskUnits="userSpaceOnUse" x="-300" y="-300" width="1200" height="1200"><rect x="-300" y="-300" width="1200" height="1200" fill="black"/><g class="venn-ecart" data-cle="aime"><g class="vm-cercle" data-cle="aime"><circle cx="300" cy="190" r="160" fill="white"/></g></g><g class="venn-ecart" data-cle="talents"><g class="vm-cercle" data-cle="talents"><circle cx="190" cy="300" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="besoin"><g class="vm-cercle" data-cle="besoin"><circle cx="410" cy="300" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="remunere"><g class="vm-cercle" data-cle="remunere"><circle cx="300" cy="410" r="160" fill="black"/></g></g></mask><mask id="vm-talents" maskUnits="userSpaceOnUse" x="-300" y="-300" width="1200" height="1200"><rect x="-300" y="-300" width="1200" height="1200" fill="black"/><g class="venn-ecart" data-cle="talents"><g class="vm-cercle" data-cle="talents"><circle cx="190" cy="300" r="160" fill="white"/></g></g><g class="venn-ecart" data-cle="aime"><g class="vm-cercle" data-cle="aime"><circle cx="300" cy="190" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="besoin"><g class="vm-cercle" data-cle="besoin"><circle cx="410" cy="300" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="remunere"><g class="vm-cercle" data-cle="remunere"><circle cx="300" cy="410" r="160" fill="black"/></g></g></mask><mask id="vm-besoin" maskUnits="userSpaceOnUse" x="-300" y="-300" width="1200" height="1200"><rect x="-300" y="-300" width="1200" height="1200" fill="black"/><g class="venn-ecart" data-cle="besoin"><g class="vm-cercle" data-cle="besoin"><circle cx="410" cy="300" r="160" fill="white"/></g></g><g class="venn-ecart" data-cle="aime"><g class="vm-cercle" data-cle="aime"><circle cx="300" cy="190" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="talents"><g class="vm-cercle" data-cle="talents"><circle cx="190" cy="300" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="remunere"><g class="vm-cercle" data-cle="remunere"><circle cx="300" cy="410" r="160" fill="black"/></g></g></mask><mask id="vm-remunere" maskUnits="userSpaceOnUse" x="-300" y="-300" width="1200" height="1200"><rect x="-300" y="-300" width="1200" height="1200" fill="black"/><g class="venn-ecart" data-cle="remunere"><g class="vm-cercle" data-cle="remunere"><circle cx="300" cy="410" r="160" fill="white"/></g></g><g class="venn-ecart" data-cle="aime"><g class="vm-cercle" data-cle="aime"><circle cx="300" cy="190" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="talents"><g class="vm-cercle" data-cle="talents"><circle cx="190" cy="300" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="besoin"><g class="vm-cercle" data-cle="besoin"><circle cx="410" cy="300" r="160" fill="black"/></g></g></mask></defs>
+    <g class="venn-photos"><g mask="url(#vm-aime)"><g class="venn-ecart" data-cle="aime"><g class="vm-cercle" data-cle="aime"><image class="venn-photo" data-cle="aime" href="/assets/images/realisations/eugene-emballages-640.webp" x="130" y="-50" width="340" height="340" preserveAspectRatio="xMidYMid slice"/></g></g></g><g mask="url(#vm-talents)"><g class="venn-ecart" data-cle="talents"><g class="vm-cercle" data-cle="talents"><image class="venn-photo" data-cle="talents" href="/assets/images/realisations/medi-market-3d-640.webp" x="-50" y="130" width="340" height="340" preserveAspectRatio="xMidYMid slice"/></g></g></g><g mask="url(#vm-besoin)"><g class="venn-ecart" data-cle="besoin"><g class="vm-cercle" data-cle="besoin"><image class="venn-photo" data-cle="besoin" href="/assets/images/realisations/benoit-toussaint-papeterie-640.webp" x="310" y="130" width="340" height="340" preserveAspectRatio="xMidYMid slice"/></g></g></g><g mask="url(#vm-remunere)"><g class="venn-ecart" data-cle="remunere"><g class="vm-cercle" data-cle="remunere"><image class="venn-photo" data-cle="remunere" href="/assets/images/realisations/eventimmo-affiche-640.webp" x="130" y="310" width="340" height="340" preserveAspectRatio="xMidYMid slice"/></g></g></g></g>
     <g class="venn-ecart" data-cle="aime"><g class="venn-cercle" data-cle="aime"><g class="venn-flotte" data-cle="aime"><circle class="venn-fond" cx="300" cy="190" r="160"/><circle class="venn-trait" cx="300" cy="190" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="talents"><g class="venn-cercle" data-cle="talents"><g class="venn-flotte" data-cle="talents"><circle class="venn-fond" cx="190" cy="300" r="160"/><circle class="venn-trait" cx="190" cy="300" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="besoin"><g class="venn-cercle" data-cle="besoin"><g class="venn-flotte" data-cle="besoin"><circle class="venn-fond" cx="410" cy="300" r="160"/><circle class="venn-trait" cx="410" cy="300" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="remunere"><g class="venn-cercle" data-cle="remunere"><g class="venn-flotte" data-cle="remunere"><circle class="venn-fond" cx="300" cy="410" r="160"/><circle class="venn-trait" cx="300" cy="410" r="160" pathLength="1"/></g></g></g>
     <path class="venn-centre" d="M256.1 256.1 A160 160 0 0 1 343.9 256.1 A160 160 0 0 1 343.9 343.9 A160 160 0 0 1 256.1 343.9 A160 160 0 0 1 256.1 256.1 Z"/>
     <text class="venn-mot" x="300" y="309" text-anchor="middle">IKIGAI</text>
@@ -135,10 +144,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <li class="venn-libelle venn-libelle--aime"><button type="button" class="venn-bouton" data-cle="aime" aria-pressed="false"><strong>Ce que l&#39;on aime faire</strong><span>Vos valeurs</span></button></li><li class="venn-libelle venn-libelle--talents"><button type="button" class="venn-bouton" data-cle="talents" aria-pressed="false"><strong>Nos talents</strong><span>Vos produits</span></button></li><li class="venn-libelle venn-libelle--besoin"><button type="button" class="venn-bouton" data-cle="besoin" aria-pressed="false"><strong>Le monde en a besoin</strong><span>Les attentes de vos clients</span></button></li><li class="venn-libelle venn-libelle--remunere"><button type="button" class="venn-bouton" data-cle="remunere" aria-pressed="false"><strong>On peut en être rémunéré</strong><span>L&#39;image attendue par la cible</span></button></li>
   </ul>
 </div>
+      <p class="mi-legende" aria-live="polite" data-legende-cercle data-vide="Touchez un cercle pour le remplir." data-legendes="{&quot;aime&quot;:&quot;Dans le cercle : Eugène, chocolatier, étiquettes et emballages.&quot;,&quot;talents&quot;:&quot;Dans le cercle : Medi-Market, parapharmacie, aménagement 3D.&quot;,&quot;besoin&quot;:&quot;Dans le cercle : Benoît Toussaint, plomberie, identité et papeterie.&quot;,&quot;remunere&quot;:&quot;Dans le cercle : Eventimmo, agence immobilière, affiche des 20 ans.&quot;}">Touchez un cercle pour le remplir.</p>
+    </div>
     <div>
       <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>La méthode Ikigai</p>
       <h2 class="titre-section" data-anime="lignes">Votre marque est au centre des quatre cercles.</h2>
-      <p>Ikigai, en japonais, c&#39;est la raison d&#39;être. Appliqué à une marque, il se trouve là où se croisent quatre questions. Touchez un cercle pour le lire.</p>
+      <p>Ikigai, en japonais, c&#39;est la raison d&#39;être. Appliqué à une marque, il se trouve là où se croisent quatre questions. Touchez un cercle : il se remplit d&#39;une réalisation.</p>
       <ul class="mi-liste" data-anime="cascade">
         <li data-cle="aime"><span><strong>Ce que l&#39;on aime faire.</strong> Ce que vous aimez faire dit vos valeurs : c&#39;est ce qui vous distingue.</span></li><li data-cle="talents"><span><strong>Nos talents.</strong> Vos talents deviennent vos produits et vos services.</span></li><li data-cle="besoin"><span><strong>Le monde en a besoin.</strong> Ce dont le monde a besoin, ce sont les attentes réelles de vos clients.</span></li><li data-cle="remunere"><span><strong>On peut en être rémunéré.</strong> On en est rémunéré quand l&#39;image correspond à celle qu&#39;attend votre cible.</span></li>
         <li class="mi-centre"><span><strong>Ikigai.</strong> Au centre, l&#39;ikigai : une communication claire, qui vous ressemble et qui vend.</span></li>
@@ -174,19 +185,19 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="valeurs fond-marine" id="valeurs">
   <div class="conteneur">
     <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>Ce qui guide chaque projet</p>
-    <h2 class="titre-section" data-anime="lignes">Trois mots, trois cercles.</h2>
-    <ol class="valeurs-grille" data-effet="trois-cercles" data-visuel>
-      <li class="valeur">
+    <h2 class="titre-section" data-anime="lignes">Trois mots guident chaque projet.</h2>
+    <ol class="valeurs-mots" data-effet="trois-cercles" data-visuel>
+      <li class="valeur valeur-1">
         <span class="etape-cercle ec-1" aria-hidden="true"><i class="ec-plein"></i></span>
-        <h3>Clarté</h3>
+        <h3 class="valeur-mot">Clarté</h3>
         <p>Un message que l&#39;on comprend tout de suite.</p>
-      </li><li class="valeur">
+      </li><li class="valeur valeur-2">
         <span class="etape-cercle ec-2" aria-hidden="true"><i class="ec-plein"></i></span>
-        <h3>Cohérence</h3>
+        <h3 class="valeur-mot">Cohérence</h3>
         <p>La même image sur chaque support, du flyer au site.</p>
-      </li><li class="valeur">
+      </li><li class="valeur valeur-3">
         <span class="etape-cercle ec-3" aria-hidden="true"><i class="ec-plein"></i><i class="ec-anneau"></i></span>
-        <h3>Résultats</h3>
+        <h3 class="valeur-mot">Résultats</h3>
         <p>Des objectifs fixés au départ, et un planning respecté.</p>
       </li>
     </ol>

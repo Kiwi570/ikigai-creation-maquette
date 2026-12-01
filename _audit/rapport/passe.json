@@ -1,15 +1,13 @@
 {
- "id": "20261201-170353-standard-cible-partiel",
- "date": "2026-12-01T17:05:04.787Z",
+ "id": "20261201-185312-standard-cible",
+ "date": "2026-12-01T18:59:14.889Z",
  "niveau": "standard",
- "pages": "/realisations",
- "etapes": [
-  "parcours"
- ],
- "version": "1",
+ "pages": "/",
+ "etapes": "toutes",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 1,
- "nonLances": 0,
+ "aRegarder": 8,
+ "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
 }

@@ -1,0 +1,16 @@
+{
+ "id": "20261201-183718-standard-cible-partiel",
+ "date": "2026-12-01T18:38:06.690Z",
+ "niveau": "standard",
+ "pages": "/,/agence",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "2",
+ "echecs": 0,
+ "aRegarder": 4,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

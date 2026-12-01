@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F3EC">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -72,7 +72,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <header data-entete>
   <div class="entete-rangee">
     <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="Ikigai Création, accueil" aria-current="page">
-      <img src="/assets/images/logo-300.png" alt="" width="300" height="195">
+      <img src="/assets/images/logo-mot-600.png" alt="" width="600" height="212">
     </a>
     <nav data-nav aria-label="Navigation principale">
       <ul><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/agence" data-libelle="L&#39;agence">L&#39;agence</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
@@ -103,23 +103,31 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/services" class="menu-lien" data-libelle="Services">Services</a></li><li style="--i:2"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:3"><a href="/agence" class="menu-lien" data-libelle="L&#39;agence">L&#39;agence</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
-  <p><a class="bouton" href="tel:+32474236792">Appeler +32 474 23 67 92</a></p>
+  <div class="menu-plus">
+    <p><a href="/contact" class="menu-test" data-libelle="Contact">Faire le test en deux questions</a></p>
+    <p><a class="bouton" href="tel:+32474236792">Appeler +32 474 23 67 92</a></p>
+    <p class="menu-email"><span class="selectionnable">hello@ikigaicreation.com</span></p>
+    <p class="menu-reseaux"><a href="https://www.instagram.com/ikigaicreationstudio" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="https://www.facebook.com/ikigaicreationstudio" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (nouvel onglet)</span></a><a href="https://www.linkedin.com/company/73885878" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
+    <span class="menu-cercles" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </div>
 </div>
 <main id="contenu" tabindex="-1">
 <section class="ouv ouv-accueil ecran" id="debut">
   <div class="ouv-texte">
     <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>Communication visuelle &amp; stratégie marketing · Bruxelles</p>
     <h1 class="ouv-titre" data-anime="gsap"><span class="l"><span class="li">Trouvons</span></span> <span class="l"><span class="li"><em class="surligne">l&#39;ikigai</em></span></span> <span class="l"><span class="li">de votre marque.</span></span></h1>
-    <p class="ouv-chapo masque-ecran-tres-bas" data-anime="gsap">Graphisme, vidéo, digital, design 3D et stratégie : de l&#39;idée à l&#39;impression, tout se rejoint au même endroit, avec une seule interlocutrice.</p>
+    <p class="ouv-chapo masque-ecran-tres-bas" data-anime="gsap">Graphisme, vidéo, digital, design 3D et stratégie : de l&#39;idée à l&#39;impression, tout se rejoint au même endroit.</p>
     <p class="ouv-actions" data-anime="gsap">
       <a href="/contact#formulaire" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Parlons de votre projet</a>
       <a href="/realisations" class="lien-fleche masque-ecran-tres-bas" data-libelle="Réalisations">Voir les réalisations</a>
     </p>
-    <p class="ouv-info" data-info-cle data-anime="gsap"><span class="point-jaune" aria-hidden="true"></span>Réponse rapide, planning respecté.</p>
+    <p class="ouv-info ouv-lola" data-info-cle data-anime="gsap"><img src="/assets/images/lola-480.webp" alt="" width="44" height="44" decoding="async"><span>Lola Goossens, votre seule interlocutrice. Réponse rapide, planning respecté.</span></p>
   </div>
   <div class="ouv-venn">
-    <div class="venn venn--accueil" data-effet="cercles-ikigai" data-grille="manipuler" data-visuel data-boucle-css>
+    <div class="venn venn--accueil venn--photos" data-effet="cercles-ikigai" data-grille="manipuler" data-visuel data-boucle-css>
   <svg class="venn-svg" viewBox="0 0 600 600" aria-hidden="true" focusable="false">
+    <defs><mask id="vm-aime" maskUnits="userSpaceOnUse" x="-300" y="-300" width="1200" height="1200"><rect x="-300" y="-300" width="1200" height="1200" fill="black"/><g class="venn-ecart" data-cle="aime"><g class="vm-cercle" data-cle="aime"><circle cx="300" cy="190" r="160" fill="white"/></g></g><g class="venn-ecart" data-cle="talents"><g class="vm-cercle" data-cle="talents"><circle cx="190" cy="300" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="besoin"><g class="vm-cercle" data-cle="besoin"><circle cx="410" cy="300" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="remunere"><g class="vm-cercle" data-cle="remunere"><circle cx="300" cy="410" r="160" fill="black"/></g></g></mask><mask id="vm-talents" maskUnits="userSpaceOnUse" x="-300" y="-300" width="1200" height="1200"><rect x="-300" y="-300" width="1200" height="1200" fill="black"/><g class="venn-ecart" data-cle="talents"><g class="vm-cercle" data-cle="talents"><circle cx="190" cy="300" r="160" fill="white"/></g></g><g class="venn-ecart" data-cle="aime"><g class="vm-cercle" data-cle="aime"><circle cx="300" cy="190" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="besoin"><g class="vm-cercle" data-cle="besoin"><circle cx="410" cy="300" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="remunere"><g class="vm-cercle" data-cle="remunere"><circle cx="300" cy="410" r="160" fill="black"/></g></g></mask><mask id="vm-besoin" maskUnits="userSpaceOnUse" x="-300" y="-300" width="1200" height="1200"><rect x="-300" y="-300" width="1200" height="1200" fill="black"/><g class="venn-ecart" data-cle="besoin"><g class="vm-cercle" data-cle="besoin"><circle cx="410" cy="300" r="160" fill="white"/></g></g><g class="venn-ecart" data-cle="aime"><g class="vm-cercle" data-cle="aime"><circle cx="300" cy="190" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="talents"><g class="vm-cercle" data-cle="talents"><circle cx="190" cy="300" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="remunere"><g class="vm-cercle" data-cle="remunere"><circle cx="300" cy="410" r="160" fill="black"/></g></g></mask><mask id="vm-remunere" maskUnits="userSpaceOnUse" x="-300" y="-300" width="1200" height="1200"><rect x="-300" y="-300" width="1200" height="1200" fill="black"/><g class="venn-ecart" data-cle="remunere"><g class="vm-cercle" data-cle="remunere"><circle cx="300" cy="410" r="160" fill="white"/></g></g><g class="venn-ecart" data-cle="aime"><g class="vm-cercle" data-cle="aime"><circle cx="300" cy="190" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="talents"><g class="vm-cercle" data-cle="talents"><circle cx="190" cy="300" r="160" fill="black"/></g></g><g class="venn-ecart" data-cle="besoin"><g class="vm-cercle" data-cle="besoin"><circle cx="410" cy="300" r="160" fill="black"/></g></g></mask></defs>
+    <g class="venn-photos"><g mask="url(#vm-aime)"><g class="venn-ecart" data-cle="aime"><g class="vm-cercle" data-cle="aime"><image class="venn-photo" data-cle="aime" href="/assets/images/realisations/eugene-pots-640.webp" x="130" y="-50" width="340" height="340" preserveAspectRatio="xMidYMid slice"/></g></g></g><g mask="url(#vm-talents)"><g class="venn-ecart" data-cle="talents"><g class="vm-cercle" data-cle="talents"><image class="venn-photo" data-cle="talents" href="/assets/images/realisations/medi-market-3d-640.webp" x="-50" y="130" width="340" height="340" preserveAspectRatio="xMidYMid slice"/></g></g></g><g mask="url(#vm-besoin)"><g class="venn-ecart" data-cle="besoin"><g class="vm-cercle" data-cle="besoin"><image class="venn-photo" data-cle="besoin" href="/assets/images/realisations/benoit-toussaint-papeterie-640.webp" x="310" y="130" width="340" height="340" preserveAspectRatio="xMidYMid slice"/></g></g></g><g mask="url(#vm-remunere)"><g class="venn-ecart" data-cle="remunere"><g class="vm-cercle" data-cle="remunere"><image class="venn-photo" data-cle="remunere" href="/assets/images/realisations/os-a-moelle-programme-640.webp" x="130" y="310" width="340" height="340" preserveAspectRatio="xMidYMid slice"/></g></g></g></g>
     <g class="venn-ecart" data-cle="aime"><g class="venn-cercle" data-cle="aime"><g class="venn-flotte" data-cle="aime"><circle class="venn-fond" cx="300" cy="190" r="160"/><circle class="venn-trait" cx="300" cy="190" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="talents"><g class="venn-cercle" data-cle="talents"><g class="venn-flotte" data-cle="talents"><circle class="venn-fond" cx="190" cy="300" r="160"/><circle class="venn-trait" cx="190" cy="300" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="besoin"><g class="venn-cercle" data-cle="besoin"><g class="venn-flotte" data-cle="besoin"><circle class="venn-fond" cx="410" cy="300" r="160"/><circle class="venn-trait" cx="410" cy="300" r="160" pathLength="1"/></g></g></g><g class="venn-ecart" data-cle="remunere"><g class="venn-cercle" data-cle="remunere"><g class="venn-flotte" data-cle="remunere"><circle class="venn-fond" cx="300" cy="410" r="160"/><circle class="venn-trait" cx="300" cy="410" r="160" pathLength="1"/></g></g></g>
     <path class="venn-centre" data-iris-centre="disque" d="M256.1 256.1 A160 160 0 0 1 343.9 256.1 A160 160 0 0 1 343.9 343.9 A160 160 0 0 1 256.1 343.9 A160 160 0 0 1 256.1 256.1 Z"/>
     <text class="venn-mot" x="300" y="309" text-anchor="middle">IKIGAI</text>
@@ -128,14 +136,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <li class="venn-libelle venn-libelle--aime"><strong>Ce que l&#39;on aime faire</strong><span>Vos valeurs</span></li><li class="venn-libelle venn-libelle--talents"><strong>Nos talents</strong><span>Vos produits</span></li><li class="venn-libelle venn-libelle--besoin"><strong>Le monde en a besoin</strong><span>Les attentes de vos clients</span></li><li class="venn-libelle venn-libelle--remunere"><strong>On peut en être rémunéré</strong><span>L&#39;image attendue par la cible</span></li>
   </ul>
 </div>
+    <p class="visuellement-cache">Dans les cercles : quatre réalisations d&#39;Ikigai Création.</p>
     <p class="venn-aide" aria-hidden="true"><span class="aide-souris">Attrapez un cercle</span><span class="aide-tactile">Faites glisser un cercle</span><span class="aide-sans">Sans les quatre, pas d&#39;ikigai.</span></p>
   </div>
 </section>
-<section class="metiers" id="metiers" aria-labelledby="metiers-titre">
-  <h2 id="metiers-titre" class="visuellement-cache">Dix métiers sous un même toit</h2>
+<section class="metiers" id="marques" aria-labelledby="metiers-titre">
+  <h2 id="metiers-titre" class="visuellement-cache">Quelques marques accompagnées par Ikigai Création</h2>
   <div class="metiers-ruban" data-fx="mots-geants" data-fx-force="22" aria-hidden="true" data-ruban data-visuel>
-    <p data-fx-rangee>Identité visuelle · Mise en page · Illustration · Photo · Vidéo ·</p>
-    <p data-fx-rangee data-sens="-1" class="metiers-italique">Digital · Réseaux sociaux · Design 3D · Stratégie · Formations ·</p>
+    <p data-fx-rangee>Eugène · Benoît Toussaint · L&#39;Os à moelle · Acelis · Medi-Market · Eventimmo ·</p>
+    <p data-fx-rangee data-sens="-1" class="metiers-italique">AS Services · Lion Care · Logosphère · Salon Ambroisine · B-Jardin · La Brasserie @Home ·</p>
   </div>
 </section>
 <section class="choix" id="realisations">
@@ -149,22 +158,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <a href="/realisations" class="lien-fleche" data-libelle="Réalisations">Toutes les réalisations</a>
     </div>
   </div>
-  <div class="choix-fenetre" tabindex="0" role="region" aria-label="Réalisations choisies, défilement horizontal">
+  <div class="choix-fenetre" tabindex="0" role="region" aria-label="Réalisations choisies" data-defile>
     <ul class="choix-piste" data-galerie>
       <li class="choix-carte">
-        <a href="/realisations?voir=eugene-emballages" data-libelle="Réalisations">
-          <figure class="media choix-media" style="--cadrage:48% 44%">
-  <picture>
-    <img src="/assets/images/realisations/eugene-emballages-1600.webp" srcset="/assets/images/realisations/eugene-emballages-640.webp 640w, /assets/images/realisations/eugene-emballages-1024.webp 1024w, /assets/images/realisations/eugene-emballages-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 34vw" alt="Pots, étiquettes et bouteille aux couleurs d&#39;Eugène, chocolatier, posés sur une table en bois" width="1600" height="1066" loading="lazy" decoding="async">
-  </picture>
-</figure>
-          <span class="choix-legende"><strong>Eugène, chocolatier</strong><span>Étiquettes et emballages</span></span>
-        </a>
-      </li><li class="choix-carte">
         <a href="/realisations?voir=benoit-toussaint-papeterie" data-libelle="Réalisations">
           <figure class="media choix-media" style="--cadrage:41% 42%">
   <picture>
-    <img src="/assets/images/realisations/benoit-toussaint-papeterie-1600.webp" srcset="/assets/images/realisations/benoit-toussaint-papeterie-640.webp 640w, /assets/images/realisations/benoit-toussaint-papeterie-1024.webp 1024w, /assets/images/realisations/benoit-toussaint-papeterie-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 34vw" alt="Papeterie de Benoît Toussaint, plomberie et chauffage : en-tête, devis, enveloppes et cartes" width="1600" height="1066" loading="lazy" decoding="async">
+    <img src="/assets/images/realisations/benoit-toussaint-papeterie-1600.webp" srcset="/assets/images/realisations/benoit-toussaint-papeterie-640.webp 640w, /assets/images/realisations/benoit-toussaint-papeterie-1024.webp 1024w, /assets/images/realisations/benoit-toussaint-papeterie-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 40vw" alt="Papeterie de Benoît Toussaint, plomberie et chauffage : en-tête, devis, enveloppes et cartes" width="1600" height="1066" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="choix-legende"><strong>Benoît Toussaint, plomberie</strong><span>Identité et papeterie</span></span>
@@ -173,7 +173,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a href="/realisations?voir=os-a-moelle-programme" data-libelle="Réalisations">
           <figure class="media choix-media" style="--cadrage:51% 52%">
   <picture>
-    <img src="/assets/images/realisations/os-a-moelle-programme-1600.webp" srcset="/assets/images/realisations/os-a-moelle-programme-640.webp 640w, /assets/images/realisations/os-a-moelle-programme-1024.webp 1024w, /assets/images/realisations/os-a-moelle-programme-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 34vw" alt="Programme de saison du cabaret L&#39;Os à moelle, couverture à triangles" width="1600" height="1066" loading="lazy" decoding="async">
+    <img src="/assets/images/realisations/os-a-moelle-programme-1600.webp" srcset="/assets/images/realisations/os-a-moelle-programme-640.webp 640w, /assets/images/realisations/os-a-moelle-programme-1024.webp 1024w, /assets/images/realisations/os-a-moelle-programme-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 40vw" alt="Programme de saison du cabaret L&#39;Os à moelle, couverture à triangles" width="1600" height="1066" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="choix-legende"><strong>L&#39;Os à moelle, cabaret</strong><span>Programme de saison</span></span>
@@ -182,7 +182,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a href="/realisations?voir=acelis-papeterie" data-libelle="Réalisations">
           <figure class="media choix-media" style="--cadrage:42% 47%">
   <picture>
-    <img src="/assets/images/realisations/acelis-papeterie-1600.webp" srcset="/assets/images/realisations/acelis-papeterie-640.webp 640w, /assets/images/realisations/acelis-papeterie-1024.webp 1024w, /assets/images/realisations/acelis-papeterie-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 34vw" alt="Papeterie d&#39;Acelis, expertise comptable et fiscale : enveloppe, lettre et écran de téléphone" width="1600" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/realisations/acelis-papeterie-1600.webp" srcset="/assets/images/realisations/acelis-papeterie-640.webp 640w, /assets/images/realisations/acelis-papeterie-1024.webp 1024w, /assets/images/realisations/acelis-papeterie-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 40vw" alt="Papeterie d&#39;Acelis, expertise comptable et fiscale : enveloppe, lettre et écran de téléphone" width="1600" height="1200" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="choix-legende"><strong>Acelis, expertise comptable</strong><span>Papeterie</span></span>
@@ -191,7 +191,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a href="/realisations?voir=medi-market-3d" data-libelle="Réalisations">
           <figure class="media choix-media" style="--cadrage:53% 45%">
   <picture>
-    <img src="/assets/images/realisations/medi-market-3d-1600.webp" srcset="/assets/images/realisations/medi-market-3d-640.webp 640w, /assets/images/realisations/medi-market-3d-1024.webp 1024w, /assets/images/realisations/medi-market-3d-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 34vw" alt="Aménagement 3D d&#39;une parapharmacie Medi-Market : comptoirs, rayons et signalétique" width="1600" height="800" loading="lazy" decoding="async">
+    <img src="/assets/images/realisations/medi-market-3d-1600.webp" srcset="/assets/images/realisations/medi-market-3d-640.webp 640w, /assets/images/realisations/medi-market-3d-1024.webp 1024w, /assets/images/realisations/medi-market-3d-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 40vw" alt="Aménagement 3D d&#39;une parapharmacie Medi-Market : comptoirs, rayons et signalétique" width="1600" height="800" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="choix-legende"><strong>Medi-Market, parapharmacie</strong><span>Aménagement 3D</span></span>
@@ -200,7 +200,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a href="/realisations?voir=eventimmo-affiche" data-libelle="Réalisations">
           <figure class="media choix-media" style="--cadrage:50% 46%">
   <picture>
-    <img src="/assets/images/realisations/eventimmo-affiche-1600.webp" srcset="/assets/images/realisations/eventimmo-affiche-640.webp 640w, /assets/images/realisations/eventimmo-affiche-1024.webp 1024w, /assets/images/realisations/eventimmo-affiche-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 34vw" alt="Affiche des 20 ans de l&#39;agence immobilière Eventimmo" width="1600" height="900" loading="lazy" decoding="async">
+    <img src="/assets/images/realisations/eventimmo-affiche-1600.webp" srcset="/assets/images/realisations/eventimmo-affiche-640.webp 640w, /assets/images/realisations/eventimmo-affiche-1024.webp 1024w, /assets/images/realisations/eventimmo-affiche-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 40vw" alt="Affiche des 20 ans de l&#39;agence immobilière Eventimmo" width="1600" height="900" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="choix-legende"><strong>Eventimmo, agence immobilière</strong><span>Affiche des 20 ans</span></span>
@@ -209,46 +209,81 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a href="/realisations?voir=cafe-site" data-libelle="Réalisations">
           <figure class="media choix-media" style="--cadrage:50% 53%">
   <picture>
-    <img src="/assets/images/realisations/cafe-site-1600.webp" srcset="/assets/images/realisations/cafe-site-640.webp 640w, /assets/images/realisations/cafe-site-1024.webp 1024w, /assets/images/realisations/cafe-site-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 34vw" alt="Site web d&#39;une marque de café, violet et sable, sur un ordinateur portable" width="1600" height="900" loading="lazy" decoding="async">
+    <img src="/assets/images/realisations/cafe-site-1600.webp" srcset="/assets/images/realisations/cafe-site-640.webp 640w, /assets/images/realisations/cafe-site-1024.webp 1024w, /assets/images/realisations/cafe-site-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 40vw" alt="Site web d&#39;une marque de café, violet et sable, sur un ordinateur portable" width="1600" height="900" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="choix-legende"><strong>Marque de café</strong><span>Site web</span></span>
         </a>
-      </li><li class="choix-carte">
-        <a href="/realisations?voir=as-services-papeterie" data-libelle="Réalisations">
-          <figure class="media choix-media" style="--cadrage:50% 54%">
-  <picture>
-    <img src="/assets/images/realisations/as-services-papeterie-1600.webp" srcset="/assets/images/realisations/as-services-papeterie-640.webp 640w, /assets/images/realisations/as-services-papeterie-1024.webp 1024w, /assets/images/realisations/as-services-papeterie-1600.webp 1600w" sizes="(max-width: 760px) 80vw, 34vw" alt="Papeterie d&#39;AS Services : papier à en-tête, enveloppes et cartes de visite" width="1600" height="900" loading="lazy" decoding="async">
-  </picture>
-</figure>
-          <span class="choix-legende"><strong>AS Services, titres-services</strong><span>Identité et papeterie</span></span>
-        </a>
       </li>
     </ul>
   </div>
+  <div class="conteneur choix-fleches" hidden data-fleches>
+    <button type="button" class="fleche" data-prec aria-label="Réalisation précédente"><span aria-hidden="true">←</span></button>
+    <button type="button" class="fleche" data-suiv aria-label="Réalisation suivante"><span aria-hidden="true">→</span></button>
+  </div>
 </section>
-<section class="plein" id="eugene" data-fx="plein-ecran" data-fx-depart="inset(18% 22% 18% 22% round 28px)" style="--fx-longueur: 190svh">
+<section class="test" id="test-accueil">
+  <div class="conteneur test-grille">
+    <div class="test-tete">
+      <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>Le test</p>
+      <h2 class="titre-section" data-anime="lignes"><span class="insecable">Devrais-je</span> travailler avec Ikigai ?</h2>
+      <p data-anime>Deux questions, une réponse franche. Si le résultat vous parle, votre message est déjà préparé.</p>
+    </div>
+    <div class="testeur" id="test" data-effet="testeur" data-formulaire-cible="/contact#formulaire">
+    <div class="testeur-haut">
+      <div class="testeur-anneau" data-visuel>
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="anneau-fond" cx="60" cy="60" r="52"/><circle class="anneau-trait" cx="60" cy="60" r="52" pathLength="1"/></svg>
+        <p class="testeur-pourcent" aria-live="polite"><span data-pourcent data-curieux="Curieux">0 %</span><small>Compatibilité</small></p>
+      </div>
+      <div>
+        <p class="testeur-etape" data-etape data-modele="Question {n} sur 2" data-fin="Résultat">Question 1 sur 2</p>
+        <p class="testeur-question" data-question data-q1="Vous êtes :" data-q2="Votre projet :" data-merci="Merci d&#39;avoir suivi les étapes.">Vous êtes :</p>
+      </div>
+    </div>
+    <ul class="testeur-choix" data-choix-profil>
+      <li><button type="button" class="pastille" data-profil="agence" aria-pressed="false">Une agence</button></li><li><button type="button" class="pastille" data-profil="societe" aria-pressed="false">Une société</button></li><li><button type="button" class="pastille" data-profil="personne" aria-pressed="false">Un particulier</button></li><li><button type="button" class="pastille" data-profil="asbl" aria-pressed="false">Une ASBL</button></li><li><button type="button" class="pastille" data-profil="fournisseur" aria-pressed="false">Un fournisseur</button></li><li><button type="button" class="pastille" data-profil="autre" aria-pressed="false">Autre</button></li>
+    </ul>
+    <ul class="testeur-choix" data-choix-besoin hidden>
+      <li><button type="button" class="pastille" data-besoin="precis">Un projet précis</button></li><li><button type="button" class="pastille" data-besoin="idee">Une idée à structurer</button></li><li><button type="button" class="pastille" data-besoin="rien">Rien de précis pour l&#39;instant</button></li><li><button type="button" class="pastille" data-besoin="curieux">Juste curieux, curieuse</button></li>
+    </ul>
+    <div class="testeur-resultat" data-resultat hidden>
+      <p data-r="r100" hidden>Ikigai Création est le prestataire qu&#39;il vous faut ! Ne tardez pas à nous contacter.</p><p data-r="r96" hidden>Ikigai Création est le prestataire qu&#39;il vous faut ! Nous serions ravis d&#39;accompagner et de collaborer avec une agence comme la vôtre.</p><p data-r="r90" hidden>Ikigai Création est sûrement le partenaire qu&#39;il vous faut, mais il nous faut plus d&#39;informations sur vos attentes. N&#39;hésitez pas à nous contacter : c&#39;est en discutant que l&#39;on crée de grandes choses.</p><p data-r="r82" hidden>Nous pourrons sûrement vous aider, mais il est difficile de vous accompagner sans projet. N&#39;hésitez pas à nous contacter : c&#39;est en discutant que l&#39;on crée de grandes choses.</p><p data-r="r78" hidden>Nous avons du mal à vous guider… mais peut-être qu&#39;une collaboration peut naître ? N&#39;hésitez pas à nous contacter : c&#39;est en discutant que l&#39;on crée de grandes choses.</p><p data-r="r20" hidden>Nous avons du mal à vous guider sans une prise de contact… Contactez-nous pour discuter de vos attentes : ensemble, nous trouverons la meilleure solution.</p><p data-r="curieux" hidden>Hello ! Cet outil vous plaît ? N&#39;hésitez pas à nous envoyer votre avis, nous serions ravis de vous lire.</p>
+      <p class="testeur-actions">
+        <a class="bouton" href="/contact#formulaire" data-ecrire>Écrire à Ikigai</a>
+        <a class="bouton bouton--contour" href="tel:+32474236792">Appeler</a>
+        <button type="button" class="bouton bouton--contour" data-recommencer>Recommencer</button>
+        <a href="/realisations" class="lien-simple" data-libelle="Réalisations">Voir d&#39;abord les réalisations</a>
+      </p>
+    </div>
+  </div>
+  </div>
+</section>
+<section class="plein" id="eugene" data-fx="plein-ecran" data-fx-depart="inset(18% 22% 18% 22% round 28px)" style="--fx-longueur: 170svh">
   <div data-collant>
     <figure class="media " style="--cadrage:48% 49%;--cadrage-mobile:50% 44%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/eugene-plein-mobile-640.webp 640w" sizes="100vw">
     <img src="/assets/images/eugene-plein-1280.webp" srcset="/assets/images/eugene-plein-640.webp 640w, /assets/images/eugene-plein-1280.webp 1280w, /assets/images/eugene-plein-1920.webp 1920w, /assets/images/eugene-plein-2560.webp 2560w" sizes="100vw" alt="Eugène, chocolatier à Bruxelles : étiquettes, pots et emballages." width="1280" height="720" loading="lazy" decoding="async">
   </picture>
 </figure>
-    <p class="plein-mots" aria-hidden="true"><span data-fx-ecarte="g">De belles</span><span data-fx-ecarte="d">créations</span></p>
     <p class="plein-legende" data-fx-apres><span>Eugène, chocolatier à Bruxelles : étiquettes, pots et emballages.</span> <a href="/realisations?voir=eugene-emballages" class="lien-fleche" data-libelle="Réalisations">Voir le projet</a></p>
   </div>
 </section>
 <section class="index" id="services">
-  <div class="conteneur index-grille">
+  <div class="conteneur">
     <div class="index-tete">
-      <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>Services</p>
-      <h2 class="titre-section" data-anime="lignes">Un seul interlocuteur, de la stratégie à l&#39;impression.</h2>
-      <p data-anime>Pas besoin de jongler entre un graphiste, un vidéaste et un imprimeur : Ikigai réunit ces métiers et coordonne le projet.</p>
-      <p data-anime><a href="/services" class="lien-fleche" data-libelle="Services">Tous les services</a></p>
+      <div>
+        <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>Services</p>
+        <h2 class="titre-section" data-anime="lignes">Un seul interlocuteur, de la stratégie à l&#39;impression.</h2>
+      </div>
+      <div>
+        <p data-anime>Pas besoin de jongler entre un graphiste, un vidéaste et un imprimeur : Ikigai réunit ces métiers et coordonne le projet.</p>
+        <p data-anime><a href="/services" class="lien-fleche" data-libelle="Services">Tous les services</a></p>
+      </div>
     </div>
     <ol class="index-liste" data-anime="cascade">
       <li>
         <a class="index-lien" href="/services#offline" data-libelle="Services" data-apercu="/assets/images/realisations/benoit-toussaint-papeterie-640.webp">
+          <span class="index-vignette" aria-hidden="true"><img src="/assets/images/realisations/benoit-toussaint-papeterie-640.webp" alt="" loading="lazy" decoding="async" width="96" height="96"></span>
           <span class="index-num">01</span>
           <span class="index-titre">Communication offline</span>
           <span class="index-court">Identité visuelle · Flyers et promotions</span>
@@ -256,6 +291,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         </a>
       </li><li>
         <a class="index-lien" href="/services#online" data-libelle="Services" data-apercu="/assets/images/realisations/logosphere-site-640.webp">
+          <span class="index-vignette" aria-hidden="true"><img src="/assets/images/realisations/logosphere-site-640.webp" alt="" loading="lazy" decoding="async" width="96" height="96"></span>
           <span class="index-num">02</span>
           <span class="index-titre">Stratégie online</span>
           <span class="index-court">Site web · Réseaux sociaux</span>
@@ -263,6 +299,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         </a>
       </li><li>
         <a class="index-lien" href="/services#video" data-libelle="Services" data-apercu="/assets/images/grok/service-video-1168.webp">
+          <span class="index-vignette index-vignette--num" aria-hidden="true">03</span>
           <span class="index-num">03</span>
           <span class="index-titre">Vidéo</span>
           <span class="index-court">Spot et capsule · Production</span>
@@ -270,6 +307,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         </a>
       </li><li>
         <a class="index-lien" href="/services#organisation" data-libelle="Services" data-apercu="/assets/images/grok/service-organisation-1168.webp">
+          <span class="index-vignette index-vignette--num" aria-hidden="true">04</span>
           <span class="index-num">04</span>
           <span class="index-titre">Organisation</span>
           <span class="index-court">Organisation · Planification</span>
@@ -277,6 +315,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         </a>
       </li><li>
         <a class="index-lien" href="/services#strategie" data-libelle="Services">
+          <span class="index-vignette index-vignette--venn" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
           <span class="index-num">05</span>
           <span class="index-titre">Stratégie marketing</span>
           <span class="index-court">Stratégie · Positionnement</span>
@@ -284,6 +323,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         </a>
       </li><li>
         <a class="index-lien" href="/services#design-3d" data-libelle="Services" data-apercu="/assets/images/realisations/medi-market-3d-640.webp">
+          <span class="index-vignette" aria-hidden="true"><img src="/assets/images/realisations/medi-market-3d-640.webp" alt="" loading="lazy" decoding="async" width="96" height="96"></span>
           <span class="index-num">06</span>
           <span class="index-titre">Design 3D</span>
           <span class="index-court">Concept · Plan</span>
@@ -291,6 +331,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         </a>
       </li><li>
         <a class="index-lien" href="/services#mise-en-page" data-libelle="Services" data-apercu="/assets/images/realisations/os-a-moelle-programme-640.webp">
+          <span class="index-vignette" aria-hidden="true"><img src="/assets/images/realisations/os-a-moelle-programme-640.webp" alt="" loading="lazy" decoding="async" width="96" height="96"></span>
           <span class="index-num">07</span>
           <span class="index-titre">Mise en page et déclinaison</span>
           <span class="index-court">Magazine · Article</span>
@@ -298,6 +339,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         </a>
       </li><li>
         <a class="index-lien" href="/services#photo" data-libelle="Services" data-apercu="/assets/images/grok/service-photo-1168.webp">
+          <span class="index-vignette index-vignette--num" aria-hidden="true">08</span>
           <span class="index-num">08</span>
           <span class="index-titre">Photo et montage</span>
           <span class="index-court">Shooting photo · Retouche</span>
@@ -305,6 +347,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         </a>
       </li><li>
         <a class="index-lien" href="/services#illustration" data-libelle="Services" data-apercu="/assets/images/grok/service-illustration-1168.webp">
+          <span class="index-vignette index-vignette--num" aria-hidden="true">09</span>
           <span class="index-num">09</span>
           <span class="index-titre">Illustration</span>
           <span class="index-court">Croquis de présentation · Illustration pour livre ou autres supports</span>
@@ -312,6 +355,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         </a>
       </li><li>
         <a class="index-lien" href="/services#formations" data-libelle="Services" data-apercu="/assets/images/grok/service-formation-1168.webp">
+          <span class="index-vignette index-vignette--num" aria-hidden="true">10</span>
           <span class="index-num">10</span>
           <span class="index-titre">Formations</span>
           <span class="index-court">Illustrator, InDesign et Photoshop : les bases · Organisation</span>
@@ -339,25 +383,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <span class="etape-cercle ec-3" aria-hidden="true"><i class="ec-plein"></i><i class="ec-anneau"></i></span>
         <div><h3>Nous agissons vite</h3><p>La réponse arrive rapidement et le planning est respecté.</p></div>
       </li>
+      <li class="etape etape-4">
+        <span class="etape-cercle ec-4" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></span>
+        <div><h3>Et ensuite, « y&#39;aura plus qu&#39;à ».</h3><p>Vos supports sont prêts, imprimés ou en ligne : il ne reste qu&#39;à les utiliser.</p></div>
+      </li>
     </ol>
-    <p class="methode-fin" data-anime="mots">Et ensuite, « y&#39;aura plus qu&#39;à ».</p>
-  </div>
-</section>
-<section class="test" id="test">
-  <div class="conteneur test-grille">
-    <div class="test-tete">
-      <p class="surtitre"><span class="surtitre-point" aria-hidden="true"></span>Le test</p>
-      <h2 class="titre-section" data-anime="lignes"><span class="insecable">Devrais-je</span> travailler avec Ikigai ?</h2>
-      <p data-anime>Deux questions, une réponse franche. Commencez ici, la suite vous attend sur la page Contact.</p>
-    </div>
-    <div class="test-carte" data-effet="anneau-test">
-      <svg class="anneau" viewBox="0 0 120 120" aria-hidden="true"><circle class="anneau-fond" cx="60" cy="60" r="52"/><circle class="anneau-trait" cx="60" cy="60" r="52" pathLength="1"/></svg>
-      <p class="test-question">Vous êtes :</p>
-      <ul class="test-choix">
-        <li><a href="/contact?profil=agence#debut" class="pastille" data-libelle="Contact">Une agence</a></li><li><a href="/contact?profil=societe#debut" class="pastille" data-libelle="Contact">Une société</a></li><li><a href="/contact?profil=personne#debut" class="pastille" data-libelle="Contact">Un particulier</a></li><li><a href="/contact?profil=asbl#debut" class="pastille" data-libelle="Contact">Une ASBL</a></li><li><a href="/contact?profil=fournisseur#debut" class="pastille" data-libelle="Contact">Un fournisseur</a></li><li><a href="/contact?profil=autre#debut" class="pastille" data-libelle="Contact">Autre</a></li>
-      </ul>
-      <p class="test-suite">Choisissez, la suite arrive sur la page Contact.</p>
-    </div>
   </div>
 </section>
 <section class="lola" id="lola">
@@ -394,7 +424,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p data-anime>Racontez votre projet, même s&#39;il n&#39;est encore qu&#39;une idée : c&#39;est en discutant que l&#39;on crée de grandes choses.</p>
       <p class="fin-actions" data-anime>
         <a href="/contact#formulaire" class="bouton" data-libelle="Contact" data-survol="magnetique">Parlons de votre projet</a>
-        <a href="/contact" class="bouton bouton--contour" data-libelle="Contact">Faire le test d&#39;abord</a>
+        <a href="/#test-accueil" class="bouton bouton--contour" data-libelle="Accueil">Faire le test d&#39;abord</a>
       </p>
     </div>
   </div>
